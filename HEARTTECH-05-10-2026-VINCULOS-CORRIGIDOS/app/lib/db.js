@@ -13,11 +13,20 @@ export function getDatabaseConfigurationError() {
   );
 }
 
+const useSsl =
+  Boolean(databaseUrl) &&
+  !/localhost|127\.0\.0\.1/.test(databaseUrl);
+
 const pool = new Pool({
   connectionString: databaseUrl || undefined,
+  ssl: useSsl ? { rejectUnauthorized: false } : false,
   connectionTimeoutMillis: 5000,
   max: 10,
   idleTimeoutMillis: 30000,
+});
+
+pool.on("error", (err) => {
+  console.error("Erro inesperado no pool do PostgreSQL:", err);
 });
 
 export default pool;
