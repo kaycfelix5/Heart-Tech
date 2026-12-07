@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import pool from "@/app/lib/db";
 import { requireSession } from "@/app/lib/auth";
-import { podeAcessarPortador } from "@/app/lib/portador-access";
+import { parsePositiveId, podeAcessarPortador } from "@/app/lib/portador-access";
 
 const PORTADOR_FIELDS = `
   p.id,
@@ -199,7 +199,7 @@ export async function POST(request) {
 
   try {
     const body = await request.json();
-    const userId = body.userId;
+    const userId = parsePositiveId(body.userId);
 
     if (!userId) {
       return NextResponse.json(
@@ -348,7 +348,7 @@ export async function PUT(request) {
 
   try {
     const body = await request.json();
-    const portadorId = body.portadorId;
+    const portadorId = parsePositiveId(body.portadorId);
 
     if (!portadorId) {
       return NextResponse.json(
@@ -410,6 +410,13 @@ export async function PUT(request) {
     }
 
     if (body.deviceId !== undefined) {
+      if (auth.session.role === "portador") {
+        return NextResponse.json(
+          { success: false, error: "Apenas acompanhantes ou administradores podem vincular pulseiras." },
+          { status: 403 }
+        );
+      }
+
       const deviceId = String(body.deviceId || "").trim();
 
       if (deviceId.length < 3 || deviceId.length > 64) {
@@ -466,6 +473,13 @@ export async function PUT(request) {
     }
 
     if (body.geofenceMax !== undefined) {
+      if (auth.session.role === "portador") {
+        return NextResponse.json(
+          { success: false, error: "Apenas acompanhantes ou administradores podem alterar a cerca virtual." },
+          { status: 403 }
+        );
+      }
+
       const geofenceMax = Number(body.geofenceMax);
 
       if (!Number.isFinite(geofenceMax) || geofenceMax < 30 || geofenceMax > 500) {

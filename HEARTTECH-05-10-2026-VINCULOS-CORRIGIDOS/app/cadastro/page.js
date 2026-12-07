@@ -1,8 +1,5 @@
-"use client";
-
-import { useEffect } from "react";
-import AuthPage from "../auth/page";
+import AuthView from "@/app/components/auth/AuthView";
 
 export default function CadastroPage() {
-  return <AuthPage initialTab="register" />;
+  return <AuthView initialTab="register" />;
 }

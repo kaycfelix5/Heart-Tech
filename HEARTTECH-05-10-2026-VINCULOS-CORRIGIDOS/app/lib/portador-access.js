@@ -1,5 +1,11 @@
 import pool from "@/app/lib/db";
 
+export function parsePositiveId(value) {
+  if (value === null || value === undefined || value === "") return null;
+  const num = Number(value);
+  return Number.isSafeInteger(num) && num > 0 ? num : null;
+}
+
 /**
  * Verifica se o usuário autenticado pode acessar um portador.
  *
@@ -9,7 +15,8 @@ import pool from "@/app/lib/db";
  * - acompanhante: somente portadores explicitamente vinculados.
  */
 export async function podeAcessarPortador(user, portadorId) {
-  if (!user?.id || !portadorId) return false;
+  const validPortadorId = parsePositiveId(portadorId);
+  if (!user?.id || !validPortadorId) return false;
 
   if (user.role === "administrador") return true;
 
@@ -22,7 +29,7 @@ export async function podeAcessarPortador(user, portadorId) {
         AND user_id = $2
       LIMIT 1
       `,
-      [portadorId, user.id]
+      [validPortadorId, user.id]
     );
 
     return result.rows.length > 0;
@@ -38,7 +45,7 @@ export async function podeAcessarPortador(user, portadorId) {
         AND p.id = $2
       LIMIT 1
       `,
-      [user.id, portadorId]
+      [user.id, validPortadorId]
     );
 
     return result.rows.length > 0;

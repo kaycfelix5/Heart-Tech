@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import HeartTechLogo from "./components/HeartTechLogo";
 import styles from "./page.module.css";
 
 export default function Home() {
@@ -10,8 +11,10 @@ export default function Home() {
       <div className={styles.topBar}>
         <div className={styles.topBarContainer}>
           <div className={styles.topBarItem}>
-            <span>❤️</span>
-            <span>Heart Tech • Apoio e Difusão do Conhecimento sobre o Transtorno do Espectro Autista (TEA)</span>
+            <span>🤝</span>
+            <span>
+              Heart Tech • Tecnologia Assistiva, Acessibilidade e Cuidado para Pessoas com Necessidades Especiais
+            </span>
           </div>
           <div className={styles.topBarItem}>
             <span>contato@hearttech.com.br</span>
@@ -23,15 +26,10 @@ export default function Home() {
       <nav className={styles.navbar}>
         <div className={styles.navContainer}>
           <Link href="/" className={styles.navBrand}>
-            <div className={styles.brandLogoBox}>
-              <div className={styles.puzzleSquare} style={{ background: "#0066c0" }}></div>
-              <div className={styles.puzzleSquare} style={{ background: "#f39200" }}></div>
-              <div className={styles.puzzleSquare} style={{ background: "#2bb673" }}></div>
-              <div className={styles.puzzleSquare} style={{ background: "#e53935" }}></div>
-            </div>
+            <HeartTechLogo size={40} />
             <div className={styles.navBrandTitle}>
               <span className={styles.brandMainText}>Heart Tech</span>
-              <span className={styles.brandSubText}>Acompanhamento & Cuidado</span>
+              <span className={styles.brandSubText}>Inclusão & Autonomia</span>
             </div>
           </Link>
 
@@ -46,21 +44,28 @@ export default function Home() {
         </div>
       </nav>
 
-      {/* HERO MINIMALISTA & ACOLHEDOR */}
+      {/* HERO ACESSÍVEL & INCLUSIVO */}
       <main className={styles.heroSection}>
         <div className={styles.heroBadge}>
-          <span>💙</span>
-          <span>Conhecimento, Acolhimento e Tecnologia Inclusiva</span>
+          <span>✨</span>
+          <span>Tecnologia Assistiva, Autonomia e Acolhimento</span>
         </div>
 
         <h1 className={styles.heroTitle}>
-          Cuidado e monitoramento para pessoas no{" "}
-          <span className={styles.heroTitleHighlight}>Espectro Autista</span>
+          Cuidado e autonomia para pessoas com{" "}
+          <span className={styles.heroTitleHighlight}>Necessidades Especiais</span>
         </h1>
 
         <p className={styles.heroSubtitle}>
-          Uma plataforma simples e acessível para organizar rotinas diárias com suportes visuais, acompanhar a regulação emocional e aproximar portadores e acompanhantes.
+          Uma plataforma acessível e humanizada para apoiar a rotina diária, o bem-estar, a comunicação e a segurança entre assistidos, familiares e cuidadores — respeitando necessidades motoras, visuais, auditivas, cognitivas e neurodivergentes.
         </p>
+
+        <div className={styles.heroCategories} aria-label="Áreas de apoio">
+          <span className={styles.heroChip}>♿ Mobilidade & Segurança</span>
+          <span className={styles.heroChip}>🗣️ Comunicação & Rotina</span>
+          <span className={styles.heroChip}>👁️ Acessibilidade Visual</span>
+          <span className={styles.heroChip}>🧠 Apoio Cognitivo & Neurodiversidade</span>
+        </div>
 
         <div className={styles.heroActions}>
           <Link href="/auth?mode=login" className="btn-primary" style={{ padding: "14px 28px" }}>
@@ -77,38 +82,53 @@ export default function Home() {
         </div>
       </main>
 
-      {/* 3 CARDS COM AS CORES CLÁSSICAS DO AUTISMO E REALIDADE */}
+      {/* 3 CARDS DE CUIDADO INTEGRAL */}
       <section className={styles.section}>
         <div className={styles.featuresGrid}>
-          {/* Card 1: Azul */}
+          {/* Card 1: Teal */}
           <div className={styles.featureCard}>
             <div className={styles.topAccentBlue}></div>
-            <div className={`${styles.featureIconBox} ${styles.iconBlue}`}>💙</div>
-            <h3>Área do Portador</h3>
+            <div className={`${styles.featureIconBox} ${styles.iconBlue}`}>🌟</div>
+            <h3>Área do Assistido</h3>
             <p>
-              Interface com botões grandes, rotina visual interativa com pictogramas, seletor de sentimentos e botão de pausa sensorial.
+              Interface de alto contraste com botões amplos, checklist de rotina guiada, registro rápido de bem-estar e acesso imediato a pausa respiratória ou pedido de ajuda.
             </p>
           </div>
 
-          {/* Card 2: Amarelo */}
+          {/* Card 2: Âmbar Terracota */}
           <div className={styles.featureCard}>
             <div className={styles.topAccentYellow}></div>
             <div className={`${styles.featureIconBox} ${styles.iconYellow}`}>📋</div>
             <h3>Área do Acompanhante</h3>
             <p>
-              Gestão de rotinas e metas, cerca virtual de segurança com mapa em tempo real e canal de emergência para autoridades.
+              Gestão personalizada de rotinas e metas, acompanhamento de localização com cerca virtual segura em tempo real, mensagens diretas e canal de emergência.
             </p>
           </div>
 
-          {/* Card 3: Verde */}
+          {/* Card 3: Verde Esmeralda */}
           <div className={styles.featureCard}>
             <div className={styles.topAccentGreen}></div>
             <div className={`${styles.featureIconBox} ${styles.iconGreen}`}>🤝</div>
-            <h3>Inclusão & Segurança</h3>
+            <h3>Inclusão Universal</h3>
             <p>
-              Landing pages personalizadas e exclusivas para cada perfil de usuário com total proteção e privacidade de dados.
+              Desenvolvida para atender múltiplas necessidades — deficiências físicas, sensoriais, intelectuais ou neurodivergências — com privacidade e controle por perfil.
             </p>
           </div>
+        </div>
+
+        {/* BANNER INCLUSIVO */}
+        <div className={styles.infoBanner}>
+          <h2>Tecnologia pensada para cada pessoa, no seu ritmo</h2>
+          <p>
+            Conecte assistidos, familiares, cuidadores e profissionais em um ambiente único, seguro e fácil de usar em qualquer dispositivo.
+          </p>
+          <Link
+            href="/auth?mode=cadastro"
+            className="btn-secondary"
+            style={{ background: "#ffffff", borderColor: "#ffffff" }}
+          >
+            Começar Agora
+          </Link>
         </div>
       </section>
 
@@ -116,7 +136,7 @@ export default function Home() {
       <footer className={styles.footer}>
         <div className={styles.footerContainer}>
           <div>
-            ❤️ <strong>Heart Tech</strong> • Tecnologia, acolhimento e difusão de conhecimento para famílias e cuidadores.
+            💚 <strong>Heart Tech</strong> • Tecnologia assistiva, acolhimento e autonomia para pessoas com necessidades especiais, famílias e cuidadores.
           </div>
           <ul className={styles.footerLinks}>
             <li>

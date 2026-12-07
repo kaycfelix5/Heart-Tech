@@ -27,11 +27,11 @@ var _s = __turbopack_context__.k.signature();
 /* ================================================================ */ /* AJUSTAR MAPA                                                     */ /* ================================================================ */ function AjustarMapa(t0) {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
-    if ($[0] !== "a2564758864d36dcbe89e2c72637e4f7fee14cd39424788d88b9917914a989a2") {
+    if ($[0] !== "2e7cfe328088368374dc6c1420ed829ea3db69ce1d6dd0a1965d0eb02f3a3ca9") {
         for(let $i = 0; $i < 8; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "a2564758864d36dcbe89e2c72637e4f7fee14cd39424788d88b9917914a989a2";
+        $[0] = "2e7cfe328088368374dc6c1420ed829ea3db69ce1d6dd0a1965d0eb02f3a3ca9";
     }
     const { latitude, longitude, companionLatitude, companionLongitude } = t0;
     const map = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$leaflet$2f$lib$2f$hooks$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMap"])();
@@ -104,9 +104,9 @@ _c = AjustarMapa;
         width:42px;
         height:42px;
         border-radius:50%;
-        background:#0066c0;
+        background:#0e7490;
         border:4px solid white;
-        box-shadow:0 3px 12px rgba(0,0,0,.30);
+        box-shadow:0 3px 12px rgba(15,76,92,.32);
         display:flex;
         align-items:center;
         justify-content:center;
@@ -137,16 +137,16 @@ _c = AjustarMapa;
         width:42px;
         height:42px;
         border-radius:50%;
-        background:#16a34a;
+        background:#169868;
         border:4px solid white;
-        box-shadow:0 3px 12px rgba(0,0,0,.30);
+        box-shadow:0 3px 12px rgba(15,76,92,.32);
         display:flex;
         align-items:center;
         justify-content:center;
         font-size:21px;
       "
     >
-      💙
+      🌟
     </div>
   `,
     className: "",
@@ -165,11 +165,11 @@ _c = AjustarMapa;
 });
 function MapaLocalizacao(t0) {
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(49);
-    if ($[0] !== "a2564758864d36dcbe89e2c72637e4f7fee14cd39424788d88b9917914a989a2") {
+    if ($[0] !== "2e7cfe328088368374dc6c1420ed829ea3db69ce1d6dd0a1965d0eb02f3a3ca9") {
         for(let $i = 0; $i < 49; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "a2564758864d36dcbe89e2c72637e4f7fee14cd39424788d88b9917914a989a2";
+        $[0] = "2e7cfe328088368374dc6c1420ed829ea3db69ce1d6dd0a1965d0eb02f3a3ca9";
     }
     const { latitude, longitude, companionLatitude, companionLongitude, geofence: t1, portadorNome: t2 } = t0;
     const geofence = t1 === undefined ? 150 : t1;
@@ -362,9 +362,9 @@ function MapaLocalizacao(t0) {
             ],
             radius: Number(geofence) || 150,
             pathOptions: {
-                color: "#0066c0",
-                fillColor: "#0066c0",
-                fillOpacity: 0.1,
+                color: "#0e7490",
+                fillColor: "#0e7490",
+                fillOpacity: 0.12,
                 weight: 2
             },
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$leaflet$2f$lib$2f$Popup$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Popup"], {
@@ -478,7 +478,7 @@ function MapaLocalizacao(t0) {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                         children: [
-                            "💙 ",
+                            "🌟 ",
                             portadorNome
                         ]
                     }, void 0, true, {

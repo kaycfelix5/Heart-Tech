@@ -1,126 +1,3240 @@
 (globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push([typeof document === "object" ? document.currentScript : undefined,
-"[project]/app/dashboard/dashboard.module.css [app-client] (css module)", ((__turbopack_context__) => {
+"[project]/app/components/HeartTechLogo.jsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>HeartTechLogo
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
+;
+;
+function HeartTechLogo(t0) {
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(23);
+    if ($[0] !== "2b47cd6cfac2878b138bed5eb5a3bdba49a7dd9bc592e3eac22092ab4713c3a0") {
+        for(let $i = 0; $i < 23; $i += 1){
+            $[$i] = Symbol.for("react.memo_cache_sentinel");
+        }
+        $[0] = "2b47cd6cfac2878b138bed5eb5a3bdba49a7dd9bc592e3eac22092ab4713c3a0";
+    }
+    const { size: t1, variant: t2 } = t0;
+    const size = t1 === undefined ? 38 : t1;
+    const variant = t2 === undefined ? "default" : t2;
+    const isLight = variant === "light";
+    let t3;
+    if ($[1] !== size) {
+        t3 = Math.round(size * 0.28);
+        $[1] = size;
+        $[2] = t3;
+    } else {
+        t3 = $[2];
+    }
+    const t4 = isLight ? "rgba(255, 255, 255, 0.18)" : "linear-gradient(135deg, #0f4c5c 0%, #0e7490 65%, #22b8cf 100%)";
+    const t5 = isLight ? "1px solid rgba(255, 255, 255, 0.28)" : "none";
+    const t6 = isLight ? "none" : "0 4px 12px rgba(14, 116, 144, 0.24)";
+    let t7;
+    if ($[3] !== size || $[4] !== t3 || $[5] !== t4 || $[6] !== t5 || $[7] !== t6) {
+        t7 = {
+            display: "inline-flex",
+            alignItems: "center",
+            justifyContent: "center",
+            width: size,
+            height: size,
+            borderRadius: t3,
+            background: t4,
+            border: t5,
+            boxShadow: t6,
+            flexShrink: 0
+        };
+        $[3] = size;
+        $[4] = t3;
+        $[5] = t4;
+        $[6] = t5;
+        $[7] = t6;
+        $[8] = t7;
+    } else {
+        t7 = $[8];
+    }
+    let t8;
+    if ($[9] !== size) {
+        t8 = Math.round(size * 0.6);
+        $[9] = size;
+        $[10] = t8;
+    } else {
+        t8 = $[10];
+    }
+    let t9;
+    if ($[11] !== size) {
+        t9 = Math.round(size * 0.6);
+        $[11] = size;
+        $[12] = t9;
+    } else {
+        t9 = $[12];
+    }
+    let t10;
+    if ($[13] === Symbol.for("react.memo_cache_sentinel")) {
+        t10 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+            d: "M12 20.5C12 20.5 4.2 15.6 4.2 9.7C4.2 7.1 6.2 5 8.8 5C10.3 5 11.4 5.7 12 6.7C12.6 5.7 13.7 5 15.2 5C17.8 5 19.8 7.1 19.8 9.7C19.8 15.6 12 20.5 12 20.5Z",
+            fill: "#ffffff",
+            fillOpacity: "0.96"
+        }, void 0, false, {
+            fileName: "[project]/app/components/HeartTechLogo.jsx",
+            lineNumber: 69,
+            columnNumber: 11
+        }, this);
+        $[13] = t10;
+    } else {
+        t10 = $[13];
+    }
+    const t11 = isLight ? "#0f4c5c" : "#0e7490";
+    let t12;
+    if ($[14] !== t11) {
+        t12 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+            d: "M8.5 11.5H10.3L11.3 9.4L12.8 13.4L13.8 11.5H15.5",
+            stroke: t11,
+            strokeWidth: "1.8",
+            strokeLinecap: "round",
+            strokeLinejoin: "round"
+        }, void 0, false, {
+            fileName: "[project]/app/components/HeartTechLogo.jsx",
+            lineNumber: 77,
+            columnNumber: 11
+        }, this);
+        $[14] = t11;
+        $[15] = t12;
+    } else {
+        t12 = $[15];
+    }
+    let t13;
+    if ($[16] !== t12 || $[17] !== t8 || $[18] !== t9) {
+        t13 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+            width: t8,
+            height: t9,
+            viewBox: "0 0 24 24",
+            fill: "none",
+            xmlns: "http://www.w3.org/2000/svg",
+            children: [
+                t10,
+                t12
+            ]
+        }, void 0, true, {
+            fileName: "[project]/app/components/HeartTechLogo.jsx",
+            lineNumber: 85,
+            columnNumber: 11
+        }, this);
+        $[16] = t12;
+        $[17] = t8;
+        $[18] = t9;
+        $[19] = t13;
+    } else {
+        t13 = $[19];
+    }
+    let t14;
+    if ($[20] !== t13 || $[21] !== t7) {
+        t14 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            style: t7,
+            "aria-hidden": "true",
+            children: t13
+        }, void 0, false, {
+            fileName: "[project]/app/components/HeartTechLogo.jsx",
+            lineNumber: 95,
+            columnNumber: 11
+        }, this);
+        $[20] = t13;
+        $[21] = t7;
+        $[22] = t14;
+    } else {
+        t14 = $[22];
+    }
+    return t14;
+}
+_c = HeartTechLogo;
+var _c;
+__turbopack_context__.k.register(_c, "HeartTechLogo");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/app/components/landing/AdminPanel.jsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>AdminPanel
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/landing/landing.module.css [app-client] (css module)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+function createFallbackLog(newLog) {
+    return {
+        id: Date.now(),
+        time: new Date().toLocaleTimeString("pt-BR"),
+        ...newLog
+    };
+}
+function AdminPanel({ addToast, portadoresGlobais = [], refreshPortadores }) {
+    _s();
+    const [adminTab, setAdminTab] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("overview");
+    const [usersList, setUsersList] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([]);
+    const [searchTerm, setSearchTerm] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
+    const [roleFilter, setRoleFilter] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("all");
+    const [showAddUserModal, setShowAddUserModal] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [newUserData, setNewUserData] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
+        name: "",
+        email: "",
+        role: "acompanhante",
+        phone: "",
+        password: "",
+        birthDate: ""
+    });
+    const [showAddPortadorModal, setShowAddPortadorModal] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [newPortadorData, setNewPortadorData] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
+        userId: "",
+        nome: "",
+        idade: "",
+        condicao: "",
+        deviceId: "",
+        local: "Casa",
+        geofenceMax: 150
+    });
+    const [broadcastMsg, setBroadcastMsg] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
+    const [broadcastType, setBroadcastType] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("info");
+    const [logs, setLogs] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([]);
+    const fetchServerData = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
+        "AdminPanel.useCallback[fetchServerData]": async ()=>{
+            try {
+                const res = await fetch("/api/db", {
+                    cache: "no-store"
+                });
+                if (!res.ok) return;
+                const data = await res.json();
+                if (Array.isArray(data.users)) {
+                    setUsersList(data.users);
+                }
+                if (Array.isArray(data.logs)) {
+                    setLogs(data.logs);
+                }
+            } catch (err) {
+                console.error("Erro ao sincronizar com o banco de dados:", err);
+                setUsersList([]);
+                setLogs([]);
+            }
+        }
+    }["AdminPanel.useCallback[fetchServerData]"], []);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "AdminPanel.useEffect": ()=>{
+            let active = true;
+            const load = {
+                "AdminPanel.useEffect.load": async ()=>{
+                    try {
+                        const res_0 = await fetch("/api/db", {
+                            cache: "no-store"
+                        });
+                        if (!res_0.ok || !active) return;
+                        const data_0 = await res_0.json();
+                        if (!active) return;
+                        if (Array.isArray(data_0.users)) setUsersList(data_0.users);
+                        if (Array.isArray(data_0.logs)) setLogs(data_0.logs);
+                    } catch (err_0) {
+                        console.error("Erro ao sincronizar com o banco de dados:", err_0);
+                    }
+                }
+            }["AdminPanel.useEffect.load"];
+            load();
+            return ({
+                "AdminPanel.useEffect": ()=>{
+                    active = false;
+                }
+            })["AdminPanel.useEffect"];
+        }
+    }["AdminPanel.useEffect"], []);
+    const registrarLog = async (newLog)=>{
+        const fallbackLog = createFallbackLog(newLog);
+        try {
+            const res_1 = await fetch("/api/db", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    newLog
+                })
+            });
+            const data_1 = await res_1.json();
+            if (res_1.ok && data_1.log) {
+                setLogs((prev)=>[
+                        data_1.log,
+                        ...prev
+                    ]);
+                return;
+            }
+        } catch (err_1) {
+            console.warn("Aviso ao salvar log no servidor:", err_1);
+        }
+        setLogs((prev_0)=>[
+                fallbackLog,
+                ...prev_0
+            ]);
+    };
+    const handleCreateUser = async (e)=>{
+        e.preventDefault();
+        if (!newUserData.name.trim() || !newUserData.password.trim()) {
+            addToast("⚠️", "Campos obrigatórios", "Preencha nome e senha.", "#f59e0b");
+            return;
+        }
+        try {
+            const res_2 = await fetch("/api/users", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(newUserData)
+            });
+            const data_2 = await res_2.json();
+            if (!res_2.ok) {
+                addToast("❌", "Erro no cadastro", data_2.error || "Não foi possível criar o usuário.", "#ef4444");
+                return;
+            }
+            const createdUser = data_2.user;
+            setUsersList((prev_1)=>[
+                    ...prev_1,
+                    createdUser
+                ]);
+            if (createdUser.role === "portador" && refreshPortadores) {
+                await refreshPortadores();
+            }
+            setNewUserData({
+                name: "",
+                email: "",
+                role: "acompanhante",
+                phone: "",
+                password: "",
+                birthDate: ""
+            });
+            setShowAddUserModal(false);
+            addToast("✅", "Usuário cadastrado!", `${createdUser.name} adicionado ao banco de dados.`, "#16a34a");
+            await registrarLog({
+                type: "USER_CREATE",
+                user: "Admin",
+                action: `Usuário '${createdUser.name}' cadastrado (${createdUser.role})`,
+                level: "success"
+            });
+        } catch (err_2) {
+            console.error("Erro ao criar usuário:", err_2);
+            addToast("❌", "Servidor indisponível", "O usuário não foi criado. Verifique a conexão com o banco de dados.", "#ef4444");
+        }
+    };
+    const handleDeleteUser = async (userToDelete)=>{
+        if (userToDelete.role === "administrador") {
+            addToast("❌", "Ação não permitida", "Não é possível excluir o Administrador principal.", "#ef4444");
+            return;
+        }
+        if (!confirm(`Tem certeza que deseja remover o usuário "${userToDelete.name}"?`)) {
+            return;
+        }
+        try {
+            const res_3 = await fetch("/api/users", {
+                method: "DELETE",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    name: userToDelete.name,
+                    id: userToDelete.id
+                })
+            });
+            const data_3 = await res_3.json();
+            if (!res_3.ok || !data_3.success) {
+                addToast("❌", "Não foi possível excluir", data_3.error || "O usuário não foi removido.", "#ef4444");
+                return;
+            }
+        } catch (err_3) {
+            console.error("Erro ao excluir na API:", err_3);
+            addToast("❌", "Servidor indisponível", "O usuário não foi removido.", "#ef4444");
+            return;
+        }
+        setUsersList((prev_2)=>prev_2.filter((u)=>u.id !== userToDelete.id));
+        if (refreshPortadores) {
+            await refreshPortadores();
+        }
+        addToast("🗑️", "Usuário removido", `${userToDelete.name} foi removido do banco de dados.`, "#e11d48");
+        await registrarLog({
+            type: "USER_DELETE",
+            user: "Admin",
+            action: `Usuário '${userToDelete.name}' excluído`,
+            level: "warning"
+        });
+    };
+    const handleCreatePortador = async (e_0)=>{
+        e_0.preventDefault();
+        const selectedUser = usersList.find((u_0)=>String(u_0.id) === String(newPortadorData.userId));
+        if (!selectedUser || selectedUser.role !== "portador") {
+            addToast("⚠️", "Usuário portador necessário", "Primeiro crie um usuário com o perfil Portador e depois registre os detalhes dele.", "#f59e0b");
+            return;
+        }
+        try {
+            const response = await fetch("/api/portadores", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    userId: selectedUser.id,
+                    idade: newPortadorData.idade,
+                    condicao: newPortadorData.condicao,
+                    deviceId: newPortadorData.deviceId.trim() || null,
+                    local: newPortadorData.local,
+                    geofenceMax: Number(newPortadorData.geofenceMax) || 150
+                })
+            });
+            const data_4 = await response.json();
+            if (!response.ok || !data_4.success) {
+                throw new Error(data_4.error || "Não foi possível salvar o portador.");
+            }
+            if (refreshPortadores) {
+                await refreshPortadores();
+            }
+            setNewPortadorData({
+                userId: "",
+                nome: "",
+                idade: "",
+                condicao: "",
+                deviceId: "",
+                local: "Casa",
+                geofenceMax: 150
+            });
+            setShowAddPortadorModal(false);
+            addToast("✨", "Portador registrado!", `${selectedUser.name} foi cadastrado sem criar vínculo automático com acompanhante.`, "#16a34a");
+            await registrarLog({
+                type: "PORTADOR_ADD",
+                user: "Admin",
+                action: `Perfil do portador '${selectedUser.name}' configurado sem vínculo automático`,
+                level: "success"
+            });
+        } catch (error) {
+            console.error("Erro ao criar/configurar portador:", error);
+            addToast("❌", "Erro no cadastro do portador", error.message, "#ef4444");
+        }
+    };
+    const handleSendBroadcast = async (e_1)=>{
+        e_1.preventDefault();
+        if (!broadcastMsg.trim()) return;
+        const msg = broadcastMsg.trim();
+        addToast("📢", "Comunicado Transmitido!", msg, broadcastType === "alert" ? "#d93848" : "#0e7490");
+        setBroadcastMsg("");
+        await registrarLog({
+            type: "BROADCAST",
+            user: "Admin",
+            action: `Alerta global emitido: "${msg}"`,
+            level: "warning"
+        });
+    };
+    const handleSyncAll = async ()=>{
+        await fetchServerData();
+        if (refreshPortadores) {
+            await refreshPortadores();
+        }
+        addToast("🔄", "Sincronização executada", "Dados atualizados a partir do PostgreSQL.", "#16a34a");
+    };
+    const filteredUsers = usersList.filter((u_1)=>{
+        const matchesSearch = u_1.name?.toLowerCase().includes(searchTerm.toLowerCase()) || u_1.email?.toLowerCase().includes(searchTerm.toLowerCase());
+        const matchesRole = roleFilter === "all" || u_1.role === roleFilter;
+        return matchesSearch && matchesRole;
+    });
+    const countAcomp = usersList.filter((u_2)=>u_2.role === "acompanhante").length;
+    const countPortadores = usersList.filter((u_3)=>u_3.role === "portador").length;
+    const countAdmins = usersList.filter((u_4)=>u_4.role === "administrador").length;
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        style: {
+            animation: "fadeIn 0.3s ease"
+        },
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                    marginBottom: 24,
+                    flexWrap: "wrap",
+                    gap: 14
+                },
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                style: {
+                                    fontSize: "1.75rem",
+                                    fontWeight: 900,
+                                    color: "#0f4c5c",
+                                    marginBottom: 4
+                                },
+                                children: "🛡️ Painel de Controle Administrativo"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 282,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                style: {
+                                    color: "#64748b",
+                                    fontSize: "0.95rem"
+                                },
+                                children: "Supervisão geral, governança de usuários, telemetria GPS e gestão de portadores."
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 290,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 281,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        style: {
+                            display: "flex",
+                            gap: 10
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                onClick: ()=>setShowAddUserModal(true),
+                                className: "btn-primary",
+                                style: {
+                                    padding: "10px 18px",
+                                    fontSize: "0.88rem"
+                                },
+                                children: "➕ Novo Usuário"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 302,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                onClick: ()=>setShowAddPortadorModal(true),
+                                className: "btn-secondary",
+                                style: {
+                                    padding: "10px 18px",
+                                    fontSize: "0.88rem"
+                                },
+                                children: "🌟 Novo Portador"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 309,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 298,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 273,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatsGrid,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatCard,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    display: "flex",
+                                    justifyContent: "space-between",
+                                    alignItems: "flex-start",
+                                    marginBottom: 8
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            fontSize: "1.8rem"
+                                        },
+                                        children: "👥"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 326,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            background: "#e0f2fe",
+                                            color: "#0369a1",
+                                            padding: "4px 8px",
+                                            borderRadius: 9999,
+                                            fontSize: "0.75rem",
+                                            fontWeight: 800
+                                        },
+                                        children: "Total"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 329,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 320,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatVal,
+                                children: usersList.length
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 340,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatLbl,
+                                children: "Usuários Cadastrados"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 341,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    marginTop: 8,
+                                    fontSize: "0.78rem",
+                                    color: "#64748b"
+                                },
+                                children: [
+                                    countAcomp,
+                                    " Acompanhantes • ",
+                                    countPortadores,
+                                    " Portadores • ",
+                                    countAdmins,
+                                    " Admin"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 342,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 319,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatCard,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    display: "flex",
+                                    justifyContent: "space-between",
+                                    alignItems: "flex-start",
+                                    marginBottom: 8
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            fontSize: "1.8rem"
+                                        },
+                                        children: "🌟"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 358,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            background: "#e8f8f1",
+                                            color: "#169868",
+                                            padding: "4px 8px",
+                                            borderRadius: 9999,
+                                            fontSize: "0.75rem",
+                                            fontWeight: 800
+                                        },
+                                        children: "Ativos"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 361,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 352,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatVal,
+                                style: {
+                                    color: "#169868"
+                                },
+                                children: portadoresGlobais.length
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 372,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatLbl,
+                                children: "Portadores em Acompanhamento"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 377,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    marginTop: 8,
+                                    fontSize: "0.78rem",
+                                    color: "#64748b"
+                                },
+                                children: "100% com dados e rotinas mapeadas"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 378,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 351,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatCard,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    display: "flex",
+                                    justifyContent: "space-between",
+                                    alignItems: "flex-start",
+                                    marginBottom: 8
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            fontSize: "1.8rem"
+                                        },
+                                        children: "🛰️"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 394,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            background: "#fef3c7",
+                                            color: "#b45309",
+                                            padding: "4px 8px",
+                                            borderRadius: 9999,
+                                            fontSize: "0.75rem",
+                                            fontWeight: 800
+                                        },
+                                        children: "Operacional"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 397,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 388,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatVal,
+                                style: {
+                                    color: "#d97724"
+                                },
+                                children: "99.9%"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 408,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatLbl,
+                                children: "Uptime Telemetria & GPS"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 413,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    marginTop: 8,
+                                    fontSize: "0.78rem",
+                                    color: "#64748b"
+                                },
+                                children: "Serviço de geolocalização e alertas online"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 414,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 387,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 318,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    display: "flex",
+                    gap: 10,
+                    borderBottom: "2px solid #e2e8f0",
+                    paddingBottom: 12,
+                    marginBottom: 24,
+                    overflowX: "auto"
+                },
+                children: [
+                    {
+                        id: "overview",
+                        label: "📊 Visão Geral",
+                        count: null
+                    },
+                    {
+                        id: "users",
+                        label: "👥 Gestão de Usuários",
+                        count: usersList.length
+                    },
+                    {
+                        id: "portadores",
+                        label: "🌟 Assistidos / Portadores",
+                        count: portadoresGlobais.length
+                    },
+                    {
+                        id: "logs",
+                        label: "📋 Logs de Auditoria",
+                        count: logs.length
+                    },
+                    {
+                        id: "broadcast",
+                        label: "📢 Transmissão de Alertas",
+                        count: null
+                    }
+                ].map((t)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        type: "button",
+                        onClick: ()=>setAdminTab(t.id),
+                        style: {
+                            padding: "8px 16px",
+                            borderRadius: 9999,
+                            border: "none",
+                            background: adminTab === t.id ? "#0e7490" : "#eef4f6",
+                            color: adminTab === t.id ? "#ffffff" : "#475569",
+                            fontWeight: 700,
+                            fontSize: "0.88rem",
+                            cursor: "pointer",
+                            transition: "all 0.2s ease",
+                            display: "flex",
+                            alignItems: "center",
+                            gap: 6,
+                            whiteSpace: "nowrap"
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                children: t.label
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 467,
+                                columnNumber: 13
+                            }, this),
+                            t.count !== null && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                style: {
+                                    background: adminTab === t.id ? "rgba(255,255,255,0.25)" : "#cbd5e1",
+                                    padding: "2px 7px",
+                                    borderRadius: 9999,
+                                    fontSize: "0.72rem"
+                                },
+                                children: t.count
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 468,
+                                columnNumber: 34
+                            }, this)
+                        ]
+                    }, t.id, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 452,
+                        columnNumber: 19
+                    }, this))
+            }, void 0, false, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 424,
+                columnNumber: 7
+            }, this),
+            adminTab === "overview" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+                    gap: 20
+                },
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        style: {
+                            background: "white",
+                            padding: 24,
+                            borderRadius: 16,
+                            border: "1px solid #e2e8f0"
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                style: {
+                                    fontSize: "1.15rem",
+                                    fontWeight: 800,
+                                    color: "#0f4c5c",
+                                    marginBottom: 14
+                                },
+                                children: "📡 Status da Infraestrutura"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 490,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    display: "flex",
+                                    flexDirection: "column",
+                                    gap: 12
+                                },
+                                children: [
+                                    "Banco de Dados PostgreSQL",
+                                    "Serviço de Geofencing & Cercas Virtuais",
+                                    "Protocolo de Telemetria Pulseira (/api/location)",
+                                    "Linha Direta de Emergência (190 / 192 / 193)"
+                                ].map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        style: {
+                                            display: "flex",
+                                            justifyContent: "space-between",
+                                            alignItems: "center",
+                                            padding: "10px 14px",
+                                            background: "#f8fafc",
+                                            borderRadius: 8
+                                        },
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                style: {
+                                                    fontSize: "0.88rem",
+                                                    fontWeight: 600
+                                                },
+                                                children: item
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 512,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                style: {
+                                                    color: "#16a34a",
+                                                    fontWeight: 700,
+                                                    fontSize: "0.82rem"
+                                                },
+                                                children: [
+                                                    "● ",
+                                                    index === 3 ? "Pronto" : "Ativo"
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 516,
+                                                columnNumber: 19
+                                            }, this)
+                                        ]
+                                    }, item, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 504,
+                                        columnNumber: 210
+                                    }, this))
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 499,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 484,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        style: {
+                            background: "white",
+                            padding: 24,
+                            borderRadius: 16,
+                            border: "1px solid #e2e8f0"
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                style: {
+                                    fontSize: "1.15rem",
+                                    fontWeight: 800,
+                                    color: "#0f4c5c",
+                                    marginBottom: 14
+                                },
+                                children: "⚡ Ações Rápidas de Manutenção"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 533,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    display: "flex",
+                                    flexDirection: "column",
+                                    gap: 10
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        type: "button",
+                                        onClick: handleSyncAll,
+                                        className: "btn-secondary",
+                                        style: {
+                                            justifyContent: "flex-start",
+                                            padding: "12px 16px"
+                                        },
+                                        children: "🔄 Sincronizar Dados com PostgreSQL"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 547,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        type: "button",
+                                        onClick: ()=>{
+                                            localStorage.removeItem("nc_users");
+                                            localStorage.removeItem("nc_portadores");
+                                            localStorage.removeItem("nc_disponiveis");
+                                            handleSyncAll();
+                                        },
+                                        className: "btn-secondary",
+                                        style: {
+                                            justifyContent: "flex-start",
+                                            padding: "12px 16px",
+                                            color: "#dc2626",
+                                            borderColor: "#fecdd3"
+                                        },
+                                        children: "🧹 Limpar Cache Local do Navegador"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 554,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 542,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 527,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 479,
+                columnNumber: 35
+            }, this),
+            adminTab === "users" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        style: {
+                            display: "flex",
+                            gap: 12,
+                            marginBottom: 18,
+                            flexWrap: "wrap",
+                            justifyContent: "space-between"
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                type: "text",
+                                placeholder: "🔍 Buscar por nome ou e-mail...",
+                                value: searchTerm,
+                                onChange: (e_2)=>setSearchTerm(e_2.target.value),
+                                style: {
+                                    flex: "1 1 260px",
+                                    padding: "10px 14px",
+                                    borderRadius: 10,
+                                    border: "1.5px solid #cbd5e1",
+                                    fontSize: "0.9rem"
+                                }
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 579,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                                value: roleFilter,
+                                onChange: (e_3)=>setRoleFilter(e_3.target.value),
+                                style: {
+                                    padding: "10px 16px",
+                                    borderRadius: 10,
+                                    border: "1.5px solid #cbd5e1",
+                                    fontSize: "0.9rem",
+                                    fontWeight: 600,
+                                    background: "white"
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "all",
+                                        children: [
+                                            "Todos os Papéis (",
+                                            usersList.length,
+                                            ")"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 595,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "acompanhante",
+                                        children: [
+                                            "Acompanhantes (",
+                                            countAcomp,
+                                            ")"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 596,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "portador",
+                                        children: [
+                                            "Portadores (",
+                                            countPortadores,
+                                            ")"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 597,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "administrador",
+                                        children: [
+                                            "Administradores (",
+                                            countAdmins,
+                                            ")"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 598,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 587,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 572,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].tableContainer,
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].userTable,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("thead", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                children: "Nome"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 606,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                children: "Papel"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 607,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                children: "E-mail"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 608,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                children: "Telefone"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 609,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                                style: {
+                                                    textAlign: "right"
+                                                },
+                                                children: "Ações"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 610,
+                                                columnNumber: 19
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 605,
+                                        columnNumber: 17
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 604,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
+                                    children: filteredUsers.length > 0 ? filteredUsers.map((u_5)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                            children: u_5.name
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                            lineNumber: 619,
+                                                            columnNumber: 25
+                                                        }, this),
+                                                        u_5.birthDate && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            style: {
+                                                                fontSize: "0.75rem",
+                                                                color: "#64748b"
+                                                            },
+                                                            children: [
+                                                                "Nasc: ",
+                                                                String(u_5.birthDate).slice(0, 10)
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                            lineNumber: 620,
+                                                            columnNumber: 43
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 618,
+                                                    columnNumber: 23
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        className: u_5.role === "administrador" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAdmin : u_5.role === "acompanhante" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAcompanhante : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgePortador,
+                                                        style: {
+                                                            textTransform: "capitalize",
+                                                            fontSize: "0.78rem"
+                                                        },
+                                                        children: u_5.role
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                        lineNumber: 629,
+                                                        columnNumber: 25
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 628,
+                                                    columnNumber: 23
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    children: u_5.email || "—"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 637,
+                                                    columnNumber: 23
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    children: u_5.phone || "—"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 638,
+                                                    columnNumber: 23
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                                    style: {
+                                                        textAlign: "right"
+                                                    },
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                        type: "button",
+                                                        onClick: ()=>handleDeleteUser(u_5),
+                                                        style: {
+                                                            background: "transparent",
+                                                            border: "none",
+                                                            color: "#ef4444",
+                                                            cursor: "pointer",
+                                                            fontSize: "1.1rem",
+                                                            padding: "4px 8px"
+                                                        },
+                                                        title: "Remover Usuário",
+                                                        children: "🗑️"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                        lineNumber: 643,
+                                                        columnNumber: 25
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 640,
+                                                    columnNumber: 23
+                                                }, this)
+                                            ]
+                                        }, u_5.id, true, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 617,
+                                            columnNumber: 70
+                                        }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                            colSpan: 5,
+                                            style: {
+                                                textAlign: "center",
+                                                padding: 30,
+                                                color: "#64748b"
+                                            },
+                                            children: "Nenhum usuário encontrado com os filtros aplicados."
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 655,
+                                            columnNumber: 21
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 654,
+                                        columnNumber: 30
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 616,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 603,
+                            columnNumber: 13
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 602,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 571,
+                columnNumber: 32
+            }, this),
+            adminTab === "portadores" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+                    gap: 18
+                },
+                children: portadoresGlobais.length > 0 ? portadoresGlobais.map((p)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        style: {
+                            background: "white",
+                            padding: 20,
+                            borderRadius: 16,
+                            border: "1px solid #e2e8f0",
+                            display: "flex",
+                            flexDirection: "column",
+                            gap: 10
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    display: "flex",
+                                    justifyContent: "space-between",
+                                    alignItems: "center"
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        style: {
+                                            display: "flex",
+                                            alignItems: "center",
+                                            gap: 10
+                                        },
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                style: {
+                                                    fontSize: "1.8rem"
+                                                },
+                                                children: p.humorEmoji || "🙂"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 692,
+                                                columnNumber: 21
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                        style: {
+                                                            fontSize: "1.05rem",
+                                                            color: "#0f4c5c"
+                                                        },
+                                                        children: p.nome
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                        lineNumber: 696,
+                                                        columnNumber: 23
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        style: {
+                                                            fontSize: "0.78rem",
+                                                            color: "#64748b"
+                                                        },
+                                                        children: [
+                                                            p.idade || "Idade não informada",
+                                                            " •",
+                                                            " ",
+                                                            p.condicao || "Sem condição informada"
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                        lineNumber: 702,
+                                                        columnNumber: 23
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 695,
+                                                columnNumber: 21
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 687,
+                                        columnNumber: 19
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            background: "#dcfce7",
+                                            color: "#166534",
+                                            padding: "3px 8px",
+                                            borderRadius: 9999,
+                                            fontSize: "0.72rem",
+                                            fontWeight: 700
+                                        },
+                                        children: [
+                                            "🔋 ",
+                                            p.bateria ?? 100,
+                                            "%"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 712,
+                                        columnNumber: 19
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 682,
+                                columnNumber: 17
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    fontSize: "0.82rem",
+                                    color: "#475569",
+                                    background: "#f8fafc",
+                                    padding: "10px 12px",
+                                    borderRadius: 8
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            "📍 ",
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                children: "Local Atual:"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 732,
+                                                columnNumber: 24
+                                            }, this),
+                                            " ",
+                                            p.local || "Não informado"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 731,
+                                        columnNumber: 19
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            "🛡️ ",
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                children: "Cerca Geofence:"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 735,
+                                                columnNumber: 25
+                                            }, this),
+                                            " até ",
+                                            p.geofenceMax || 150,
+                                            "m"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 734,
+                                        columnNumber: 19
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            "⌚ ",
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                children: "Pulseira:"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 738,
+                                                columnNumber: 23
+                                            }, this),
+                                            " ",
+                                            p.deviceId || "Não vinculada"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 737,
+                                        columnNumber: 19
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            "📋 ",
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                                children: "Rotinas Ativas:"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 741,
+                                                columnNumber: 24
+                                            }, this),
+                                            " ",
+                                            p.rotinas?.length || 0,
+                                            " cadastradas"
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 740,
+                                        columnNumber: 19
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 724,
+                                columnNumber: 17
+                            }, this)
+                        ]
+                    }, p.id, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 673,
+                        columnNumber: 70
+                    }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    style: {
+                        background: "white",
+                        padding: 36,
+                        borderRadius: 16,
+                        border: "1.5px dashed #cbd5e1",
+                        textAlign: "center",
+                        gridColumn: "1 / -1",
+                        color: "#64748b"
+                    },
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            style: {
+                                fontSize: "2rem",
+                                marginBottom: 8
+                            },
+                            children: "🌟"
+                        }, void 0, false, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 753,
+                            columnNumber: 15
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            style: {
+                                fontWeight: 600
+                            },
+                            children: "Nenhum portador registrado no momento."
+                        }, void 0, false, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 757,
+                            columnNumber: 15
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            style: {
+                                fontSize: "0.82rem",
+                                marginTop: 4
+                            },
+                            children: 'Clique em "🌟 Novo Portador" acima para cadastrar um assistido no sistema.'
+                        }, void 0, false, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 760,
+                            columnNumber: 15
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                    lineNumber: 744,
+                    columnNumber: 25
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 668,
+                columnNumber: 37
+            }, this),
+            adminTab === "logs" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    background: "white",
+                    padding: 24,
+                    borderRadius: 16,
+                    border: "1px solid #e2e8f0"
+                },
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                        style: {
+                            fontSize: "1.15rem",
+                            fontWeight: 800,
+                            color: "#0f4c5c",
+                            marginBottom: 16
+                        },
+                        children: "📋 Registros de Auditoria e Telemetria em Tempo Real"
+                    }, void 0, false, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 775,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        style: {
+                            display: "flex",
+                            flexDirection: "column",
+                            gap: 10
+                        },
+                        children: logs.length > 0 ? logs.map((l)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                style: {
+                                    display: "flex",
+                                    alignItems: "center",
+                                    gap: 14,
+                                    padding: "10px 14px",
+                                    background: "#f8fafc",
+                                    borderRadius: 8,
+                                    borderLeft: `4px solid ${l.level === "success" ? "#16a34a" : l.level === "warning" ? "#f59e0b" : "#0e7490"}`
+                                },
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            fontFamily: "monospace",
+                                            fontSize: "0.78rem",
+                                            color: "#64748b",
+                                            minWidth: 65
+                                        },
+                                        children: l.time
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 798,
+                                        columnNumber: 19
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            background: "#e2e8f0",
+                                            padding: "2px 6px",
+                                            borderRadius: 4,
+                                            fontSize: "0.72rem",
+                                            fontWeight: 800
+                                        },
+                                        children: l.type
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 807,
+                                        columnNumber: 19
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            fontSize: "0.85rem",
+                                            color: "#1e293b",
+                                            flex: 1
+                                        },
+                                        children: l.action
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 817,
+                                        columnNumber: 19
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        style: {
+                                            fontSize: "0.75rem",
+                                            color: "#64748b"
+                                        },
+                                        children: l.user
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 825,
+                                        columnNumber: 19
+                                    }, this)
+                                ]
+                            }, l.id, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 789,
+                                columnNumber: 46
+                            }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            style: {
+                                textAlign: "center",
+                                padding: "30px 10px",
+                                color: "#64748b",
+                                fontSize: "0.9rem"
+                            },
+                            children: "Nenhum evento registrado ainda nesta sessão."
+                        }, void 0, false, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 829,
+                            columnNumber: 27
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 784,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 769,
+                columnNumber: 31
+            }, this),
+            adminTab === "broadcast" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    background: "white",
+                    padding: 28,
+                    borderRadius: 16,
+                    border: "1px solid #e2e8f0",
+                    maxWidth: 640
+                },
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                        style: {
+                            fontSize: "1.2rem",
+                            fontWeight: 800,
+                            color: "#0f4c5c",
+                            marginBottom: 6
+                        },
+                        children: "📢 Transmissão de Comunicado Global"
+                    }, void 0, false, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 847,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        style: {
+                            color: "#64748b",
+                            fontSize: "0.88rem",
+                            marginBottom: 20
+                        },
+                        children: "Envie uma notificação instantânea para a tela de todos os acompanhantes e portadores ativos na plataforma."
+                    }, void 0, false, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 856,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
+                        onSubmit: handleSendBroadcast,
+                        style: {
+                            display: "flex",
+                            flexDirection: "column",
+                            gap: 14
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                        style: {
+                                            display: "block",
+                                            fontSize: "0.85rem",
+                                            fontWeight: 700,
+                                            color: "#334155",
+                                            marginBottom: 6
+                                        },
+                                        children: "Tipo de Alerta"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 871,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                                        value: broadcastType,
+                                        onChange: (e_4)=>setBroadcastType(e_4.target.value),
+                                        style: {
+                                            width: "100%",
+                                            padding: "10px 14px",
+                                            borderRadius: 10,
+                                            border: "1.5px solid #cbd5e1",
+                                            fontSize: "0.9rem"
+                                        },
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                value: "info",
+                                                children: "ℹ️ Informativo / Comunicado Padrão"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 888,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                value: "alert",
+                                                children: "⚠️ Alerta Geral / Manutenção"
+                                            }, void 0, false, {
+                                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                lineNumber: 889,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 881,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 870,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                        style: {
+                                            display: "block",
+                                            fontSize: "0.85rem",
+                                            fontWeight: 700,
+                                            color: "#334155",
+                                            marginBottom: 6
+                                        },
+                                        children: "Mensagem"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 894,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
+                                        rows: 4,
+                                        value: broadcastMsg,
+                                        onChange: (e_5)=>setBroadcastMsg(e_5.target.value),
+                                        placeholder: "Digite a mensagem a ser transmitida...",
+                                        style: {
+                                            width: "100%",
+                                            padding: "12px",
+                                            borderRadius: 10,
+                                            border: "1.5px solid #cbd5e1",
+                                            fontSize: "0.9rem",
+                                            resize: "vertical"
+                                        },
+                                        required: true
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                        lineNumber: 904,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 893,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "submit",
+                                className: "btn-primary",
+                                style: {
+                                    padding: "12px",
+                                    fontSize: "0.95rem"
+                                },
+                                children: "🚀 Transmitir para Todos os Usuários"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                lineNumber: 914,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                        lineNumber: 865,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 840,
+                columnNumber: 36
+            }, this),
+            showAddUserModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
+                onClick: ()=>setShowAddUserModal(false),
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
+                    onClick: (e_6)=>e_6.stopPropagation(),
+                    style: {
+                        maxWidth: 480
+                    },
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalHeader,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                    style: {
+                                        fontSize: "1.25rem",
+                                        fontWeight: 800,
+                                        color: "#0f4c5c"
+                                    },
+                                    children: "➕ Cadastrar Novo Usuário"
+                                }, void 0, false, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 928,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                    type: "button",
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].closeModalBtn,
+                                    onClick: ()=>setShowAddUserModal(false),
+                                    children: "✕"
+                                }, void 0, false, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 936,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 927,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
+                            onSubmit: handleCreateUser,
+                            style: {
+                                display: "flex",
+                                flexDirection: "column",
+                                gap: 12,
+                                marginTop: 14
+                            },
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            style: {
+                                                display: "block",
+                                                fontSize: "0.82rem",
+                                                fontWeight: 700,
+                                                color: "#334155",
+                                                marginBottom: 4
+                                            },
+                                            children: "Nome Completo *"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 948,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                            type: "text",
+                                            required: true,
+                                            value: newUserData.name,
+                                            onChange: (e_7)=>setNewUserData({
+                                                    ...newUserData,
+                                                    name: e_7.target.value
+                                                }),
+                                            style: {
+                                                width: "100%",
+                                                padding: "10px",
+                                                borderRadius: 8,
+                                                border: "1.5px solid #cbd5e1",
+                                                fontSize: "0.9rem"
+                                            }
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 958,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 947,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            style: {
+                                                display: "block",
+                                                fontSize: "0.82rem",
+                                                fontWeight: 700,
+                                                color: "#334155",
+                                                marginBottom: 4
+                                            },
+                                            children: "Papel no Sistema"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 971,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                                            value: newUserData.role,
+                                            onChange: (e_8)=>setNewUserData({
+                                                    ...newUserData,
+                                                    role: e_8.target.value
+                                                }),
+                                            style: {
+                                                width: "100%",
+                                                padding: "10px",
+                                                borderRadius: 8,
+                                                border: "1.5px solid #cbd5e1",
+                                                fontSize: "0.9rem"
+                                            },
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                    value: "acompanhante",
+                                                    children: "Acompanhante / Cuidador"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 991,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                    value: "portador",
+                                                    children: "Portador / Assistido"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 992,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 981,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 970,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    style: {
+                                        display: "grid",
+                                        gridTemplateColumns: "1fr 1fr",
+                                        gap: 10
+                                    },
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                    style: {
+                                                        display: "block",
+                                                        fontSize: "0.82rem",
+                                                        fontWeight: 700,
+                                                        color: "#334155",
+                                                        marginBottom: 4
+                                                    },
+                                                    children: "E-mail"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1002,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                    type: "email",
+                                                    value: newUserData.email,
+                                                    onChange: (e_9)=>setNewUserData({
+                                                            ...newUserData,
+                                                            email: e_9.target.value
+                                                        }),
+                                                    style: {
+                                                        width: "100%",
+                                                        padding: "10px",
+                                                        borderRadius: 8,
+                                                        border: "1.5px solid #cbd5e1",
+                                                        fontSize: "0.9rem"
+                                                    }
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1012,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1001,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                    style: {
+                                                        display: "block",
+                                                        fontSize: "0.82rem",
+                                                        fontWeight: 700,
+                                                        color: "#334155",
+                                                        marginBottom: 4
+                                                    },
+                                                    children: "Telefone"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1025,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                    type: "text",
+                                                    value: newUserData.phone,
+                                                    onChange: (e_10)=>setNewUserData({
+                                                            ...newUserData,
+                                                            phone: e_10.target.value
+                                                        }),
+                                                    style: {
+                                                        width: "100%",
+                                                        padding: "10px",
+                                                        borderRadius: 8,
+                                                        border: "1.5px solid #cbd5e1",
+                                                        fontSize: "0.9rem"
+                                                    }
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1035,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1024,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 996,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            style: {
+                                                display: "block",
+                                                fontSize: "0.82rem",
+                                                fontWeight: 700,
+                                                color: "#334155",
+                                                marginBottom: 4
+                                            },
+                                            children: "Senha de Acesso *"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1049,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                            type: "password",
+                                            required: true,
+                                            minLength: 6,
+                                            value: newUserData.password,
+                                            onChange: (e_11)=>setNewUserData({
+                                                    ...newUserData,
+                                                    password: e_11.target.value
+                                                }),
+                                            style: {
+                                                width: "100%",
+                                                padding: "10px",
+                                                borderRadius: 8,
+                                                border: "1.5px solid #cbd5e1",
+                                                fontSize: "0.9rem"
+                                            }
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1059,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1048,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    style: {
+                                        display: "grid",
+                                        gridTemplateColumns: "1fr 1fr",
+                                        gap: 10,
+                                        marginTop: 10
+                                    },
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            type: "button",
+                                            onClick: ()=>setShowAddUserModal(false),
+                                            className: "btn-secondary",
+                                            children: "Cancelar"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1077,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            type: "submit",
+                                            className: "btn-primary",
+                                            children: "Salvar Usuário"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1080,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1071,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 941,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                    lineNumber: 924,
+                    columnNumber: 11
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 923,
+                columnNumber: 28
+            }, this),
+            showAddPortadorModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
+                onClick: ()=>setShowAddPortadorModal(false),
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
+                    onClick: (e_12)=>e_12.stopPropagation(),
+                    style: {
+                        maxWidth: 480
+                    },
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalHeader,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                    style: {
+                                        fontSize: "1.25rem",
+                                        fontWeight: 800,
+                                        color: "#0f4c5c"
+                                    },
+                                    children: "🌟 Registrar Portador no Sistema"
+                                }, void 0, false, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1093,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                    type: "button",
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].closeModalBtn,
+                                    onClick: ()=>setShowAddPortadorModal(false),
+                                    children: "✕"
+                                }, void 0, false, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1101,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 1092,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
+                            onSubmit: handleCreatePortador,
+                            style: {
+                                display: "flex",
+                                flexDirection: "column",
+                                gap: 12,
+                                marginTop: 14
+                            },
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            style: {
+                                                display: "block",
+                                                fontSize: "0.82rem",
+                                                fontWeight: 700,
+                                                color: "#334155",
+                                                marginBottom: 4
+                                            },
+                                            children: "Usuário Portador *"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1113,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                                            required: true,
+                                            value: newPortadorData.userId,
+                                            onChange: (e_13)=>{
+                                                const userId = e_13.target.value;
+                                                const user = usersList.find((u_6)=>String(u_6.id) === String(userId));
+                                                setNewPortadorData({
+                                                    ...newPortadorData,
+                                                    userId,
+                                                    nome: user?.name || ""
+                                                });
+                                            },
+                                            style: {
+                                                width: "100%",
+                                                padding: "10px",
+                                                borderRadius: 8,
+                                                border: "1.5px solid #cbd5e1",
+                                                fontSize: "0.9rem",
+                                                background: "white"
+                                            },
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                    value: "",
+                                                    children: "Selecione um usuário portador"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1139,
+                                                    columnNumber: 19
+                                                }, this),
+                                                usersList.filter((u_7)=>u_7.role === "portador").map((u_8)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                        value: u_8.id,
+                                                        children: [
+                                                            u_8.name,
+                                                            " — ",
+                                                            u_8.email || "sem e-mail"
+                                                        ]
+                                                    }, u_8.id, true, {
+                                                        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                        lineNumber: 1140,
+                                                        columnNumber: 80
+                                                    }, this))
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1123,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1112,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            style: {
+                                                display: "block",
+                                                fontSize: "0.82rem",
+                                                fontWeight: 700,
+                                                color: "#334155",
+                                                marginBottom: 4
+                                            },
+                                            children: "Nome do Assistido *"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1147,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                            type: "text",
+                                            required: true,
+                                            value: newPortadorData.nome,
+                                            readOnly: true,
+                                            style: {
+                                                width: "100%",
+                                                padding: "10px",
+                                                borderRadius: 8,
+                                                border: "1.5px solid #cbd5e1",
+                                                fontSize: "0.9rem"
+                                            }
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1157,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1146,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    style: {
+                                        display: "grid",
+                                        gridTemplateColumns: "1fr 1fr",
+                                        gap: 10
+                                    },
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                    style: {
+                                                        display: "block",
+                                                        fontSize: "0.82rem",
+                                                        fontWeight: 700,
+                                                        color: "#334155",
+                                                        marginBottom: 4
+                                                    },
+                                                    children: "Idade"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1172,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                    type: "text",
+                                                    placeholder: "Ex: 8 anos",
+                                                    value: newPortadorData.idade,
+                                                    onChange: (e_14)=>setNewPortadorData({
+                                                            ...newPortadorData,
+                                                            idade: e_14.target.value
+                                                        }),
+                                                    style: {
+                                                        width: "100%",
+                                                        padding: "10px",
+                                                        borderRadius: 8,
+                                                        border: "1.5px solid #cbd5e1",
+                                                        fontSize: "0.9rem"
+                                                    }
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1182,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1171,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                    style: {
+                                                        display: "block",
+                                                        fontSize: "0.82rem",
+                                                        fontWeight: 700,
+                                                        color: "#334155",
+                                                        marginBottom: 4
+                                                    },
+                                                    children: "Cerca Geofence (m)"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1195,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                    type: "number",
+                                                    min: 30,
+                                                    max: 500,
+                                                    value: newPortadorData.geofenceMax,
+                                                    onChange: (e_15)=>setNewPortadorData({
+                                                            ...newPortadorData,
+                                                            geofenceMax: e_15.target.value
+                                                        }),
+                                                    style: {
+                                                        width: "100%",
+                                                        padding: "10px",
+                                                        borderRadius: 8,
+                                                        border: "1.5px solid #cbd5e1",
+                                                        fontSize: "0.9rem"
+                                                    }
+                                                }, void 0, false, {
+                                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                                    lineNumber: 1205,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1194,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1166,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            style: {
+                                                display: "block",
+                                                fontSize: "0.82rem",
+                                                fontWeight: 700,
+                                                color: "#334155",
+                                                marginBottom: 4
+                                            },
+                                            children: "Condição / Necessidade Específica"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1219,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                            type: "text",
+                                            placeholder: "Ex: Mobilidade Reduzida • Deficiência Visual • TEA • Apoio Cognitivo",
+                                            value: newPortadorData.condicao,
+                                            onChange: (e_16)=>setNewPortadorData({
+                                                    ...newPortadorData,
+                                                    condicao: e_16.target.value
+                                                }),
+                                            style: {
+                                                width: "100%",
+                                                padding: "10px",
+                                                borderRadius: 8,
+                                                border: "1.5px solid #cbd5e1",
+                                                fontSize: "0.9rem"
+                                            }
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1229,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1218,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            style: {
+                                                display: "block",
+                                                fontSize: "0.82rem",
+                                                fontWeight: 700,
+                                                color: "#334155",
+                                                marginBottom: 4
+                                            },
+                                            children: "ID da Pulseira"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1242,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                            type: "text",
+                                            maxLength: 64,
+                                            placeholder: "Ex: HT001",
+                                            value: newPortadorData.deviceId,
+                                            onChange: (e_17)=>setNewPortadorData({
+                                                    ...newPortadorData,
+                                                    deviceId: e_17.target.value.toUpperCase()
+                                                }),
+                                            style: {
+                                                width: "100%",
+                                                padding: "10px",
+                                                borderRadius: 8,
+                                                border: "1.5px solid #cbd5e1",
+                                                fontSize: "0.9rem",
+                                                fontFamily: "monospace"
+                                            }
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1252,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1241,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    style: {
+                                        display: "grid",
+                                        gridTemplateColumns: "1fr 1fr",
+                                        gap: 10,
+                                        marginTop: 10
+                                    },
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            type: "button",
+                                            onClick: ()=>setShowAddPortadorModal(false),
+                                            className: "btn-secondary",
+                                            children: "Cancelar"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1271,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                            type: "submit",
+                                            className: "btn-primary",
+                                            children: "Registrar Portador"
+                                        }, void 0, false, {
+                                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                            lineNumber: 1274,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                                    lineNumber: 1265,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                            lineNumber: 1106,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                    lineNumber: 1089,
+                    columnNumber: 11
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/app/components/landing/AdminPanel.jsx",
+                lineNumber: 1088,
+                columnNumber: 32
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/app/components/landing/AdminPanel.jsx",
+        lineNumber: 270,
+        columnNumber: 10
+    }, this);
+}
+_s(AdminPanel, "xx3BA2ASneAm8uobP04eKKkXjmg=");
+_c = AdminPanel;
+var _c;
+__turbopack_context__.k.register(_c, "AdminPanel");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/app/components/landing/BreathingExercise.jsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>BreathingExercise
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/landing/landing.module.css [app-client] (css module)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+;
+function BreathingExercise(t0) {
+    _s();
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(37);
+    if ($[0] !== "a86967bf05604b55904fefd29062bcbf7632d815e3caf3a28653371a6155316e") {
+        for(let $i = 0; $i < 37; $i += 1){
+            $[$i] = Symbol.for("react.memo_cache_sentinel");
+        }
+        $[0] = "a86967bf05604b55904fefd29062bcbf7632d815e3caf3a28653371a6155316e";
+    }
+    const { onClose } = t0;
+    let t1;
+    if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
+        t1 = {
+            phase: "inhale",
+            sec: 4,
+            cycles: 0
+        };
+        $[1] = t1;
+    } else {
+        t1 = $[1];
+    }
+    const [state, setState] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(t1);
+    let t2;
+    let t3;
+    if ($[2] !== state.cycles) {
+        t2 = ({
+            "BreathingExercise[useEffect()]": ()=>{
+                if (state.cycles >= 4) {
+                    return;
+                }
+                const tick = setInterval({
+                    "BreathingExercise[useEffect() > setInterval()]": ()=>{
+                        setState(_BreathingExerciseUseEffectSetIntervalSetState);
+                    }
+                }["BreathingExercise[useEffect() > setInterval()]"], 1000);
+                return ()=>clearInterval(tick);
+            }
+        })["BreathingExercise[useEffect()]"];
+        t3 = [
+            state.cycles
+        ];
+        $[2] = state.cycles;
+        $[3] = t2;
+        $[4] = t3;
+    } else {
+        t2 = $[3];
+        t3 = $[4];
+    }
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])(t2, t3);
+    const { phase, sec, cycles } = state;
+    let t4;
+    if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
+        t4 = {
+            inhale: "Inspire devagar... \uD83C\uDF2C\uFE0F",
+            hold: "Segure suavemente...",
+            exhale: "Solte o ar... \uD83D\uDCA8"
+        };
+        $[5] = t4;
+    } else {
+        t4 = $[5];
+    }
+    const labels = t4;
+    let t5;
+    if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
+        t5 = {
+            inhale: "#169868",
+            hold: "#d97724",
+            exhale: "#0e7490"
+        };
+        $[6] = t5;
+    } else {
+        t5 = $[6];
+    }
+    const colors = t5;
+    let t6;
+    let t7;
+    let t8;
+    if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
+        t6 = {
+            textAlign: "center",
+            maxWidth: 460
+        };
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+            style: {
+                fontSize: "1.5rem",
+                fontWeight: 900,
+                color: "#0f4c5c",
+                marginBottom: 6
+            },
+            children: "\uD83C\uDF3F Pausa & Respira\xE7\xE3o Guiada"
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 91,
+            columnNumber: 10
+        }, this);
+        t8 = {
+            color: "#5c707a",
+            fontSize: "0.92rem",
+            marginBottom: 20
+        };
+        $[7] = t6;
+        $[8] = t7;
+        $[9] = t8;
+    } else {
+        t6 = $[7];
+        t7 = $[8];
+        t8 = $[9];
+    }
+    const t9 = cycles >= 4 ? "Exerc\xEDcio conclu\xEDdo! \uD83C\uDF89" : `Ciclo ${cycles + 1} de 4`;
+    let t10;
+    if ($[10] !== t9) {
+        t10 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+            style: t8,
+            children: [
+                "Acompanhe o ritmo do círculo para descansar e recuperar o equilíbrio.",
+                " ",
+                t9
+            ]
+        }, void 0, true, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 113,
+            columnNumber: 11
+        }, this);
+        $[10] = t9;
+        $[11] = t10;
+    } else {
+        t10 = $[11];
+    }
+    const t11 = `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingCircle} ${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"][phase]}`;
+    const t12 = `radial-gradient(circle, ${colors[phase]}aa, ${colors[phase]})`;
+    let t13;
+    if ($[12] !== t12) {
+        t13 = {
+            background: t12
+        };
+        $[12] = t12;
+        $[13] = t13;
+    } else {
+        t13 = $[13];
+    }
+    let t14;
+    if ($[14] !== sec) {
+        t14 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingTimerSec,
+            children: sec
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 133,
+            columnNumber: 11
+        }, this);
+        $[14] = sec;
+        $[15] = t14;
+    } else {
+        t14 = $[15];
+    }
+    let t15;
+    if ($[16] === Symbol.for("react.memo_cache_sentinel")) {
+        t15 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            style: {
+                fontSize: "0.8rem",
+                fontWeight: 700
+            },
+            children: "seg"
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 141,
+            columnNumber: 11
+        }, this);
+        $[16] = t15;
+    } else {
+        t15 = $[16];
+    }
+    let t16;
+    if ($[17] !== t11 || $[18] !== t13 || $[19] !== t14) {
+        t16 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: t11,
+            style: t13,
+            children: [
+                t14,
+                t15
+            ]
+        }, void 0, true, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 151,
+            columnNumber: 11
+        }, this);
+        $[17] = t11;
+        $[18] = t13;
+        $[19] = t14;
+        $[20] = t16;
+    } else {
+        t16 = $[20];
+    }
+    const t17 = labels[phase];
+    let t18;
+    if ($[21] !== t17) {
+        t18 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingInstruction,
+            children: t17
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 162,
+            columnNumber: 11
+        }, this);
+        $[21] = t17;
+        $[22] = t18;
+    } else {
+        t18 = $[22];
+    }
+    let t19;
+    if ($[23] !== t16 || $[24] !== t18) {
+        t19 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingVisualContainer,
+            children: [
+                t16,
+                t18
+            ]
+        }, void 0, true, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 170,
+            columnNumber: 11
+        }, this);
+        $[23] = t16;
+        $[24] = t18;
+        $[25] = t19;
+    } else {
+        t19 = $[25];
+    }
+    let t20;
+    if ($[26] !== cycles) {
+        t20 = cycles >= 4 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+            style: {
+                color: "#169868",
+                fontWeight: 700,
+                marginBottom: 14
+            },
+            children: "Você completou todos os ciclos! Ótimo trabalho. 🌟"
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 179,
+            columnNumber: 26
+        }, this);
+        $[26] = cycles;
+        $[27] = t20;
+    } else {
+        t20 = $[27];
+    }
+    let t21;
+    if ($[28] === Symbol.for("react.memo_cache_sentinel")) {
+        t21 = {
+            width: "100%",
+            marginTop: 12
+        };
+        $[28] = t21;
+    } else {
+        t21 = $[28];
+    }
+    const t22 = cycles >= 4 ? "\u2713 Pronto, me sinto melhor" : "Fechar (continuar depois)";
+    let t23;
+    if ($[29] !== onClose || $[30] !== t22) {
+        t23 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+            type: "button",
+            onClick: onClose,
+            className: "btn-primary",
+            style: t21,
+            children: t22
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 202,
+            columnNumber: 11
+        }, this);
+        $[29] = onClose;
+        $[30] = t22;
+        $[31] = t23;
+    } else {
+        t23 = $[31];
+    }
+    let t24;
+    if ($[32] !== t10 || $[33] !== t19 || $[34] !== t20 || $[35] !== t23) {
+        t24 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
+                style: t6,
+                children: [
+                    t7,
+                    t10,
+                    t19,
+                    t20,
+                    t23
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+                lineNumber: 211,
+                columnNumber: 48
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/BreathingExercise.jsx",
+            lineNumber: 211,
+            columnNumber: 11
+        }, this);
+        $[32] = t10;
+        $[33] = t19;
+        $[34] = t20;
+        $[35] = t23;
+        $[36] = t24;
+    } else {
+        t24 = $[36];
+    }
+    return t24;
+}
+_s(BreathingExercise, "thmyqKoqfT95L6XLuWa7szQ9CF8=");
+_c = BreathingExercise;
+function _BreathingExerciseUseEffectSetIntervalSetState(prev) {
+    if (prev.cycles >= 4) {
+        return prev;
+    }
+    if (prev.sec > 1) {
+        return {
+            ...prev,
+            sec: prev.sec - 1
+        };
+    }
+    if (prev.phase === "inhale") {
+        return {
+            ...prev,
+            phase: "hold",
+            sec: 4
+        };
+    }
+    if (prev.phase === "hold") {
+        return {
+            ...prev,
+            phase: "exhale",
+            sec: 6
+        };
+    }
+    return {
+        phase: "inhale",
+        sec: 4,
+        cycles: prev.cycles + 1
+    };
+}
+var _c;
+__turbopack_context__.k.register(_c, "BreathingExercise");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/app/components/landing/Toast.jsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>Toast
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/landing/landing.module.css [app-client] (css module)");
+"use client";
+;
+;
+;
+function Toast(t0) {
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
+    if ($[0] !== "f6cb319c2014f53ac7bf4343e9df5737792322b3da9697fbb63385a18c6c76a9") {
+        for(let $i = 0; $i < 8; $i += 1){
+            $[$i] = Symbol.for("react.memo_cache_sentinel");
+        }
+        $[0] = "f6cb319c2014f53ac7bf4343e9df5737792322b3da9697fbb63385a18c6c76a9";
+    }
+    const { toasts, dismiss } = t0;
+    let t1;
+    if ($[1] !== dismiss || $[2] !== toasts) {
+        let t2;
+        if ($[4] !== dismiss) {
+            t2 = ({
+                "Toast[toasts.map()]": (t)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastItem,
+                        style: {
+                            borderLeftColor: t.color || "var(--ht-primary)"
+                        },
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastIcon,
+                                children: t.icon
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/Toast.jsx",
+                                lineNumber: 24,
+                                columnNumber: 12
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastBody,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastTitle,
+                                        children: t.title
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/Toast.jsx",
+                                        lineNumber: 24,
+                                        columnNumber: 96
+                                    }, this),
+                                    t.desc && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastDesc,
+                                        children: t.desc
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/landing/Toast.jsx",
+                                        lineNumber: 24,
+                                        columnNumber: 157
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/landing/Toast.jsx",
+                                lineNumber: 24,
+                                columnNumber: 62
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastClose,
+                                onClick: {
+                                    "Toast[toasts.map() > <button>.onClick]": ()=>dismiss(t.id)
+                                }["Toast[toasts.map() > <button>.onClick]"],
+                                children: "✕"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/landing/Toast.jsx",
+                                lineNumber: 24,
+                                columnNumber: 212
+                            }, this)
+                        ]
+                    }, t.id, true, {
+                        fileName: "[project]/app/components/landing/Toast.jsx",
+                        lineNumber: 22,
+                        columnNumber: 37
+                    }, this)
+            })["Toast[toasts.map()]"];
+            $[4] = dismiss;
+            $[5] = t2;
+        } else {
+            t2 = $[5];
+        }
+        t1 = toasts.map(t2);
+        $[1] = dismiss;
+        $[2] = toasts;
+        $[3] = t1;
+    } else {
+        t1 = $[3];
+    }
+    let t2;
+    if ($[6] !== t1) {
+        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastContainer,
+            children: t1
+        }, void 0, false, {
+            fileName: "[project]/app/components/landing/Toast.jsx",
+            lineNumber: 42,
+            columnNumber: 10
+        }, this);
+        $[6] = t1;
+        $[7] = t2;
+    } else {
+        t2 = $[7];
+    }
+    return t2;
+}
+_c = Toast;
+var _c;
+__turbopack_context__.k.register(_c, "Toast");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/app/landing/landing.module.css [app-client] (css module)", ((__turbopack_context__) => {
 
 __turbopack_context__.v({
-  "acompTabActive": "dashboard-module__Gx_nyq__acompTabActive",
-  "acompTabBtn": "dashboard-module__Gx_nyq__acompTabBtn",
-  "acompTabsNav": "dashboard-module__Gx_nyq__acompTabsNav",
-  "activeRole": "dashboard-module__Gx_nyq__activeRole",
-  "addRoutineForm": "dashboard-module__Gx_nyq__addRoutineForm",
-  "adminStatCard": "dashboard-module__Gx_nyq__adminStatCard",
-  "adminStatLbl": "dashboard-module__Gx_nyq__adminStatLbl",
-  "adminStatVal": "dashboard-module__Gx_nyq__adminStatVal",
-  "adminStatsGrid": "dashboard-module__Gx_nyq__adminStatsGrid",
-  "badgeAcompanhante": "dashboard-module__Gx_nyq__badgeAcompanhante",
-  "badgeAdmin": "dashboard-module__Gx_nyq__badgeAdmin",
-  "badgePortador": "dashboard-module__Gx_nyq__badgePortador",
-  "breatheScale": "dashboard-module__Gx_nyq__breatheScale",
-  "breathingCircle": "dashboard-module__Gx_nyq__breathingCircle",
-  "breathingInstruction": "dashboard-module__Gx_nyq__breathingInstruction",
-  "breathingTimerSec": "dashboard-module__Gx_nyq__breathingTimerSec",
-  "breathingVisualContainer": "dashboard-module__Gx_nyq__breathingVisualContainer",
-  "btnAttachNew": "dashboard-module__Gx_nyq__btnAttachNew",
-  "btnCallAuthorities": "dashboard-module__Gx_nyq__btnCallAuthorities",
-  "btnGoalStep": "dashboard-module__Gx_nyq__btnGoalStep",
-  "btnUnbindPortador": "dashboard-module__Gx_nyq__btnUnbindPortador",
-  "cardBox": "dashboard-module__Gx_nyq__cardBox",
-  "cardBoxSubtitle": "dashboard-module__Gx_nyq__cardBoxSubtitle",
-  "cardBoxTitle": "dashboard-module__Gx_nyq__cardBoxTitle",
-  "cardPortador": "dashboard-module__Gx_nyq__cardPortador",
-  "cardTitleBig": "dashboard-module__Gx_nyq__cardTitleBig",
-  "checkboxVisual": "dashboard-module__Gx_nyq__checkboxVisual",
-  "checked": "dashboard-module__Gx_nyq__checked",
-  "closeModalBtn": "dashboard-module__Gx_nyq__closeModalBtn",
-  "dashBrand": "dashboard-module__Gx_nyq__dashBrand",
-  "dashMain": "dashboard-module__Gx_nyq__dashMain",
-  "dashNavContainer": "dashboard-module__Gx_nyq__dashNavContainer",
-  "dashNavbar": "dashboard-module__Gx_nyq__dashNavbar",
-  "dashUserArea": "dashboard-module__Gx_nyq__dashUserArea",
-  "dashboardWrapper": "dashboard-module__Gx_nyq__dashboardWrapper",
-  "distanceNumber": "dashboard-module__Gx_nyq__distanceNumber",
-  "distanceStatusBox": "dashboard-module__Gx_nyq__distanceStatusBox",
-  "emergencyDesc": "dashboard-module__Gx_nyq__emergencyDesc",
-  "emergencyPanel": "dashboard-module__Gx_nyq__emergencyPanel",
-  "emergencyTitle": "dashboard-module__Gx_nyq__emergencyTitle",
-  "exhale": "dashboard-module__Gx_nyq__exhale",
-  "fadeIn": "dashboard-module__Gx_nyq__fadeIn",
-  "feelingActive": "dashboard-module__Gx_nyq__feelingActive",
-  "feelingBtn": "dashboard-module__Gx_nyq__feelingBtn",
-  "feelingEmoji": "dashboard-module__Gx_nyq__feelingEmoji",
-  "feelingLabel": "dashboard-module__Gx_nyq__feelingLabel",
-  "feelingsGrid": "dashboard-module__Gx_nyq__feelingsGrid",
-  "geofenceCard": "dashboard-module__Gx_nyq__geofenceCard",
-  "geofenceCircle": "dashboard-module__Gx_nyq__geofenceCircle",
-  "goalActionBtns": "dashboard-module__Gx_nyq__goalActionBtns",
-  "goalCard": "dashboard-module__Gx_nyq__goalCard",
-  "goalProgressBar": "dashboard-module__Gx_nyq__goalProgressBar",
-  "goalProgressFill": "dashboard-module__Gx_nyq__goalProgressFill",
-  "goalProgressVal": "dashboard-module__Gx_nyq__goalProgressVal",
-  "goalTitle": "dashboard-module__Gx_nyq__goalTitle",
-  "goalTop": "dashboard-module__Gx_nyq__goalTop",
-  "goalsList": "dashboard-module__Gx_nyq__goalsList",
-  "hold": "dashboard-module__Gx_nyq__hold",
-  "inhale": "dashboard-module__Gx_nyq__inhale",
-  "inputTask": "dashboard-module__Gx_nyq__inputTask",
-  "locationSection": "dashboard-module__Gx_nyq__locationSection",
-  "logoutBtn": "dashboard-module__Gx_nyq__logoutBtn",
-  "mapContainer": "dashboard-module__Gx_nyq__mapContainer",
-  "mapControlsPanel": "dashboard-module__Gx_nyq__mapControlsPanel",
-  "mapGridPattern": "dashboard-module__Gx_nyq__mapGridPattern",
-  "mapVisualCard": "dashboard-module__Gx_nyq__mapVisualCard",
-  "modalCard": "dashboard-module__Gx_nyq__modalCard",
-  "modalHeader": "dashboard-module__Gx_nyq__modalHeader",
-  "modalOverlay": "dashboard-module__Gx_nyq__modalOverlay",
-  "pinAcompanhante": "dashboard-module__Gx_nyq__pinAcompanhante",
-  "pinPortador": "dashboard-module__Gx_nyq__pinPortador",
-  "portadorAvatar": "dashboard-module__Gx_nyq__portadorAvatar",
-  "portadorCard": "dashboard-module__Gx_nyq__portadorCard",
-  "portadorCardFooter": "dashboard-module__Gx_nyq__portadorCardFooter",
-  "portadorCardTop": "dashboard-module__Gx_nyq__portadorCardTop",
-  "portadorDetailItem": "dashboard-module__Gx_nyq__portadorDetailItem",
-  "portadorDetailsGrid": "dashboard-module__Gx_nyq__portadorDetailsGrid",
-  "portadorInfo": "dashboard-module__Gx_nyq__portadorInfo",
-  "portadorMeta": "dashboard-module__Gx_nyq__portadorMeta",
-  "portadorName": "dashboard-module__Gx_nyq__portadorName",
-  "portadorStatusPill": "dashboard-module__Gx_nyq__portadorStatusPill",
-  "portadorTabActive": "dashboard-module__Gx_nyq__portadorTabActive",
-  "portadorTabBtn": "dashboard-module__Gx_nyq__portadorTabBtn",
-  "portadorTabsNav": "dashboard-module__Gx_nyq__portadorTabsNav",
-  "portadoresGrid": "dashboard-module__Gx_nyq__portadoresGrid",
-  "pulseGlow": "dashboard-module__Gx_nyq__pulseGlow",
-  "pulseWave": "dashboard-module__Gx_nyq__pulseWave",
-  "quickRoleSwitcher": "dashboard-module__Gx_nyq__quickRoleSwitcher",
-  "rangeSlider": "dashboard-module__Gx_nyq__rangeSlider",
-  "removeTaskBtn": "dashboard-module__Gx_nyq__removeTaskBtn",
-  "reportHeaderPrint": "dashboard-module__Gx_nyq__reportHeaderPrint",
-  "reportModalCard": "dashboard-module__Gx_nyq__reportModalCard",
-  "reportTable": "dashboard-module__Gx_nyq__reportTable",
-  "roleSwitchBtn": "dashboard-module__Gx_nyq__roleSwitchBtn",
-  "routineCheckItem": "dashboard-module__Gx_nyq__routineCheckItem",
-  "routineChecklist": "dashboard-module__Gx_nyq__routineChecklist",
-  "routineGoalsContainer": "dashboard-module__Gx_nyq__routineGoalsContainer",
-  "routineItemAcomp": "dashboard-module__Gx_nyq__routineItemAcomp",
-  "routineListAcomp": "dashboard-module__Gx_nyq__routineListAcomp",
-  "routineText": "dashboard-module__Gx_nyq__routineText",
-  "routineTimeBadge": "dashboard-module__Gx_nyq__routineTimeBadge",
-  "selectedPortador": "dashboard-module__Gx_nyq__selectedPortador",
-  "statusAlert": "dashboard-module__Gx_nyq__statusAlert",
-  "statusGreen": "dashboard-module__Gx_nyq__statusGreen",
-  "statusSafe": "dashboard-module__Gx_nyq__statusSafe",
-  "statusYellow": "dashboard-module__Gx_nyq__statusYellow",
-  "tableContainer": "dashboard-module__Gx_nyq__tableContainer",
-  "toastBody": "dashboard-module__Gx_nyq__toastBody",
-  "toastClose": "dashboard-module__Gx_nyq__toastClose",
-  "toastContainer": "dashboard-module__Gx_nyq__toastContainer",
-  "toastDesc": "dashboard-module__Gx_nyq__toastDesc",
-  "toastIcon": "dashboard-module__Gx_nyq__toastIcon",
-  "toastItem": "dashboard-module__Gx_nyq__toastItem",
-  "toastTitle": "dashboard-module__Gx_nyq__toastTitle",
-  "userRoleBadge": "dashboard-module__Gx_nyq__userRoleBadge",
-  "userTable": "dashboard-module__Gx_nyq__userTable",
-  "welcomeHeader": "dashboard-module__Gx_nyq__welcomeHeader",
-  "welcomeSubtitle": "dashboard-module__Gx_nyq__welcomeSubtitle",
-  "welcomeTitle": "dashboard-module__Gx_nyq__welcomeTitle",
+  "acompTabActive": "landing-module__qZN4Ta__acompTabActive",
+  "acompTabBtn": "landing-module__qZN4Ta__acompTabBtn",
+  "acompTabsNav": "landing-module__qZN4Ta__acompTabsNav",
+  "activeRole": "landing-module__qZN4Ta__activeRole",
+  "addRoutineForm": "landing-module__qZN4Ta__addRoutineForm",
+  "adminStatCard": "landing-module__qZN4Ta__adminStatCard",
+  "adminStatLbl": "landing-module__qZN4Ta__adminStatLbl",
+  "adminStatVal": "landing-module__qZN4Ta__adminStatVal",
+  "adminStatsGrid": "landing-module__qZN4Ta__adminStatsGrid",
+  "badgeAcompanhante": "landing-module__qZN4Ta__badgeAcompanhante",
+  "badgeAdmin": "landing-module__qZN4Ta__badgeAdmin",
+  "badgePortador": "landing-module__qZN4Ta__badgePortador",
+  "breatheScale": "landing-module__qZN4Ta__breatheScale",
+  "breathingCircle": "landing-module__qZN4Ta__breathingCircle",
+  "breathingInstruction": "landing-module__qZN4Ta__breathingInstruction",
+  "breathingTimerSec": "landing-module__qZN4Ta__breathingTimerSec",
+  "breathingVisualContainer": "landing-module__qZN4Ta__breathingVisualContainer",
+  "btnAttachNew": "landing-module__qZN4Ta__btnAttachNew",
+  "btnCallAuthorities": "landing-module__qZN4Ta__btnCallAuthorities",
+  "btnGoalStep": "landing-module__qZN4Ta__btnGoalStep",
+  "btnUnbindPortador": "landing-module__qZN4Ta__btnUnbindPortador",
+  "cardBox": "landing-module__qZN4Ta__cardBox",
+  "cardBoxSubtitle": "landing-module__qZN4Ta__cardBoxSubtitle",
+  "cardBoxTitle": "landing-module__qZN4Ta__cardBoxTitle",
+  "cardPortador": "landing-module__qZN4Ta__cardPortador",
+  "cardTitleBig": "landing-module__qZN4Ta__cardTitleBig",
+  "checkboxVisual": "landing-module__qZN4Ta__checkboxVisual",
+  "checked": "landing-module__qZN4Ta__checked",
+  "closeModalBtn": "landing-module__qZN4Ta__closeModalBtn",
+  "dashBrand": "landing-module__qZN4Ta__dashBrand",
+  "dashMain": "landing-module__qZN4Ta__dashMain",
+  "dashNavContainer": "landing-module__qZN4Ta__dashNavContainer",
+  "dashNavbar": "landing-module__qZN4Ta__dashNavbar",
+  "dashUserArea": "landing-module__qZN4Ta__dashUserArea",
+  "dashboardWrapper": "landing-module__qZN4Ta__dashboardWrapper",
+  "distanceNumber": "landing-module__qZN4Ta__distanceNumber",
+  "distanceStatusBox": "landing-module__qZN4Ta__distanceStatusBox",
+  "emergencyDesc": "landing-module__qZN4Ta__emergencyDesc",
+  "emergencyPanel": "landing-module__qZN4Ta__emergencyPanel",
+  "emergencyTitle": "landing-module__qZN4Ta__emergencyTitle",
+  "exhale": "landing-module__qZN4Ta__exhale",
+  "fadeIn": "landing-module__qZN4Ta__fadeIn",
+  "feelingActive": "landing-module__qZN4Ta__feelingActive",
+  "feelingBtn": "landing-module__qZN4Ta__feelingBtn",
+  "feelingEmoji": "landing-module__qZN4Ta__feelingEmoji",
+  "feelingLabel": "landing-module__qZN4Ta__feelingLabel",
+  "feelingsGrid": "landing-module__qZN4Ta__feelingsGrid",
+  "geofenceCard": "landing-module__qZN4Ta__geofenceCard",
+  "geofenceCircle": "landing-module__qZN4Ta__geofenceCircle",
+  "goalActionBtns": "landing-module__qZN4Ta__goalActionBtns",
+  "goalCard": "landing-module__qZN4Ta__goalCard",
+  "goalProgressBar": "landing-module__qZN4Ta__goalProgressBar",
+  "goalProgressFill": "landing-module__qZN4Ta__goalProgressFill",
+  "goalProgressVal": "landing-module__qZN4Ta__goalProgressVal",
+  "goalTitle": "landing-module__qZN4Ta__goalTitle",
+  "goalTop": "landing-module__qZN4Ta__goalTop",
+  "goalsList": "landing-module__qZN4Ta__goalsList",
+  "hold": "landing-module__qZN4Ta__hold",
+  "inhale": "landing-module__qZN4Ta__inhale",
+  "inputTask": "landing-module__qZN4Ta__inputTask",
+  "locationSection": "landing-module__qZN4Ta__locationSection",
+  "logoutBtn": "landing-module__qZN4Ta__logoutBtn",
+  "mapContainer": "landing-module__qZN4Ta__mapContainer",
+  "mapControlsPanel": "landing-module__qZN4Ta__mapControlsPanel",
+  "mapGridPattern": "landing-module__qZN4Ta__mapGridPattern",
+  "mapVisualCard": "landing-module__qZN4Ta__mapVisualCard",
+  "modalCard": "landing-module__qZN4Ta__modalCard",
+  "modalHeader": "landing-module__qZN4Ta__modalHeader",
+  "modalOverlay": "landing-module__qZN4Ta__modalOverlay",
+  "pinAcompanhante": "landing-module__qZN4Ta__pinAcompanhante",
+  "pinPortador": "landing-module__qZN4Ta__pinPortador",
+  "portadorAvatar": "landing-module__qZN4Ta__portadorAvatar",
+  "portadorCard": "landing-module__qZN4Ta__portadorCard",
+  "portadorCardFooter": "landing-module__qZN4Ta__portadorCardFooter",
+  "portadorCardTop": "landing-module__qZN4Ta__portadorCardTop",
+  "portadorDetailItem": "landing-module__qZN4Ta__portadorDetailItem",
+  "portadorDetailsGrid": "landing-module__qZN4Ta__portadorDetailsGrid",
+  "portadorInfo": "landing-module__qZN4Ta__portadorInfo",
+  "portadorMeta": "landing-module__qZN4Ta__portadorMeta",
+  "portadorName": "landing-module__qZN4Ta__portadorName",
+  "portadorStatusPill": "landing-module__qZN4Ta__portadorStatusPill",
+  "portadorTabActive": "landing-module__qZN4Ta__portadorTabActive",
+  "portadorTabBtn": "landing-module__qZN4Ta__portadorTabBtn",
+  "portadorTabsNav": "landing-module__qZN4Ta__portadorTabsNav",
+  "portadoresGrid": "landing-module__qZN4Ta__portadoresGrid",
+  "pulseGlow": "landing-module__qZN4Ta__pulseGlow",
+  "pulseWave": "landing-module__qZN4Ta__pulseWave",
+  "quickRoleSwitcher": "landing-module__qZN4Ta__quickRoleSwitcher",
+  "rangeSlider": "landing-module__qZN4Ta__rangeSlider",
+  "removeTaskBtn": "landing-module__qZN4Ta__removeTaskBtn",
+  "reportHeaderPrint": "landing-module__qZN4Ta__reportHeaderPrint",
+  "reportModalCard": "landing-module__qZN4Ta__reportModalCard",
+  "reportTable": "landing-module__qZN4Ta__reportTable",
+  "roleSwitchBtn": "landing-module__qZN4Ta__roleSwitchBtn",
+  "routineCheckItem": "landing-module__qZN4Ta__routineCheckItem",
+  "routineChecklist": "landing-module__qZN4Ta__routineChecklist",
+  "routineGoalsContainer": "landing-module__qZN4Ta__routineGoalsContainer",
+  "routineItemAcomp": "landing-module__qZN4Ta__routineItemAcomp",
+  "routineListAcomp": "landing-module__qZN4Ta__routineListAcomp",
+  "routineText": "landing-module__qZN4Ta__routineText",
+  "routineTimeBadge": "landing-module__qZN4Ta__routineTimeBadge",
+  "selectedPortador": "landing-module__qZN4Ta__selectedPortador",
+  "statusAlert": "landing-module__qZN4Ta__statusAlert",
+  "statusGreen": "landing-module__qZN4Ta__statusGreen",
+  "statusSafe": "landing-module__qZN4Ta__statusSafe",
+  "statusYellow": "landing-module__qZN4Ta__statusYellow",
+  "tableContainer": "landing-module__qZN4Ta__tableContainer",
+  "toastBody": "landing-module__qZN4Ta__toastBody",
+  "toastClose": "landing-module__qZN4Ta__toastClose",
+  "toastContainer": "landing-module__qZN4Ta__toastContainer",
+  "toastDesc": "landing-module__qZN4Ta__toastDesc",
+  "toastIcon": "landing-module__qZN4Ta__toastIcon",
+  "toastItem": "landing-module__qZN4Ta__toastItem",
+  "toastTitle": "landing-module__qZN4Ta__toastTitle",
+  "userRoleBadge": "landing-module__qZN4Ta__userRoleBadge",
+  "userTable": "landing-module__qZN4Ta__userTable",
+  "welcomeHeader": "landing-module__qZN4Ta__welcomeHeader",
+  "welcomeSubtitle": "landing-module__qZN4Ta__welcomeSubtitle",
+  "welcomeTitle": "landing-module__qZN4Ta__welcomeTitle",
 });
 }),
 "[project]/app/landing/page.js [app-client] (ecmascript)", ((__turbopack_context__) => {
@@ -131,16 +3245,24 @@ __turbopack_context__.s([
     ()=>LandingPage
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/navigation.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/app-dir/link.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/dashboard/dashboard.module.css [app-client] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/landing/landing.module.css [app-client] (css module)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/shared/lib/app-dynamic.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$HeartTechLogo$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/HeartTechLogo.jsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$landing$2f$Toast$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/landing/Toast.jsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$landing$2f$BreathingExercise$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/landing/BreathingExercise.jsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$landing$2f$AdminPanel$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/landing/AdminPanel.jsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$lib$2f$geo$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/lib/geo.js [app-client] (ecmascript)");
 ;
 ;
-var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.signature(), _s2 = __turbopack_context__.k.signature();
+var _s = __turbopack_context__.k.signature();
 "use client";
+;
+;
+;
+;
 ;
 ;
 ;
@@ -169,7 +3291,7 @@ const MapaLocalizacao = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node
             children: "🗺️ Carregando mapa..."
         }, void 0, false, {
             fileName: "[project]/app/landing/page.js",
-            lineNumber: 11,
+            lineNumber: 15,
             columnNumber: 18
         }, ("TURBOPACK compile-time value", void 0))
 });
@@ -211,2852 +3333,8 @@ const LS = {
 };
 const PORTADORES_SEED = [];
 const DISPONIVEIS_SEED = [];
-/* ================================================================ */ /* COMPONENTE TOAST                                                 */ /* ================================================================ */ function Toast(t0) {
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
-    if ($[0] !== "a6c665bfa1b0783a7ebfd2e8b76345394f4caf6225be28e543d787233ee7943e") {
-        for(let $i = 0; $i < 8; $i += 1){
-            $[$i] = Symbol.for("react.memo_cache_sentinel");
-        }
-        $[0] = "a6c665bfa1b0783a7ebfd2e8b76345394f4caf6225be28e543d787233ee7943e";
-    }
-    const { toasts, dismiss } = t0;
-    let t1;
-    if ($[1] !== dismiss || $[2] !== toasts) {
-        let t2;
-        if ($[4] !== dismiss) {
-            t2 = ({
-                "Toast[toasts.map()]": (t)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastItem,
-                        style: {
-                            borderLeftColor: t.color || "var(--ar-blue)"
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastIcon,
-                                children: t.icon
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 81,
-                                columnNumber: 12
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastBody,
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastTitle,
-                                        children: t.title
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 81,
-                                        columnNumber: 96
-                                    }, this),
-                                    t.desc && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastDesc,
-                                        children: t.desc
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 81,
-                                        columnNumber: 157
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 81,
-                                columnNumber: 62
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastClose,
-                                onClick: {
-                                    "Toast[toasts.map() > <button>.onClick]": ()=>dismiss(t.id)
-                                }["Toast[toasts.map() > <button>.onClick]"],
-                                children: "✕"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 81,
-                                columnNumber: 212
-                            }, this)
-                        ]
-                    }, t.id, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 79,
-                        columnNumber: 37
-                    }, this)
-            })["Toast[toasts.map()]"];
-            $[4] = dismiss;
-            $[5] = t2;
-        } else {
-            t2 = $[5];
-        }
-        t1 = toasts.map(t2);
-        $[1] = dismiss;
-        $[2] = toasts;
-        $[3] = t1;
-    } else {
-        t1 = $[3];
-    }
-    let t2;
-    if ($[6] !== t1) {
-        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].toastContainer,
-            children: t1
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 99,
-            columnNumber: 10
-        }, this);
-        $[6] = t1;
-        $[7] = t2;
-    } else {
-        t2 = $[7];
-    }
-    return t2;
-}
-_c1 = Toast;
-/* ================================================================ */ /* COMPONENTE ANIMAÇÃO DE RESPIRAÇÃO                                */ /* ================================================================ */ function BreathingExercise(t0) {
-    _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(36);
-    if ($[0] !== "a6c665bfa1b0783a7ebfd2e8b76345394f4caf6225be28e543d787233ee7943e") {
-        for(let $i = 0; $i < 36; $i += 1){
-            $[$i] = Symbol.for("react.memo_cache_sentinel");
-        }
-        $[0] = "a6c665bfa1b0783a7ebfd2e8b76345394f4caf6225be28e543d787233ee7943e";
-    }
-    const { onClose } = t0;
-    const [phase, setPhase] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("inhale");
-    const [sec, setSec] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(4);
-    const [cycles, setCycles] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
-    let t1;
-    let t2;
-    if ($[1] !== cycles) {
-        t1 = ({
-            "BreathingExercise[useEffect()]": ()=>{
-                if (cycles >= 4) {
-                    return;
-                }
-                const tick = setInterval({
-                    "BreathingExercise[useEffect() > setInterval()]": ()=>{
-                        setSec({
-                            "BreathingExercise[useEffect() > setInterval() > setSec()]": (s)=>{
-                                if (s <= 1) {
-                                    setPhase({
-                                        "BreathingExercise[useEffect() > setInterval() > setSec() > setPhase()]": (p)=>{
-                                            if (p === "inhale") {
-                                                setSec(4);
-                                                return "hold";
-                                            }
-                                            if (p === "hold") {
-                                                setSec(6);
-                                                return "exhale";
-                                            }
-                                            setCycles(_BreathingExerciseUseEffectSetIntervalSetSecSetPhaseSetCycles);
-                                            setSec(4);
-                                            return "inhale";
-                                        }
-                                    }["BreathingExercise[useEffect() > setInterval() > setSec() > setPhase()]"]);
-                                    return s;
-                                }
-                                return s - 1;
-                            }
-                        }["BreathingExercise[useEffect() > setInterval() > setSec()]"]);
-                    }
-                }["BreathingExercise[useEffect() > setInterval()]"], 1000);
-                return ()=>clearInterval(tick);
-            }
-        })["BreathingExercise[useEffect()]"];
-        t2 = [
-            cycles
-        ];
-        $[1] = cycles;
-        $[2] = t1;
-        $[3] = t2;
-    } else {
-        t1 = $[2];
-        t2 = $[3];
-    }
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])(t1, t2);
-    let t3;
-    if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
-        t3 = {
-            inhale: "Inspire... \uD83C\uDF2C\uFE0F",
-            hold: "Segure...",
-            exhale: "Solte o ar... \uD83D\uDCA8"
-        };
-        $[4] = t3;
-    } else {
-        t3 = $[4];
-    }
-    const labels = t3;
-    let t4;
-    if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
-        t4 = {
-            inhale: "#2bb673",
-            hold: "#f39200",
-            exhale: "#0066c0"
-        };
-        $[5] = t4;
-    } else {
-        t4 = $[5];
-    }
-    const colors = t4;
-    let t5;
-    let t6;
-    let t7;
-    if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
-        t5 = {
-            textAlign: "center",
-            maxWidth: 460
-        };
-        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-            style: {
-                fontSize: "1.5rem",
-                fontWeight: 900,
-                color: "#004c97",
-                marginBottom: 6
-            },
-            children: "🌿 Pausa Sensorial"
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 204,
-            columnNumber: 10
-        }, this);
-        t7 = {
-            color: "#64748b",
-            fontSize: "0.9rem",
-            marginBottom: 20
-        };
-        $[6] = t5;
-        $[7] = t6;
-        $[8] = t7;
-    } else {
-        t5 = $[6];
-        t6 = $[7];
-        t7 = $[8];
-    }
-    const t8 = cycles >= 4 ? "Exerc\xEDcio conclu\xEDdo! \uD83C\uDF89" : `Ciclo ${cycles + 1} de 4`;
-    let t9;
-    if ($[9] !== t8) {
-        t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-            style: t7,
-            children: [
-                "Respire no ritmo do círculo.",
-                " ",
-                t8
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 226,
-            columnNumber: 10
-        }, this);
-        $[9] = t8;
-        $[10] = t9;
-    } else {
-        t9 = $[10];
-    }
-    const t10 = `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingCircle} ${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"][phase]}`;
-    const t11 = `radial-gradient(circle, ${colors[phase]}aa, ${colors[phase]})`;
-    let t12;
-    if ($[11] !== t11) {
-        t12 = {
-            background: t11
-        };
-        $[11] = t11;
-        $[12] = t12;
-    } else {
-        t12 = $[12];
-    }
-    let t13;
-    if ($[13] !== sec) {
-        t13 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingTimerSec,
-            children: sec
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 246,
-            columnNumber: 11
-        }, this);
-        $[13] = sec;
-        $[14] = t13;
-    } else {
-        t13 = $[14];
-    }
-    let t14;
-    if ($[15] === Symbol.for("react.memo_cache_sentinel")) {
-        t14 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            style: {
-                fontSize: "0.8rem",
-                fontWeight: 700
-            },
-            children: "seg"
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 254,
-            columnNumber: 11
-        }, this);
-        $[15] = t14;
-    } else {
-        t14 = $[15];
-    }
-    let t15;
-    if ($[16] !== t10 || $[17] !== t12 || $[18] !== t13) {
-        t15 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: t10,
-            style: t12,
-            children: [
-                t13,
-                t14
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 264,
-            columnNumber: 11
-        }, this);
-        $[16] = t10;
-        $[17] = t12;
-        $[18] = t13;
-        $[19] = t15;
-    } else {
-        t15 = $[19];
-    }
-    const t16 = labels[phase];
-    let t17;
-    if ($[20] !== t16) {
-        t17 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingInstruction,
-            children: t16
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 275,
-            columnNumber: 11
-        }, this);
-        $[20] = t16;
-        $[21] = t17;
-    } else {
-        t17 = $[21];
-    }
-    let t18;
-    if ($[22] !== t15 || $[23] !== t17) {
-        t18 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].breathingVisualContainer,
-            children: [
-                t15,
-                t17
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 283,
-            columnNumber: 11
-        }, this);
-        $[22] = t15;
-        $[23] = t17;
-        $[24] = t18;
-    } else {
-        t18 = $[24];
-    }
-    let t19;
-    if ($[25] !== cycles) {
-        t19 = cycles >= 4 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-            style: {
-                color: "#16a34a",
-                fontWeight: 700,
-                marginBottom: 14
-            },
-            children: "Você completou todos os ciclos! Ótimo trabalho. 🌟"
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 292,
-            columnNumber: 26
-        }, this);
-        $[25] = cycles;
-        $[26] = t19;
-    } else {
-        t19 = $[26];
-    }
-    let t20;
-    if ($[27] === Symbol.for("react.memo_cache_sentinel")) {
-        t20 = {
-            width: "100%",
-            marginTop: 12
-        };
-        $[27] = t20;
-    } else {
-        t20 = $[27];
-    }
-    const t21 = cycles >= 4 ? "\u2713 Pronto, me sinto melhor" : "Fechar (continuar depois)";
-    let t22;
-    if ($[28] !== onClose || $[29] !== t21) {
-        t22 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-            onClick: onClose,
-            className: "btn-primary",
-            style: t20,
-            children: t21
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 315,
-            columnNumber: 11
-        }, this);
-        $[28] = onClose;
-        $[29] = t21;
-        $[30] = t22;
-    } else {
-        t22 = $[30];
-    }
-    let t23;
-    if ($[31] !== t18 || $[32] !== t19 || $[33] !== t22 || $[34] !== t9) {
-        t23 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
-                style: t5,
-                children: [
-                    t6,
-                    t9,
-                    t18,
-                    t19,
-                    t22
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 324,
-                columnNumber: 48
-            }, this)
-        }, void 0, false, {
-            fileName: "[project]/app/landing/page.js",
-            lineNumber: 324,
-            columnNumber: 11
-        }, this);
-        $[31] = t18;
-        $[32] = t19;
-        $[33] = t22;
-        $[34] = t9;
-        $[35] = t23;
-    } else {
-        t23 = $[35];
-    }
-    return t23;
-}
-_s(BreathingExercise, "QKZL/oTYu9ezpj3prEPzBWEuMq4=");
-_c2 = BreathingExercise;
-/* ================================================================ */ /* COMPONENTE PAINEL DO ADMINISTRADOR                               */ /* ================================================================ */ function _BreathingExerciseUseEffectSetIntervalSetSecSetPhaseSetCycles(c) {
-    return c + 1;
-}
-function AdminPanel({ addToast, portadoresGlobais = [], refreshPortadores }) {
-    _s1();
-    const [adminTab, setAdminTab] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("overview");
-    const [usersList, setUsersList] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([]);
-    const [searchTerm, setSearchTerm] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
-    const [roleFilter, setRoleFilter] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("all");
-    const [showAddUserModal, setShowAddUserModal] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    const [newUserData, setNewUserData] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
-        name: "",
-        email: "",
-        role: "acompanhante",
-        phone: "",
-        password: "",
-        birthDate: ""
-    });
-    const [showAddPortadorModal, setShowAddPortadorModal] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    const [newPortadorData, setNewPortadorData] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
-        userId: "",
-        nome: "",
-        idade: "",
-        condicao: "",
-        deviceId: "",
-        local: "Casa",
-        geofenceMax: 150
-    });
-    const [broadcastMsg, setBroadcastMsg] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
-    const [broadcastType, setBroadcastType] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("info");
-    const [logs, setLogs] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([]);
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "AdminPanel.useEffect": ()=>{
-            const fetchServerData = {
-                "AdminPanel.useEffect.fetchServerData": async ()=>{
-                    try {
-                        const res = await fetch("/api/db");
-                        if (res.ok) {
-                            const data = await res.json();
-                            if (Array.isArray(data.users)) {
-                                setUsersList(data.users);
-                                localStorage.setItem("nc_users", JSON.stringify(data.users));
-                            }
-                            if (Array.isArray(data.logs) && data.logs.length > 0) {
-                                setLogs(data.logs);
-                            }
-                            return;
-                        }
-                    } catch (err) {
-                        console.error("Erro ao sincronizar com o banco de dados:", err);
-                        setUsersList([]);
-                        setLogs([]);
-                    }
-                }
-            }["AdminPanel.useEffect.fetchServerData"];
-            fetchServerData();
-        }
-    }["AdminPanel.useEffect"], []);
-    const saveUsers = (updated)=>{
-        setUsersList(updated);
-        try {
-            localStorage.setItem("nc_users", JSON.stringify(updated));
-        } catch  {}
-    };
-    const handleCreateUser = async (e)=>{
-        e.preventDefault();
-        if (!newUserData.name.trim() || !newUserData.password.trim()) {
-            addToast("⚠️", "Campos obrigatórios", "Preencha nome e senha.", "#f59e0b");
-            return;
-        }
-        try {
-            const res_0 = await fetch("/api/users", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify(newUserData)
-            });
-            const data_0 = await res_0.json();
-            if (!res_0.ok) {
-                addToast("❌", "Erro no cadastro", data_0.error || "Não foi possível criar o usuário.", "#ef4444");
-                return;
-            }
-            const createdUser = data_0.user || {
-                ...newUserData,
-                id: Date.now()
-            };
-            const updated_0 = [
-                ...usersList,
-                createdUser
-            ];
-            saveUsers(updated_0);
-            if (createdUser.role === "portador" && refreshPortadores) {
-                await refreshPortadores();
-            }
-            setNewUserData({
-                name: "",
-                email: "",
-                role: "acompanhante",
-                phone: "",
-                password: "",
-                birthDate: ""
-            });
-            setShowAddUserModal(false);
-            addToast("✅", "Usuário cadastrado!", `${createdUser.name} adicionado ao banco de dados.`, "#16a34a");
-            setLogs((prev)=>[
-                    {
-                        id: Date.now(),
-                        time: new Date().toLocaleTimeString(),
-                        type: "USER_CREATE",
-                        user: "Admin",
-                        action: `Usuário '${createdUser.name}' cadastrado (${createdUser.role})`,
-                        level: "success"
-                    },
-                    ...prev
-                ]);
-        } catch (err_0) {
-            console.error("Erro ao criar usuário:", err_0);
-            addToast("❌", "Servidor indisponível", "O usuário não foi criado. Verifique a conexão com o banco de dados.", "#ef4444");
-        }
-    };
-    const handleDeleteUser = async (userToDelete)=>{
-        if (userToDelete.role === "administrador" || userToDelete.name.toLowerCase().includes("administrador") || userToDelete.name.toLowerCase().includes("admin")) {
-            addToast("❌", "Ação não permitida", "Não é possível excluir o Administrador principal.", "#ef4444");
-            return;
-        }
-        if (!confirm(`Tem certeza que deseja remover o usuário "${userToDelete.name}"?`)) {
-            return;
-        }
-        try {
-            const res_1 = await fetch("/api/users", {
-                method: "DELETE",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    name: userToDelete.name,
-                    id: userToDelete.id
-                })
-            });
-            const data_1 = await res_1.json();
-            if (!res_1.ok || !data_1.success) {
-                addToast("❌", "Não foi possível excluir", data_1.error || "O usuário não foi removido.", "#ef4444");
-                return;
-            }
-        } catch (err_1) {
-            console.error("Erro ao excluir na API:", err_1);
-            addToast("❌", "Servidor indisponível", "O usuário não foi removido.", "#ef4444");
-            return;
-        }
-        const updated_1 = usersList.filter((u)=>u.name !== userToDelete.name && u.id !== userToDelete.id);
-        saveUsers(updated_1);
-        if (refreshPortadores) {
-            await refreshPortadores();
-        }
-        addToast("🗑️", "Usuário removido", `${userToDelete.name} foi removido do banco de dados.`, "#e11d48");
-        setLogs((prev_0)=>[
-                {
-                    id: Date.now(),
-                    time: new Date().toLocaleTimeString(),
-                    type: "USER_DELETE",
-                    user: "Admin",
-                    action: `Usuário '${userToDelete.name}' excluído`,
-                    level: "warning"
-                },
-                ...prev_0
-            ]);
-    };
-    const handleCreatePortador = async (e_0)=>{
-        e_0.preventDefault();
-        const selectedUser = usersList.find((u_0)=>String(u_0.id) === String(newPortadorData.userId));
-        if (!selectedUser || selectedUser.role !== "portador") {
-            addToast("⚠️", "Usuário portador necessário", "Primeiro crie um usuário com o perfil Portador e depois registre os detalhes dele.", "#f59e0b");
-            return;
-        }
-        try {
-            const response = await fetch("/api/portadores", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    userId: selectedUser.id,
-                    idade: newPortadorData.idade,
-                    condicao: newPortadorData.condicao,
-                    deviceId: newPortadorData.deviceId.trim() || null,
-                    local: newPortadorData.local,
-                    geofenceMax: Number(newPortadorData.geofenceMax) || 150
-                })
-            });
-            const data_2 = await response.json();
-            if (!response.ok || !data_2.success) {
-                throw new Error(data_2.error || "Não foi possível salvar o portador.");
-            }
-            if (refreshPortadores) {
-                await refreshPortadores();
-            }
-            setNewPortadorData({
-                userId: "",
-                nome: "",
-                idade: "",
-                condicao: "",
-                deviceId: "",
-                local: "Casa",
-                geofenceMax: 150
-            });
-            setShowAddPortadorModal(false);
-            addToast("✨", "Portador registrado!", `${selectedUser.name} foi cadastrado sem criar vínculo automático com acompanhante.`, "#16a34a");
-            setLogs((prev_1)=>[
-                    {
-                        id: Date.now(),
-                        time: new Date().toLocaleTimeString(),
-                        type: "PORTADOR_ADD",
-                        user: "Admin",
-                        action: `Perfil do portador '${selectedUser.name}' configurado sem vínculo automático`,
-                        level: "success"
-                    },
-                    ...prev_1
-                ]);
-        } catch (error) {
-            console.error("Erro ao criar/configurar portador:", error);
-            addToast("❌", "Erro no cadastro do portador", error.message, "#ef4444");
-        }
-    };
-    const handleSendBroadcast = (e_1)=>{
-        e_1.preventDefault();
-        if (!broadcastMsg.trim()) {
-            return;
-        }
-        addToast("📢", "Comunicado Transmitido!", broadcastMsg, broadcastType === "alert" ? "#ef4444" : "#0066c0");
-        setLogs((prev_2)=>[
-                {
-                    id: Date.now(),
-                    time: new Date().toLocaleTimeString(),
-                    type: "BROADCAST",
-                    user: "Admin",
-                    action: `Alerta global emitido: "${broadcastMsg}"`,
-                    level: "warning"
-                },
-                ...prev_2
-            ]);
-        setBroadcastMsg("");
-    };
-    const filteredUsers = usersList.filter((u_1)=>{
-        const matchesSearch = u_1.name?.toLowerCase().includes(searchTerm.toLowerCase()) || u_1.email?.toLowerCase().includes(searchTerm.toLowerCase());
-        const matchesRole = roleFilter === "all" || u_1.role === roleFilter;
-        return matchesSearch && matchesRole;
-    });
-    const countAcomp = usersList.filter((u_2)=>u_2.role === "acompanhante").length;
-    const countPortadores = usersList.filter((u_3)=>u_3.role === "portador").length;
-    const countAdmins = usersList.filter((u_4)=>u_4.role === "administrador").length;
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        style: {
-            animation: "fadeIn 0.3s ease"
-        },
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                style: {
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                    marginBottom: 24,
-                    flexWrap: "wrap",
-                    gap: 14
-                },
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                style: {
-                                    fontSize: "1.75rem",
-                                    fontWeight: 900,
-                                    color: "#004c97",
-                                    marginBottom: 4
-                                },
-                                children: "🛡️ Painel de Controle Administrativo"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 586,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                style: {
-                                    color: "#64748b",
-                                    fontSize: "0.95rem"
-                                },
-                                children: "Supervisão geral, governança de usuários, telemetria GPS e gestão de portadores."
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 595,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 585,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        style: {
-                            display: "flex",
-                            gap: 10
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                type: "button",
-                                onClick: ()=>setShowAddUserModal(true),
-                                className: "btn-primary",
-                                style: {
-                                    padding: "10px 18px",
-                                    fontSize: "0.88rem"
-                                },
-                                children: "➕ Novo Usuário"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 608,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                type: "button",
-                                onClick: ()=>setShowAddPortadorModal(true),
-                                className: "btn-secondary",
-                                style: {
-                                    padding: "10px 18px",
-                                    fontSize: "0.88rem"
-                                },
-                                children: "🧩 Novo Portador"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 615,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 604,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 577,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatsGrid,
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatCard,
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    display: "flex",
-                                    justifyContent: "space-between",
-                                    alignItems: "flex-start",
-                                    marginBottom: 8
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            fontSize: "1.8rem"
-                                        },
-                                        children: "👥"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 632,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            background: "#e0f2fe",
-                                            color: "#0369a1",
-                                            padding: "4px 8px",
-                                            borderRadius: 9999,
-                                            fontSize: "0.75rem",
-                                            fontWeight: 800
-                                        },
-                                        children: "Total"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 638,
-                                        columnNumber: 13
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 626,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatVal,
-                                children: usersList.length
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 650,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatLbl,
-                                children: "Usuários Cadastrados"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 654,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    marginTop: 8,
-                                    fontSize: "0.78rem",
-                                    color: "#64748b"
-                                },
-                                children: [
-                                    countAcomp,
-                                    " Acompanhantes •",
-                                    " ",
-                                    countPortadores,
-                                    " Portadores •",
-                                    " ",
-                                    countAdmins,
-                                    " Admin"
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 658,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 625,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatCard,
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    display: "flex",
-                                    justifyContent: "space-between",
-                                    alignItems: "flex-start",
-                                    marginBottom: 8
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            fontSize: "1.8rem"
-                                        },
-                                        children: "💙"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 676,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            background: "#dcfce7",
-                                            color: "#15803d",
-                                            padding: "4px 8px",
-                                            borderRadius: 9999,
-                                            fontSize: "0.75rem",
-                                            fontWeight: 800
-                                        },
-                                        children: "Ativos"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 682,
-                                        columnNumber: 13
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 670,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatVal,
-                                style: {
-                                    color: "#16a34a"
-                                },
-                                children: portadoresGlobais.length
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 694,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatLbl,
-                                children: "Portadores em Acompanhamento"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 700,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    marginTop: 8,
-                                    fontSize: "0.78rem",
-                                    color: "#64748b"
-                                },
-                                children: "100% com dados e rotinas mapeadas"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 704,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 669,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatCard,
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    display: "flex",
-                                    justifyContent: "space-between",
-                                    alignItems: "flex-start",
-                                    marginBottom: 8
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            fontSize: "1.8rem"
-                                        },
-                                        children: "🛰️"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 720,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            background: "#fef3c7",
-                                            color: "#b45309",
-                                            padding: "4px 8px",
-                                            borderRadius: 9999,
-                                            fontSize: "0.75rem",
-                                            fontWeight: 800
-                                        },
-                                        children: "Operacional"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 726,
-                                        columnNumber: 13
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 714,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatVal,
-                                style: {
-                                    color: "#f39200"
-                                },
-                                children: "99.9%"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 738,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].adminStatLbl,
-                                children: "Uptime Telemetria & GPS"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 744,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    marginTop: 8,
-                                    fontSize: "0.78rem",
-                                    color: "#64748b"
-                                },
-                                children: "Serviço de geolocalização e alertas online"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 748,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 713,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 624,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                style: {
-                    display: "flex",
-                    gap: 10,
-                    borderBottom: "2px solid #e2e8f0",
-                    paddingBottom: 12,
-                    marginBottom: 24,
-                    overflowX: "auto"
-                },
-                children: [
-                    {
-                        id: "overview",
-                        label: "📊 Visão Geral",
-                        count: null
-                    },
-                    {
-                        id: "users",
-                        label: "👥 Gestão de Usuários",
-                        count: usersList.length
-                    },
-                    {
-                        id: "portadores",
-                        label: "🧩 Assistidos / Portadores",
-                        count: portadoresGlobais.length
-                    },
-                    {
-                        id: "logs",
-                        label: "📋 Logs de Auditoria",
-                        count: logs.length
-                    },
-                    {
-                        id: "broadcast",
-                        label: "📢 Transmissão de Alertas",
-                        count: null
-                    }
-                ].map((t)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                        type: "button",
-                        onClick: ()=>setAdminTab(t.id),
-                        style: {
-                            padding: "8px 16px",
-                            borderRadius: 9999,
-                            border: "none",
-                            background: adminTab === t.id ? "#0066c0" : "#f1f5f9",
-                            color: adminTab === t.id ? "#ffffff" : "#475569",
-                            fontWeight: 700,
-                            fontSize: "0.88rem",
-                            cursor: "pointer",
-                            transition: "all 0.2s ease",
-                            display: "flex",
-                            alignItems: "center",
-                            gap: 6,
-                            whiteSpace: "nowrap"
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: t.label
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 801,
-                                columnNumber: 13
-                            }, this),
-                            t.count !== null && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                style: {
-                                    background: adminTab === t.id ? "rgba(255,255,255,0.25)" : "#cbd5e1",
-                                    padding: "2px 7px",
-                                    borderRadius: 9999,
-                                    fontSize: "0.72rem"
-                                },
-                                children: t.count
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 803,
-                                columnNumber: 34
-                            }, this)
-                        ]
-                    }, t.id, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 786,
-                        columnNumber: 19
-                    }, this))
-            }, void 0, false, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 758,
-                columnNumber: 7
-            }, this),
-            adminTab === "overview" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                style: {
-                    display: "grid",
-                    gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-                    gap: 20
-                },
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        style: {
-                            background: "white",
-                            padding: 24,
-                            borderRadius: 16,
-                            border: "1px solid #e2e8f0"
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                style: {
-                                    fontSize: "1.15rem",
-                                    fontWeight: 800,
-                                    color: "#004c97",
-                                    marginBottom: 14
-                                },
-                                children: "📡 Status da Infraestrutura"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 825,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    display: "flex",
-                                    flexDirection: "column",
-                                    gap: 12
-                                },
-                                children: [
-                                    "Banco de Dados Local (IndexedDB/LS)",
-                                    "Serviço de Geofencing & Cercas Virtuais",
-                                    "Módulo de Áudio Sensorial (Web Audio API)",
-                                    "Linha Direta de Emergência (190 / 192 / 193)"
-                                ].map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        style: {
-                                            display: "flex",
-                                            justifyContent: "space-between",
-                                            alignItems: "center",
-                                            padding: "10px 14px",
-                                            background: "#f8fafc",
-                                            borderRadius: 8
-                                        },
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                style: {
-                                                    fontSize: "0.88rem",
-                                                    fontWeight: 600
-                                                },
-                                                children: item
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 847,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                style: {
-                                                    color: "#16a34a",
-                                                    fontWeight: 700,
-                                                    fontSize: "0.82rem"
-                                                },
-                                                children: [
-                                                    "● ",
-                                                    index === 3 ? "Pronto" : "Ativo"
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 854,
-                                                columnNumber: 19
-                                            }, this)
-                                        ]
-                                    }, item, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 839,
-                                        columnNumber: 213
-                                    }, this))
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 834,
-                                columnNumber: 13
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 819,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        style: {
-                            background: "white",
-                            padding: 24,
-                            borderRadius: 16,
-                            border: "1px solid #e2e8f0"
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                style: {
-                                    fontSize: "1.15rem",
-                                    fontWeight: 800,
-                                    color: "#004c97",
-                                    marginBottom: 14
-                                },
-                                children: "⚡ Ações Rápidas de Manutenção"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 871,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    display: "flex",
-                                    flexDirection: "column",
-                                    gap: 10
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                        type: "button",
-                                        onClick: ()=>{
-                                            addToast("🔄", "Sincronização executada", "Todos os nós de dados foram sincronizados.", "#16a34a");
-                                        },
-                                        className: "btn-secondary",
-                                        style: {
-                                            justifyContent: "flex-start",
-                                            padding: "12px 16px"
-                                        },
-                                        children: "🔄 Forçar Sincronização Geral de Dados"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 885,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                        type: "button",
-                                        onClick: ()=>{
-                                            if (confirm("Deseja restaurar as bases padrão do sistema?")) {
-                                                localStorage.removeItem("nc_users");
-                                                localStorage.removeItem("nc_portadores");
-                                                localStorage.removeItem("nc_disponiveis");
-                                                addToast("🧹", "Dados Restaurados", "Recarregando página com as sementes padrão...", "#0066c0");
-                                                setTimeout(()=>window.location.reload(), 1000);
-                                            }
-                                        },
-                                        className: "btn-secondary",
-                                        style: {
-                                            justifyContent: "flex-start",
-                                            padding: "12px 16px",
-                                            color: "#dc2626",
-                                            borderColor: "#fecdd3"
-                                        },
-                                        children: "🧹 Restaurar Configurações Originais (Reset)"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 894,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 880,
-                                columnNumber: 13
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 865,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 814,
-                columnNumber: 35
-            }, this),
-            adminTab === "users" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        style: {
-                            display: "flex",
-                            gap: 12,
-                            marginBottom: 18,
-                            flexWrap: "wrap",
-                            justifyContent: "space-between"
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                type: "text",
-                                placeholder: "🔍 Buscar por nome ou e-mail...",
-                                value: searchTerm,
-                                onChange: (e_2)=>setSearchTerm(e_2.target.value),
-                                style: {
-                                    flex: "1 1 260px",
-                                    padding: "10px 14px",
-                                    borderRadius: 10,
-                                    border: "1.5px solid #cbd5e1",
-                                    fontSize: "0.9rem"
-                                }
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 922,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
-                                value: roleFilter,
-                                onChange: (e_3)=>setRoleFilter(e_3.target.value),
-                                style: {
-                                    padding: "10px 16px",
-                                    borderRadius: 10,
-                                    border: "1.5px solid #cbd5e1",
-                                    fontSize: "0.9rem",
-                                    fontWeight: 600,
-                                    background: "white"
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                        value: "all",
-                                        children: [
-                                            "Todos os Papéis (",
-                                            usersList.length,
-                                            ")"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 938,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                        value: "acompanhante",
-                                        children: [
-                                            "Acompanhantes (",
-                                            countAcomp,
-                                            ")"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 942,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                        value: "portador",
-                                        children: [
-                                            "Portadores (",
-                                            countPortadores,
-                                            ")"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 946,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                        value: "administrador",
-                                        children: [
-                                            "Administradores (",
-                                            countAdmins,
-                                            ")"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 950,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 930,
-                                columnNumber: 13
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 915,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].tableContainer,
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
-                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].userTable,
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("thead", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                children: "Nome"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 960,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                children: "Papel"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 961,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                children: "E-mail"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 962,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                children: "Telefone"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 963,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                style: {
-                                                    textAlign: "right"
-                                                },
-                                                children: "Ações"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 964,
-                                                columnNumber: 19
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 959,
-                                        columnNumber: 17
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 958,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
-                                    children: filteredUsers.length > 0 ? filteredUsers.map((u_5, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                                                            children: u_5.name
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 975,
-                                                            columnNumber: 25
-                                                        }, this),
-                                                        u_5.birthDate && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            style: {
-                                                                fontSize: "0.75rem",
-                                                                color: "#64748b"
-                                                            },
-                                                            children: [
-                                                                "Nasc: ",
-                                                                u_5.birthDate
-                                                            ]
-                                                        }, void 0, true, {
-                                                            fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 977,
-                                                            columnNumber: 43
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 974,
-                                                    columnNumber: 23
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: u_5.role === "administrador" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAdmin : u_5.role === "acompanhante" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAcompanhante : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgePortador,
-                                                        style: {
-                                                            textTransform: "capitalize",
-                                                            fontSize: "0.78rem"
-                                                        },
-                                                        children: u_5.role
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 986,
-                                                        columnNumber: 25
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 985,
-                                                    columnNumber: 23
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    children: u_5.email || "—"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 994,
-                                                    columnNumber: 23
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    children: u_5.phone || "—"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 995,
-                                                    columnNumber: 23
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                    style: {
-                                                        textAlign: "right"
-                                                    },
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                                        type: "button",
-                                                        onClick: ()=>handleDeleteUser(u_5),
-                                                        style: {
-                                                            background: "transparent",
-                                                            border: "none",
-                                                            color: "#ef4444",
-                                                            cursor: "pointer",
-                                                            fontSize: "1.1rem",
-                                                            padding: "4px 8px"
-                                                        },
-                                                        title: "Remover Usuário",
-                                                        children: "🗑️"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 1000,
-                                                        columnNumber: 25
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 997,
-                                                    columnNumber: 23
-                                                }, this)
-                                            ]
-                                        }, i, true, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 973,
-                                            columnNumber: 75
-                                        }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                            colSpan: 5,
-                                            style: {
-                                                textAlign: "center",
-                                                padding: 30,
-                                                color: "#64748b"
-                                            },
-                                            children: "Nenhum usuário encontrado com os filtros aplicados."
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1012,
-                                            columnNumber: 21
-                                        }, this)
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1011,
-                                        columnNumber: 30
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 972,
-                                    columnNumber: 15
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 957,
-                            columnNumber: 13
-                        }, this)
-                    }, void 0, false, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 956,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 914,
-                columnNumber: 32
-            }, this),
-            adminTab === "portadores" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                style: {
-                    display: "grid",
-                    gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-                    gap: 18
-                },
-                children: portadoresGlobais.length > 0 ? portadoresGlobais.map((p)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        style: {
-                            background: "white",
-                            padding: 20,
-                            borderRadius: 16,
-                            border: "1px solid #e2e8f0",
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: 10
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    display: "flex",
-                                    justifyContent: "space-between",
-                                    alignItems: "center"
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        style: {
-                                            display: "flex",
-                                            alignItems: "center",
-                                            gap: 10
-                                        },
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                style: {
-                                                    fontSize: "1.8rem"
-                                                },
-                                                children: p.humorEmoji || "🙂"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 1050,
-                                                columnNumber: 21
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                                                        style: {
-                                                            fontSize: "1.05rem",
-                                                            color: "#004c97"
-                                                        },
-                                                        children: p.nome
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 1057,
-                                                        columnNumber: 23
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        style: {
-                                                            fontSize: "0.78rem",
-                                                            color: "#64748b"
-                                                        },
-                                                        children: [
-                                                            p.idade,
-                                                            " • ",
-                                                            p.condicao
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 1064,
-                                                        columnNumber: 23
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 1056,
-                                                columnNumber: 21
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1045,
-                                        columnNumber: 19
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            background: "#dcfce7",
-                                            color: "#166534",
-                                            padding: "3px 8px",
-                                            borderRadius: 9999,
-                                            fontSize: "0.72rem",
-                                            fontWeight: 700
-                                        },
-                                        children: [
-                                            "🔋 ",
-                                            p.bateria,
-                                            "%"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1073,
-                                        columnNumber: 19
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 1040,
-                                columnNumber: 17
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    fontSize: "0.82rem",
-                                    color: "#475569",
-                                    background: "#f8fafc",
-                                    padding: "10px 12px",
-                                    borderRadius: 8
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        children: [
-                                            "📍 ",
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                                                children: "Local Atual:"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 1093,
-                                                columnNumber: 24
-                                            }, this),
-                                            " ",
-                                            p.local || "Não informado"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1092,
-                                        columnNumber: 19
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        children: [
-                                            "🛡️ ",
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                                                children: "Cerca Geofence:"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 1098,
-                                                columnNumber: 25
-                                            }, this),
-                                            " ",
-                                            "até ",
-                                            p.geofenceMax || 150,
-                                            "m"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1097,
-                                        columnNumber: 19
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        children: [
-                                            "📋 ",
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                                                children: "Rotinas Ativas:"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 1103,
-                                                columnNumber: 24
-                                            }, this),
-                                            " ",
-                                            p.rotinas?.length || 0,
-                                            " cadastradas"
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1102,
-                                        columnNumber: 19
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 1085,
-                                columnNumber: 17
-                            }, this)
-                        ]
-                    }, p.id, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 1031,
-                        columnNumber: 70
-                    }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    style: {
-                        background: "white",
-                        padding: 36,
-                        borderRadius: 16,
-                        border: "1.5px dashed #cbd5e1",
-                        textAlign: "center",
-                        gridColumn: "1 / -1",
-                        color: "#64748b"
-                    },
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            style: {
-                                fontSize: "2rem",
-                                marginBottom: 8
-                            },
-                            children: "🧩"
-                        }, void 0, false, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1116,
-                            columnNumber: 15
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            style: {
-                                fontWeight: 600
-                            },
-                            children: "Nenhum portador registrado no momento."
-                        }, void 0, false, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1123,
-                            columnNumber: 15
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            style: {
-                                fontSize: "0.82rem",
-                                marginTop: 4
-                            },
-                            children: 'Clique em "🧩 Novo Portador" acima para cadastrar um assistido no sistema.'
-                        }, void 0, false, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1129,
-                            columnNumber: 15
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/app/landing/page.js",
-                    lineNumber: 1107,
-                    columnNumber: 25
-                }, this)
-            }, void 0, false, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 1026,
-                columnNumber: 37
-            }, this),
-            adminTab === "logs" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                style: {
-                    background: "white",
-                    padding: 24,
-                    borderRadius: 16,
-                    border: "1px solid #e2e8f0"
-                },
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                        style: {
-                            fontSize: "1.15rem",
-                            fontWeight: 800,
-                            color: "#004c97",
-                            marginBottom: 16
-                        },
-                        children: "📋 Registros de Auditoria e Telemetria em Tempo Real"
-                    }, void 0, false, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 1145,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        style: {
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: 10
-                        },
-                        children: logs.length > 0 ? logs.map((l)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                style: {
-                                    display: "flex",
-                                    alignItems: "center",
-                                    gap: 14,
-                                    padding: "10px 14px",
-                                    background: "#f8fafc",
-                                    borderRadius: 8,
-                                    borderLeft: `4px solid ${l.level === "success" ? "#16a34a" : l.level === "warning" ? "#f59e0b" : "#0066c0"}`
-                                },
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            fontFamily: "monospace",
-                                            fontSize: "0.78rem",
-                                            color: "#64748b",
-                                            minWidth: 65
-                                        },
-                                        children: l.time
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1169,
-                                        columnNumber: 19
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            background: "#e2e8f0",
-                                            padding: "2px 6px",
-                                            borderRadius: 4,
-                                            fontSize: "0.72rem",
-                                            fontWeight: 800
-                                        },
-                                        children: l.type
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1178,
-                                        columnNumber: 19
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            fontSize: "0.85rem",
-                                            color: "#1e293b",
-                                            flex: 1
-                                        },
-                                        children: l.action
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1188,
-                                        columnNumber: 19
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        style: {
-                                            fontSize: "0.75rem",
-                                            color: "#64748b"
-                                        },
-                                        children: l.user
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1196,
-                                        columnNumber: 19
-                                    }, this)
-                                ]
-                            }, l.id, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 1160,
-                                columnNumber: 46
-                            }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            style: {
-                                textAlign: "center",
-                                padding: "30px 10px",
-                                color: "#64748b",
-                                fontSize: "0.9rem"
-                            },
-                            children: "Nenhum evento registrado ainda nesta sessão."
-                        }, void 0, false, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1202,
-                            columnNumber: 27
-                        }, this)
-                    }, void 0, false, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 1155,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 1139,
-                columnNumber: 31
-            }, this),
-            adminTab === "broadcast" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                style: {
-                    background: "white",
-                    padding: 28,
-                    borderRadius: 16,
-                    border: "1px solid #e2e8f0",
-                    maxWidth: 640
-                },
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                        style: {
-                            fontSize: "1.2rem",
-                            fontWeight: 800,
-                            color: "#004c97",
-                            marginBottom: 6
-                        },
-                        children: "📢 Transmissão de Comunicado Global"
-                    }, void 0, false, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 1220,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        style: {
-                            color: "#64748b",
-                            fontSize: "0.88rem",
-                            marginBottom: 20
-                        },
-                        children: "Envie uma notificação instantânea para a tela de todos os acompanhantes e portadores ativos na plataforma."
-                    }, void 0, false, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 1229,
-                        columnNumber: 11
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                        onSubmit: handleSendBroadcast,
-                        style: {
-                            display: "flex",
-                            flexDirection: "column",
-                            gap: 14
-                        },
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                        style: {
-                                            display: "block",
-                                            fontSize: "0.85rem",
-                                            fontWeight: 700,
-                                            color: "#334155",
-                                            marginBottom: 6
-                                        },
-                                        children: "Tipo de Alerta"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1245,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
-                                        value: broadcastType,
-                                        onChange: (e_4)=>setBroadcastType(e_4.target.value),
-                                        style: {
-                                            width: "100%",
-                                            padding: "10px 14px",
-                                            borderRadius: 10,
-                                            border: "1.5px solid #cbd5e1",
-                                            fontSize: "0.9rem"
-                                        },
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                                value: "info",
-                                                children: "ℹ️ Informativo / Comunicado Padrão"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 1262,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                                value: "alert",
-                                                children: "⚠️ Alerta Geral / Manutenção"
-                                            }, void 0, false, {
-                                                fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 1266,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1255,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 1244,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                        style: {
-                                            display: "block",
-                                            fontSize: "0.85rem",
-                                            fontWeight: 700,
-                                            color: "#334155",
-                                            marginBottom: 6
-                                        },
-                                        children: "Mensagem"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1273,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
-                                        rows: 4,
-                                        value: broadcastMsg,
-                                        onChange: (e_5)=>setBroadcastMsg(e_5.target.value),
-                                        placeholder: "Digite a mensagem a ser transmitida...",
-                                        style: {
-                                            width: "100%",
-                                            padding: "12px",
-                                            borderRadius: 10,
-                                            border: "1.5px solid #cbd5e1",
-                                            fontSize: "0.9rem",
-                                            resize: "vertical"
-                                        },
-                                        required: true
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 1283,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 1272,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                type: "submit",
-                                className: "btn-primary",
-                                style: {
-                                    padding: "12px",
-                                    fontSize: "0.95rem"
-                                },
-                                children: "🚀 Transmitir para Todos os Usuários"
-                            }, void 0, false, {
-                                fileName: "[project]/app/landing/page.js",
-                                lineNumber: 1293,
-                                columnNumber: 13
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/app/landing/page.js",
-                        lineNumber: 1239,
-                        columnNumber: 11
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 1213,
-                columnNumber: 36
-            }, this),
-            showAddUserModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
-                onClick: ()=>setShowAddUserModal(false),
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
-                    onClick: (e_6)=>e_6.stopPropagation(),
-                    style: {
-                        maxWidth: 480
-                    },
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalHeader,
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    style: {
-                                        fontSize: "1.25rem",
-                                        fontWeight: 800,
-                                        color: "#004c97"
-                                    },
-                                    children: "➕ Cadastrar Novo Usuário"
-                                }, void 0, false, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1307,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].closeModalBtn,
-                                    onClick: ()=>setShowAddUserModal(false),
-                                    children: "✕"
-                                }, void 0, false, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1315,
-                                    columnNumber: 15
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1306,
-                            columnNumber: 13
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                            onSubmit: handleCreateUser,
-                            style: {
-                                display: "flex",
-                                flexDirection: "column",
-                                gap: 12,
-                                marginTop: 14
-                            },
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                display: "block",
-                                                fontSize: "0.82rem",
-                                                fontWeight: 700,
-                                                color: "#334155",
-                                                marginBottom: 4
-                                            },
-                                            children: "Nome Completo *"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1327,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                            type: "text",
-                                            required: true,
-                                            value: newUserData.name,
-                                            onChange: (e_7)=>setNewUserData({
-                                                    ...newUserData,
-                                                    name: e_7.target.value
-                                                }),
-                                            style: {
-                                                width: "100%",
-                                                padding: "10px",
-                                                borderRadius: 8,
-                                                border: "1.5px solid #cbd5e1",
-                                                fontSize: "0.9rem"
-                                            }
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1337,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1326,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                display: "block",
-                                                fontSize: "0.82rem",
-                                                fontWeight: 700,
-                                                color: "#334155",
-                                                marginBottom: 4
-                                            },
-                                            children: "Papel no Sistema"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1350,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
-                                            value: newUserData.role,
-                                            onChange: (e_8)=>setNewUserData({
-                                                    ...newUserData,
-                                                    role: e_8.target.value
-                                                }),
-                                            style: {
-                                                width: "100%",
-                                                padding: "10px",
-                                                borderRadius: 8,
-                                                border: "1.5px solid #cbd5e1",
-                                                fontSize: "0.9rem"
-                                            },
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                                    value: "acompanhante",
-                                                    children: "Acompanhante / Cuidador"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1370,
-                                                    columnNumber: 19
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                                    value: "portador",
-                                                    children: "Portador / Assistido"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1374,
-                                                    columnNumber: 19
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1360,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1349,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    style: {
-                                        display: "grid",
-                                        gridTemplateColumns: "1fr 1fr",
-                                        gap: 10
-                                    },
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                    style: {
-                                                        display: "block",
-                                                        fontSize: "0.82rem",
-                                                        fontWeight: 700,
-                                                        color: "#334155",
-                                                        marginBottom: 4
-                                                    },
-                                                    children: "E-mail"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1387,
-                                                    columnNumber: 19
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                                    type: "email",
-                                                    value: newUserData.email,
-                                                    onChange: (e_9)=>setNewUserData({
-                                                            ...newUserData,
-                                                            email: e_9.target.value
-                                                        }),
-                                                    style: {
-                                                        width: "100%",
-                                                        padding: "10px",
-                                                        borderRadius: 8,
-                                                        border: "1.5px solid #cbd5e1",
-                                                        fontSize: "0.9rem"
-                                                    }
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1397,
-                                                    columnNumber: 19
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1386,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                    style: {
-                                                        display: "block",
-                                                        fontSize: "0.82rem",
-                                                        fontWeight: 700,
-                                                        color: "#334155",
-                                                        marginBottom: 4
-                                                    },
-                                                    children: "Telefone"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1410,
-                                                    columnNumber: 19
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                                    type: "text",
-                                                    value: newUserData.phone,
-                                                    onChange: (e_10)=>setNewUserData({
-                                                            ...newUserData,
-                                                            phone: e_10.target.value
-                                                        }),
-                                                    style: {
-                                                        width: "100%",
-                                                        padding: "10px",
-                                                        borderRadius: 8,
-                                                        border: "1.5px solid #cbd5e1",
-                                                        fontSize: "0.9rem"
-                                                    }
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1420,
-                                                    columnNumber: 19
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1409,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1381,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                display: "block",
-                                                fontSize: "0.82rem",
-                                                fontWeight: 700,
-                                                color: "#334155",
-                                                marginBottom: 4
-                                            },
-                                            children: "Senha de Acesso *"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1434,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                            type: "password",
-                                            required: true,
-                                            value: newUserData.password,
-                                            onChange: (e_11)=>setNewUserData({
-                                                    ...newUserData,
-                                                    password: e_11.target.value
-                                                }),
-                                            style: {
-                                                width: "100%",
-                                                padding: "10px",
-                                                borderRadius: 8,
-                                                border: "1.5px solid #cbd5e1",
-                                                fontSize: "0.9rem"
-                                            }
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1444,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1433,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    style: {
-                                        display: "grid",
-                                        gridTemplateColumns: "1fr 1fr",
-                                        gap: 10,
-                                        marginTop: 10
-                                    },
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            type: "button",
-                                            onClick: ()=>setShowAddUserModal(false),
-                                            className: "btn-secondary",
-                                            children: "Cancelar"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1462,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            type: "submit",
-                                            className: "btn-primary",
-                                            children: "Salvar Usuário"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1466,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1456,
-                                    columnNumber: 15
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1320,
-                            columnNumber: 13
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/app/landing/page.js",
-                    lineNumber: 1303,
-                    columnNumber: 11
-                }, this)
-            }, void 0, false, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 1302,
-                columnNumber: 28
-            }, this),
-            showAddPortadorModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
-                onClick: ()=>setShowAddPortadorModal(false),
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
-                    onClick: (e_12)=>e_12.stopPropagation(),
-                    style: {
-                        maxWidth: 480
-                    },
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalHeader,
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    style: {
-                                        fontSize: "1.25rem",
-                                        fontWeight: 800,
-                                        color: "#004c97"
-                                    },
-                                    children: "🧩 Registrar Portador no Sistema"
-                                }, void 0, false, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1479,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].closeModalBtn,
-                                    onClick: ()=>setShowAddPortadorModal(false),
-                                    children: "✕"
-                                }, void 0, false, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1487,
-                                    columnNumber: 15
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1478,
-                            columnNumber: 13
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                            onSubmit: handleCreatePortador,
-                            style: {
-                                display: "flex",
-                                flexDirection: "column",
-                                gap: 12,
-                                marginTop: 14
-                            },
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                display: "block",
-                                                fontSize: "0.82rem",
-                                                fontWeight: 700,
-                                                color: "#334155",
-                                                marginBottom: 4
-                                            },
-                                            children: "Usuário Portador *"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1499,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
-                                            required: true,
-                                            value: newPortadorData.userId,
-                                            onChange: (e_13)=>{
-                                                const userId = e_13.target.value;
-                                                const user = usersList.find((u_6)=>String(u_6.id) === String(userId));
-                                                setNewPortadorData({
-                                                    ...newPortadorData,
-                                                    userId,
-                                                    nome: user?.name || ""
-                                                });
-                                            },
-                                            style: {
-                                                width: "100%",
-                                                padding: "10px",
-                                                borderRadius: 8,
-                                                border: "1.5px solid #cbd5e1",
-                                                fontSize: "0.9rem",
-                                                background: "white"
-                                            },
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                                    value: "",
-                                                    children: "Selecione um usuário portador"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1525,
-                                                    columnNumber: 19
-                                                }, this),
-                                                usersList.filter((u_7)=>u_7.role === "portador").map((u_8)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                                        value: u_8.id,
-                                                        children: [
-                                                            u_8.name,
-                                                            " — ",
-                                                            u_8.email || "sem e-mail"
-                                                        ]
-                                                    }, u_8.id, true, {
-                                                        fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 1526,
-                                                        columnNumber: 80
-                                                    }, this))
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1509,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1498,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                display: "block",
-                                                fontSize: "0.82rem",
-                                                fontWeight: 700,
-                                                color: "#334155",
-                                                marginBottom: 4
-                                            },
-                                            children: "Nome do Assistido *"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1533,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                            type: "text",
-                                            required: true,
-                                            value: newPortadorData.nome,
-                                            readOnly: true,
-                                            style: {
-                                                width: "100%",
-                                                padding: "10px",
-                                                borderRadius: 8,
-                                                border: "1.5px solid #cbd5e1",
-                                                fontSize: "0.9rem"
-                                            }
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1543,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1532,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    style: {
-                                        display: "grid",
-                                        gridTemplateColumns: "1fr 1fr",
-                                        gap: 10
-                                    },
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                    style: {
-                                                        display: "block",
-                                                        fontSize: "0.82rem",
-                                                        fontWeight: 700,
-                                                        color: "#334155",
-                                                        marginBottom: 4
-                                                    },
-                                                    children: "Idade"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1558,
-                                                    columnNumber: 19
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                                    type: "text",
-                                                    placeholder: "Ex: 8 anos",
-                                                    value: newPortadorData.idade,
-                                                    onChange: (e_14)=>setNewPortadorData({
-                                                            ...newPortadorData,
-                                                            idade: e_14.target.value
-                                                        }),
-                                                    style: {
-                                                        width: "100%",
-                                                        padding: "10px",
-                                                        borderRadius: 8,
-                                                        border: "1.5px solid #cbd5e1",
-                                                        fontSize: "0.9rem"
-                                                    }
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1568,
-                                                    columnNumber: 19
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1557,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                                    style: {
-                                                        display: "block",
-                                                        fontSize: "0.82rem",
-                                                        fontWeight: 700,
-                                                        color: "#334155",
-                                                        marginBottom: 4
-                                                    },
-                                                    children: "Cerca Geofence (m)"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1581,
-                                                    columnNumber: 19
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                                    type: "number",
-                                                    value: newPortadorData.geofenceMax,
-                                                    onChange: (e_15)=>setNewPortadorData({
-                                                            ...newPortadorData,
-                                                            geofenceMax: e_15.target.value
-                                                        }),
-                                                    style: {
-                                                        width: "100%",
-                                                        padding: "10px",
-                                                        borderRadius: 8,
-                                                        border: "1.5px solid #cbd5e1",
-                                                        fontSize: "0.9rem"
-                                                    }
-                                                }, void 0, false, {
-                                                    fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 1591,
-                                                    columnNumber: 19
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1580,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1552,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                display: "block",
-                                                fontSize: "0.82rem",
-                                                fontWeight: 700,
-                                                color: "#334155",
-                                                marginBottom: 4
-                                            },
-                                            children: "Condição / Necessidade Específica"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1605,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                            type: "text",
-                                            placeholder: "Ex: TEA Nível 1 • Hipersensibilidade Auditiva",
-                                            value: newPortadorData.condicao,
-                                            onChange: (e_16)=>setNewPortadorData({
-                                                    ...newPortadorData,
-                                                    condicao: e_16.target.value
-                                                }),
-                                            style: {
-                                                width: "100%",
-                                                padding: "10px",
-                                                borderRadius: 8,
-                                                border: "1.5px solid #cbd5e1",
-                                                fontSize: "0.9rem"
-                                            }
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1615,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1604,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                display: "block",
-                                                fontSize: "0.82rem",
-                                                fontWeight: 700,
-                                                color: "#334155",
-                                                marginBottom: 4
-                                            },
-                                            children: "ID da Pulseira"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1628,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                            type: "text",
-                                            maxLength: 64,
-                                            placeholder: "Ex: HT001",
-                                            value: newPortadorData.deviceId,
-                                            onChange: (e_17)=>setNewPortadorData({
-                                                    ...newPortadorData,
-                                                    deviceId: e_17.target.value.toUpperCase()
-                                                }),
-                                            style: {
-                                                width: "100%",
-                                                padding: "10px",
-                                                borderRadius: 8,
-                                                border: "1.5px solid #cbd5e1",
-                                                fontSize: "0.9rem",
-                                                fontFamily: "monospace"
-                                            }
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1638,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1627,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    style: {
-                                        display: "grid",
-                                        gridTemplateColumns: "1fr 1fr",
-                                        gap: 10,
-                                        marginTop: 10
-                                    },
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            type: "button",
-                                            onClick: ()=>setShowAddPortadorModal(false),
-                                            className: "btn-secondary",
-                                            children: "Cancelar"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1657,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            type: "submit",
-                                            className: "btn-primary",
-                                            children: "Registrar Portador"
-                                        }, void 0, false, {
-                                            fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 1661,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 1651,
-                                    columnNumber: 15
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/app/landing/page.js",
-                            lineNumber: 1492,
-                            columnNumber: 13
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/app/landing/page.js",
-                    lineNumber: 1475,
-                    columnNumber: 11
-                }, this)
-            }, void 0, false, {
-                fileName: "[project]/app/landing/page.js",
-                lineNumber: 1474,
-                columnNumber: 32
-            }, this)
-        ]
-    }, void 0, true, {
-        fileName: "[project]/app/landing/page.js",
-        lineNumber: 574,
-        columnNumber: 10
-    }, this);
-}
-_s1(AdminPanel, "r6VBKDvVNNRNKbRR5i0EOb/2vBM=");
-_c3 = AdminPanel;
-/* ================================================================ */ /* DISTÂNCIA ENTRE DUAS COORDENADAS GPS                            */ /* ================================================================ */ function calcularDistanciaMetros(latitude1, longitude1, latitude2, longitude2) {
-    const R = 6371000;
-    const lat1 = Number(latitude1);
-    const lon1 = Number(longitude1);
-    const lat2 = Number(latitude2);
-    const lon2 = Number(longitude2);
-    if (!Number.isFinite(lat1) || !Number.isFinite(lon1) || !Number.isFinite(lat2) || !Number.isFinite(lon2)) {
-        return null;
-    }
-    const dLat = (lat2 - lat1) * Math.PI / 180;
-    const dLon = (lon2 - lon1) * Math.PI / 180;
-    const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
-    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-    return Math.round(R * c);
-}
 function LandingPage() {
-    _s2();
+    _s();
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"])();
     const [user, setUser] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
     const [loading, setLoading] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(true);
@@ -3070,7 +3348,6 @@ function LandingPage() {
     const [portadorParaDesvincular, setPortadorParaDesvincular] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
     const [novaHora, setNovaHora] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("12:00");
     const [novaTarefa, setNovaTarefa] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
-    const [distMax, setDistMax] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(150);
     const [simDist, setSimDist] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(120);
     /* ✅ GPS DO ACOMPANHANTE */ const [posicaoAcompanhante, setPosicaoAcompanhante] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
     /* ✅ GPS DO PORTADOR */ const [localizacaoPortador, setLocalizacaoPortador] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
@@ -3111,6 +3388,14 @@ function LandingPage() {
     }["LandingPage.useCallback[addToast]"], []);
     const dismissToast = (id_0)=>setToasts((prev_1)=>prev_1.filter((t_0)=>t_0.id !== id_0));
     /* ================================================================ */ /* PORTADOR SELECIONADO                                             */ /* ================================================================ */ const selectedPortador = portadores.find((p)=>String(p.id) === String(selectedPortadorId)) || portadores[0] || null;
+    const distMax = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMemo"])({
+        "LandingPage.useMemo[distMax]": ()=>{
+            const limite = Number(selectedPortador?.geofenceMax);
+            return Number.isFinite(limite) && limite > 0 ? limite : 150;
+        }
+    }["LandingPage.useMemo[distMax]"], [
+        selectedPortador?.geofenceMax
+    ]);
     const carregarPortadoresDoServidor = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
         "LandingPage.useCallback[carregarPortadoresDoServidor]": async ()=>{
             const response = await fetch("/api/portadores", {
@@ -3155,21 +3440,6 @@ function LandingPage() {
             return data_0;
         }
     }["LandingPage.useCallback[carregarVinculos]"], []);
-    /* ================================================================ */ /* SINCRONIZA A CERCA AO TROCAR DE PORTADOR                        */ /* ================================================================ */ const [prevSyncPortadorId, setPrevSyncPortadorId] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(selectedPortadorId);
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "LandingPage.useEffect": ()=>{
-            if (selectedPortadorId === prevSyncPortadorId) return;
-            setPrevSyncPortadorId(selectedPortadorId);
-            const limite = Number(selectedPortador?.geofenceMax);
-            if (Number.isFinite(limite)) {
-                setDistMax(limite);
-            }
-        }
-    }["LandingPage.useEffect"], [
-        selectedPortadorId,
-        prevSyncPortadorId,
-        selectedPortador
-    ]);
     /* ================================================================ */ /* INIT: autenticação + carregar dados                              */ /* ================================================================ */ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "LandingPage.useEffect": ()=>{
             async function carregarDados() {
@@ -3213,7 +3483,6 @@ function LandingPage() {
                         if (myP) {
                             setMinhaRotina(myP.rotinas || []);
                             setMinhasMetas(myP.metas || []);
-                            setDistMax(myP.geofenceMax || 150);
                             setSimDist(myP.distanciaMetros || 0);
                             setMeuHumor(myP.humor || null);
                         }
@@ -3386,7 +3655,7 @@ function LandingPage() {
         user,
         selectedPortadorId
     ]);
-    /* ================================================================ */ /* DISTÂNCIA REAL ACOMPANHANTE x PORTADOR                          */ /* ================================================================ */ const distanciaReal = posicaoAcompanhante && localizacaoPortador ? calcularDistanciaMetros(posicaoAcompanhante.latitude, posicaoAcompanhante.longitude, localizacaoPortador.latitude, localizacaoPortador.longitude) : null;
+    /* ================================================================ */ /* DISTÂNCIA REAL ACOMPANHANTE x PORTADOR                          */ /* ================================================================ */ const distanciaReal = posicaoAcompanhante && localizacaoPortador ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$lib$2f$geo$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["calcularDistanciaMetros"])(posicaoAcompanhante.latitude, posicaoAcompanhante.longitude, localizacaoPortador.latitude, localizacaoPortador.longitude) : null;
     const geofenceAlertRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])({});
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "LandingPage.useEffect": ()=>{
@@ -3638,7 +3907,11 @@ function LandingPage() {
             return;
         }
         const valor = Number(novoValor);
-        setDistMax(valor);
+        // Atualização otimista: reflete imediatamente no slider
+        setPortadores((prev_2)=>prev_2.map((p_5)=>String(p_5.id) === String(selectedPortador.id) ? {
+                    ...p_5,
+                    geofenceMax: valor
+                } : p_5));
         try {
             const response_9 = await fetch("/api/portadores", {
                 method: "PUT",
@@ -3655,10 +3928,10 @@ function LandingPage() {
                 throw new Error(data_9.error || "Não foi possível salvar a cerca virtual.");
             }
             const portadorAtualizado = data_9.portador;
-            const updatedPortadores = portadores.map((p_5)=>String(p_5.id) === String(selectedPortador.id) ? {
-                    ...p_5,
+            const updatedPortadores = portadores.map((p_6)=>String(p_6.id) === String(selectedPortador.id) ? {
+                    ...p_6,
                     geofenceMax: portadorAtualizado.geofenceMax
-                } : p_5);
+                } : p_6);
             setPortadores(updatedPortadores);
         } catch (error_11) {
             console.error("Erro ao salvar cerca virtual:", error_11);
@@ -3669,7 +3942,7 @@ function LandingPage() {
         if (!id_1 || !user) {
             return;
         }
-        const meuPortador_0 = portadores.find((p_6)=>String(p_6.userId) === String(user.id));
+        const meuPortador_0 = portadores.find((p_7)=>String(p_7.userId) === String(user.id));
         if (!meuPortador_0) {
             addToast("❌", "Portador não encontrado", "Não foi possível localizar o portador associado ao usuário.", "#ef4444");
             return;
@@ -3696,16 +3969,16 @@ function LandingPage() {
                 throw new Error(data_10.error || "Erro ao atualizar rotina.");
             }
             const rotinaAtualizada = data_10.rotina;
-            setMinhaRotina((prev_2)=>prev_2.map((r_1)=>String(r_1.id) === String(id_1) ? rotinaAtualizada : r_1));
-            const updatedPortadores_0 = portadores.map((p_7)=>String(p_7.id) === String(meuPortador_0.id) ? {
-                    ...p_7,
-                    rotinas: (p_7.rotinas || []).map((r_2)=>String(r_2.id) === String(id_1) ? rotinaAtualizada : r_2)
-                } : p_7);
+            setMinhaRotina((prev_3)=>prev_3.map((r_1)=>String(r_1.id) === String(id_1) ? rotinaAtualizada : r_1));
+            const updatedPortadores_0 = portadores.map((p_8)=>String(p_8.id) === String(meuPortador_0.id) ? {
+                    ...p_8,
+                    rotinas: (p_8.rotinas || []).map((r_2)=>String(r_2.id) === String(id_1) ? rotinaAtualizada : r_2)
+                } : p_8);
             setPortadores(updatedPortadores_0);
             if (rotinaAtualizada.concluida) {
                 addToast("✅", "Tarefa concluída!", rotinaAtualizada.titulo, "#16a34a");
             } else {
-                addToast("↩️", "Tarefa reaberta!", rotinaAtualizada.titulo, "#0066c0");
+                addToast("↩️", "Tarefa reaberta!", rotinaAtualizada.titulo, "#0e7490");
             }
         } catch (error_12) {
             console.error("Erro ao atualizar rotina:", error_12);
@@ -3738,13 +4011,13 @@ function LandingPage() {
                 throw new Error(data_11.error || "Erro ao criar meta.");
             }
             const novaMeta = data_11.meta;
-            const updated_1 = portadores.map((p_8)=>String(p_8.id) === String(selectedPortador.id) ? {
-                    ...p_8,
+            const updated_1 = portadores.map((p_9)=>String(p_9.id) === String(selectedPortador.id) ? {
+                    ...p_9,
                     metas: [
-                        ...p_8.metas || [],
+                        ...p_9.metas || [],
                         novaMeta
                     ]
-                } : p_8);
+                } : p_9);
             setPortadores(updated_1);
             addToast("🎯", "Meta criada!", `"${novaMeta.titulo}" foi adicionada para ${selectedPortador.nome}.`, "#16a34a");
         } catch (error_13) {
@@ -3778,12 +4051,12 @@ function LandingPage() {
                 throw new Error(data_12.error || "Erro ao atualizar meta.");
             }
             const metaAtualizada = data_12.meta;
-            const updated_2 = portadores.map((p_9)=>String(p_9.id) === String(selectedPortador.id) ? {
-                    ...p_9,
-                    metas: (p_9.metas || []).map((m_0)=>String(m_0.id) === String(metaId) ? metaAtualizada : m_0)
-                } : p_9);
+            const updated_2 = portadores.map((p_10)=>String(p_10.id) === String(selectedPortador.id) ? {
+                    ...p_10,
+                    metas: (p_10.metas || []).map((m_0)=>String(m_0.id) === String(metaId) ? metaAtualizada : m_0)
+                } : p_10);
             setPortadores(updated_2);
-            addToast("🎯", "Progresso atualizado!", `${metaAtualizada.titulo}: ${metaAtualizada.progresso}%`, metaAtualizada.progresso === 100 ? "#16a34a" : "#0066c0");
+            addToast("🎯", "Progresso atualizado!", `${metaAtualizada.titulo}: ${metaAtualizada.progresso}%`, metaAtualizada.progresso === 100 ? "#16a34a" : "#0e7490");
         } catch (error_14) {
             console.error("Erro ao atualizar meta:", error_14);
             addToast("❌", "Erro ao atualizar meta", error_14.message, "#ef4444");
@@ -3800,26 +4073,26 @@ function LandingPage() {
             key: "calmo",
             emoji: "😌",
             label: "Tranquilo",
-            feedback: "Estar calmo ajuda a se concentrar nas atividades. 💙"
+            feedback: "Estar tranquilo ajuda no seu bem-estar e nas atividades do dia. 🌟"
         },
         {
             key: "inquieto",
             emoji: "😟",
             label: "Inquieto / Ansioso",
-            feedback: "Tudo bem se sentir assim. Respire fundo e tome uma água. 🌬️"
+            feedback: "Tudo bem se sentir assim. Respire fundo e faça uma pausa quando precisar. 🌬️"
         },
         {
             key: "cansado",
             emoji: "😴",
             label: "Cansado",
-            feedback: "Seu corpo pede descanso. Que tal uma pausa sensorial agora? 🎧"
+            feedback: "Seu corpo pede descanso. Que tal fazer uma pausa guiada agora? 🌿"
         }
     ];
     const handleHumor = async (h)=>{
         if (!user) {
             return;
         }
-        const meuPortador_1 = portadores.find((p_10)=>String(p_10.userId) === String(user.id));
+        const meuPortador_1 = portadores.find((p_11)=>String(p_11.userId) === String(user.id));
         if (!meuPortador_1) {
             addToast("❌", "Portador não encontrado", "Não foi possível localizar seu cadastro no sistema.", "#ef4444");
             return;
@@ -3843,11 +4116,11 @@ function LandingPage() {
             const portadorAtualizado_0 = data_13.portador;
             setMeuHumor(h.key);
             setHumoresFeedback(h.feedback);
-            const updatedPortadores_1 = portadores.map((p_11)=>String(p_11.id) === String(meuPortador_1.id) ? {
-                    ...p_11,
+            const updatedPortadores_1 = portadores.map((p_12)=>String(p_12.id) === String(meuPortador_1.id) ? {
+                    ...p_12,
                     humor: portadorAtualizado_0.humor,
                     humorEmoji: portadorAtualizado_0.humorEmoji
-                } : p_11);
+                } : p_12);
             setPortadores(updatedPortadores_1);
             addToast(h.emoji, `Humor registrado: ${h.label}`, h.feedback, "#16a34a");
         } catch (error_15) {
@@ -3859,7 +4132,7 @@ function LandingPage() {
         if (!user || !msg) {
             return;
         }
-        const meuPortador_2 = portadores.find((p_12)=>String(p_12.userId) === String(user.id));
+        const meuPortador_2 = portadores.find((p_13)=>String(p_13.userId) === String(user.id));
         if (!meuPortador_2) {
             addToast("❌", "Portador não encontrado", "Não foi possível localizar seu cadastro no sistema.", "#ef4444");
             return;
@@ -3880,16 +4153,16 @@ function LandingPage() {
                 throw new Error(data_14.error || "Não foi possível enviar a mensagem.");
             }
             const novaMensagem = data_14.mensagem;
-            const updatedPortadores_2 = portadores.map((p_13)=>String(p_13.id) === String(meuPortador_2.id) ? {
-                    ...p_13,
+            const updatedPortadores_2 = portadores.map((p_14)=>String(p_14.id) === String(meuPortador_2.id) ? {
+                    ...p_14,
                     mensagens: [
-                        ...p_13.mensagens || [],
+                        ...p_14.mensagens || [],
                         novaMensagem
                     ]
-                } : p_13);
+                } : p_14);
             setPortadores(updatedPortadores_2);
             setMensagemEnviada(msg);
-            addToast("📢", "Mensagem enviada ao acompanhante!", `"${msg}"`, "#f39200");
+            addToast("📢", "Mensagem enviada ao acompanhante!", `"${msg}"`, "#d97724");
             setTimeout(()=>setMensagemEnviada(null), 4000);
         } catch (error_16) {
             console.error("Erro ao enviar mensagem:", error_16);
@@ -3912,13 +4185,20 @@ function LandingPage() {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         style: {
-                            fontSize: "2.5rem",
-                            marginBottom: 10
+                            display: "flex",
+                            justifyContent: "center",
+                            marginBottom: 14
                         },
-                        children: "🧩"
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$HeartTechLogo$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                            size: 54
+                        }, void 0, false, {
+                            fileName: "[project]/app/landing/page.js",
+                            lineNumber: 923,
+                            columnNumber: 13
+                        }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/landing/page.js",
-                        lineNumber: 2552,
+                        lineNumber: 918,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3929,116 +4209,116 @@ function LandingPage() {
                         children: "Carregando sua área personalizada..."
                     }, void 0, false, {
                         fileName: "[project]/app/landing/page.js",
-                        lineNumber: 2559,
+                        lineNumber: 926,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 2549,
+                lineNumber: 915,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/app/landing/page.js",
-            lineNumber: 2542,
+            lineNumber: 908,
             columnNumber: 12
         }, this);
     }
     if (!user) {
         return null;
     }
-    const meuPortadorData = portadores.find((p_14)=>String(p_14.userId) === String(user.id)) || null;
+    const meuPortadorData = portadores.find((p_15)=>String(p_15.userId) === String(user.id)) || null;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashboardWrapper,
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashboardWrapper,
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Toast, {
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$landing$2f$Toast$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                 toasts: toasts,
                 dismiss: dismissToast
             }, void 0, false, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 2573,
+                lineNumber: 940,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashNavbar,
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashNavbar,
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashNavContainer,
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashNavContainer,
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                             href: "/",
-                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashBrand,
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashBrand,
                             children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    children: "❤️"
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$HeartTechLogo$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                    size: 34
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 2580,
+                                    lineNumber: 947,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: "Heart Tech"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 2581,
+                                    lineNumber: 948,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 2579,
+                            lineNumber: 946,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashUserArea,
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashUserArea,
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].userRoleBadge} ${user.role === "portador" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgePortador : user.role === "acompanhante" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAcompanhante : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAdmin}`,
+                                    className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].userRoleBadge} ${user.role === "portador" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgePortador : user.role === "acompanhante" ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAcompanhante : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].badgeAdmin}`,
                                     children: [
-                                        user.role === "portador" ? "💙" : user.role === "acompanhante" ? "📋" : "⚙️",
+                                        user.role === "portador" ? "🌟" : user.role === "acompanhante" ? "📋" : "⚙️",
                                         " ",
                                         user.name
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 2585,
+                                    lineNumber: 952,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     onClick: handleLogout,
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].logoutBtn,
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].logoutBtn,
                                     children: "Sair"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 2590,
+                                    lineNumber: 957,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 2584,
+                            lineNumber: 951,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/landing/page.js",
-                    lineNumber: 2578,
+                    lineNumber: 945,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 2577,
+                lineNumber: 944,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashMain,
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].dashMain,
                 children: [
                     user.role === "portador" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeHeader,
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeHeader,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeTitle,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeTitle,
                                         children: [
                                             "Olá, ",
                                             user.name,
@@ -4046,25 +4326,25 @@ function LandingPage() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2604,
+                                        lineNumber: 971,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeSubtitle,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeSubtitle,
                                         children: "Seu espaço seguro. Veja sua rotina, converse com seu acompanhante ou peça uma pausa quando precisar."
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2608,
+                                        lineNumber: 975,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 2603,
+                                lineNumber: 970,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorTabsNav,
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorTabsNav,
                                 children: [
                                     {
                                         key: "rotinas",
@@ -4084,74 +4364,74 @@ function LandingPage() {
                                     }
                                 ].map((t_1)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         type: "button",
-                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorTabBtn} ${portadorTab === t_1.key ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorTabActive : ""}`,
+                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorTabBtn} ${portadorTab === t_1.key ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorTabActive : ""}`,
                                         onClick: ()=>setPortadorTab(t_1.key),
                                         children: t_1.label
                                     }, t_1.key, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2628,
+                                        lineNumber: 995,
                                         columnNumber: 25
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 2615,
+                                lineNumber: 982,
                                 columnNumber: 13
                             }, this),
                             portadorTab === "rotinas" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardPortador,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardPortador,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardTitleBig,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardTitleBig,
                                                 children: "😊 Como você está se sentindo agora?"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2636,
+                                                lineNumber: 1003,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingsGrid,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingsGrid,
                                                 children: humores.map((h_0)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                         type: "button",
-                                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingBtn} ${meuHumor === h_0.key ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingActive : ""}`,
+                                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingBtn} ${meuHumor === h_0.key ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingActive : ""}`,
                                                         onClick: ()=>handleHumor(h_0),
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingEmoji,
+                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingEmoji,
                                                                 children: h_0.emoji
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2642,
+                                                                lineNumber: 1009,
                                                                 columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingLabel,
+                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].feelingLabel,
                                                                 children: h_0.label
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2646,
+                                                                lineNumber: 1013,
                                                                 columnNumber: 27
                                                             }, this)
                                                         ]
                                                     }, h_0.key, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2641,
+                                                        lineNumber: 1008,
                                                         columnNumber: 41
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2640,
+                                                lineNumber: 1007,
                                                 columnNumber: 19
                                             }, this),
                                             humoresFeedback && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 style: {
                                                     marginTop: 16,
                                                     padding: "12px 16px",
-                                                    background: "#f0f7ff",
-                                                    border: "1px solid #bfdbfe",
+                                                    background: "#f2fbfc",
+                                                    border: "1px solid #b8e3ea",
                                                     borderRadius: 10,
-                                                    color: "#0066c0",
+                                                    color: "#0e7490",
                                                     fontWeight: 700
                                                 },
                                                 children: [
@@ -4161,60 +4441,60 @@ function LandingPage() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2652,
+                                                lineNumber: 1019,
                                                 columnNumber: 39
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2635,
+                                        lineNumber: 1002,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineGoalsContainer,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineGoalsContainer,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
                                                         children: "📅 Minha Rotina de Hoje"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2668,
+                                                        lineNumber: 1035,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
                                                         children: "Clique para marcar o que você já terminou:"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2672,
+                                                        lineNumber: 1039,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineChecklist,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineChecklist,
                                                         children: [
                                                             (minhaRotina.length > 0 ? minhaRotina : meuPortadorData?.rotinas || []).map((task)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineCheckItem} ${task.concluida ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].checked : ""}`,
+                                                                    className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineCheckItem} ${task.concluida ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].checked : ""}`,
                                                                     onClick: ()=>handleToggleRotina(task.id),
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].checkboxVisual,
+                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].checkboxVisual,
                                                                             children: task.concluida && "✓"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 2679,
+                                                                            lineNumber: 1046,
                                                                             columnNumber: 29
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineText,
+                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineText,
                                                                             children: [
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                                                     children: task.hora
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/landing/page.js",
-                                                                                    lineNumber: 2684,
+                                                                                    lineNumber: 1051,
                                                                                     columnNumber: 31
                                                                                 }, this),
                                                                                 " ",
@@ -4224,13 +4504,13 @@ function LandingPage() {
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 2683,
+                                                                            lineNumber: 1050,
                                                                             columnNumber: 29
                                                                         }, this)
                                                                     ]
                                                                 }, task.id, true, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 2678,
+                                                                    lineNumber: 1045,
                                                                     columnNumber: 108
                                                                 }, this)),
                                                             minhaRotina.length === 0 && !meuPortadorData?.rotinas?.length && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -4241,44 +4521,44 @@ function LandingPage() {
                                                                 children: "Nenhuma tarefa cadastrada ainda. Peça ao seu acompanhante para criar sua rotina!"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2692,
+                                                                lineNumber: 1059,
                                                                 columnNumber: 89
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2677,
+                                                        lineNumber: 1044,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2667,
+                                                lineNumber: 1034,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
                                                         children: "🎯 Minhas Metas"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2705,
+                                                        lineNumber: 1072,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
                                                         children: "Progresso das metas do seu acompanhante:"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2709,
+                                                        lineNumber: 1076,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalsList,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalsList,
                                                         children: (minhasMetas.length > 0 ? minhasMetas : meuPortadorData?.metas || []).map((meta)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalCard,
+                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalCard,
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         style: {
@@ -4288,46 +4568,46 @@ function LandingPage() {
                                                                         },
                                                                         children: [
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalTitle,
+                                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalTitle,
                                                                                 children: meta.titulo
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/app/landing/page.js",
-                                                                                lineNumber: 2721,
+                                                                                lineNumber: 1088,
                                                                                 columnNumber: 31
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressVal,
+                                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressVal,
                                                                                 children: [
                                                                                     meta.progresso,
                                                                                     "%"
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/app/landing/page.js",
-                                                                                lineNumber: 2725,
+                                                                                lineNumber: 1092,
                                                                                 columnNumber: 31
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 2716,
+                                                                        lineNumber: 1083,
                                                                         columnNumber: 29
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressBar,
+                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressBar,
                                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressFill,
+                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressFill,
                                                                             style: {
                                                                                 width: `${meta.progresso}%`,
-                                                                                background: meta.progresso === 100 ? "#16a34a" : "#0066c0"
+                                                                                background: meta.progresso === 100 ? "#16a34a" : "#0e7490"
                                                                             }
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 2732,
+                                                                            lineNumber: 1099,
                                                                             columnNumber: 31
                                                                         }, this)
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 2731,
+                                                                        lineNumber: 1098,
                                                                         columnNumber: 29
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4339,36 +4619,36 @@ function LandingPage() {
                                                                         children: meta.progresso === 100 ? "🎉 Parabéns! Meta 100% concluída!" : "Continue, você está indo bem!"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 2738,
+                                                                        lineNumber: 1105,
                                                                         columnNumber: 29
                                                                     }, this)
                                                                 ]
                                                             }, meta.id, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2715,
+                                                                lineNumber: 1082,
                                                                 columnNumber: 106
                                                             }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2714,
+                                                        lineNumber: 1081,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2704,
+                                                lineNumber: 1071,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2666,
+                                        lineNumber: 1033,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 2634,
+                                lineNumber: 1001,
                                 columnNumber: 43
                             }, this),
                             portadorTab === "acompanhante" && (()=>{
@@ -4379,7 +4659,7 @@ function LandingPage() {
                                         margin: "0 auto"
                                     },
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardPortador,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardPortador,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 style: {
@@ -4395,7 +4675,7 @@ function LandingPage() {
                                                             height: 56,
                                                             borderRadius: "50%",
                                                             background: "#fef7e6",
-                                                            color: "#f39200",
+                                                            color: "#d97724",
                                                             display: "flex",
                                                             alignItems: "center",
                                                             justifyContent: "center",
@@ -4404,7 +4684,7 @@ function LandingPage() {
                                                         children: "👤"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2765,
+                                                        lineNumber: 1132,
                                                         columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4414,24 +4694,24 @@ function LandingPage() {
                                                                     fontSize: "0.75rem",
                                                                     textTransform: "uppercase",
                                                                     fontWeight: 800,
-                                                                    color: "#0066c0"
+                                                                    color: "#0e7490"
                                                                 },
                                                                 children: "Acompanhante Vinculado"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2780,
+                                                                lineNumber: 1147,
                                                                 columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                                                 style: {
                                                                     fontSize: "1.3rem",
                                                                     fontWeight: 900,
-                                                                    color: "#004c97"
+                                                                    color: "#0f4c5c"
                                                                 },
                                                                 children: care?.acompanhanteNome || "Não vinculado"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2789,
+                                                                lineNumber: 1156,
                                                                 columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -4442,19 +4722,19 @@ function LandingPage() {
                                                                 children: care ? `🟢 Acompanhante vinculado${care.acompanhanteTelefone ? ` • ${care.acompanhanteTelefone}` : ""}` : "⚪ Nenhum acompanhante vinculado"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2797,
+                                                                lineNumber: 1164,
                                                                 columnNumber: 27
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2779,
+                                                        lineNumber: 1146,
                                                         columnNumber: 25
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2759,
+                                                lineNumber: 1126,
                                                 columnNumber: 23
                                             }, this),
                                             meuPortadorData?.mensagens?.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4466,24 +4746,24 @@ function LandingPage() {
                                                         style: {
                                                             fontWeight: 700,
                                                             fontSize: "0.85rem",
-                                                            color: "#004c97",
+                                                            color: "#0f4c5c",
                                                             marginBottom: 8
                                                         },
                                                         children: "💬 Mensagens enviadas:"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2809,
-                                                        columnNumber: 27
+                                                        lineNumber: 1176,
+                                                        columnNumber: 29
                                                     }, this),
                                                     meuPortadorData.mensagens.slice(-3).map((m_1)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             style: {
-                                                                background: "#f0f7ff",
-                                                                border: "1px solid #bfdbfe",
+                                                                background: "#f2fbfc",
+                                                                border: "1px solid #b8e3ea",
                                                                 borderRadius: 8,
                                                                 padding: "8px 12px",
                                                                 marginBottom: 6,
                                                                 fontSize: "0.85rem",
-                                                                color: "#0066c0"
+                                                                color: "#0e7490"
                                                             },
                                                             children: [
                                                                 "[",
@@ -4494,26 +4774,26 @@ function LandingPage() {
                                                             ]
                                                         }, m_1.id, true, {
                                                             fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 2818,
-                                                            columnNumber: 75
+                                                            lineNumber: 1185,
+                                                            columnNumber: 77
                                                         }, this))
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2806,
+                                                lineNumber: 1173,
                                                 columnNumber: 66
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                 style: {
                                                     fontSize: "1rem",
                                                     fontWeight: 800,
-                                                    color: "#004c97",
+                                                    color: "#0f4c5c",
                                                     marginBottom: 10
                                                 },
                                                 children: "Envie um recado com 1 toque:"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2834,
+                                                lineNumber: 1201,
                                                 columnNumber: 23
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4525,27 +4805,27 @@ function LandingPage() {
                                                 },
                                                 children: [
                                                     {
-                                                        msg: "Estou bem e tranquilo! 💙",
-                                                        bg: "#f0f7ff",
-                                                        color: "#0066c0",
-                                                        border: "#bfdbfe"
+                                                        msg: "Estou bem e tranquilo! 🌟",
+                                                        bg: "#f2fbfc",
+                                                        color: "#0e7490",
+                                                        border: "#b8e3ea"
                                                     },
                                                     {
                                                         msg: "Terminei minha atividade! ✅",
-                                                        bg: "#f0fdf4",
+                                                        bg: "#e8f8f1",
                                                         color: "#166534",
                                                         border: "#bbf7d0"
                                                     },
                                                     {
-                                                        msg: "Estou em pausa sensorial 🎧",
-                                                        bg: "#fef7e6",
-                                                        color: "#b45309",
-                                                        border: "#fde68a"
+                                                        msg: "Estou em pausa para descanso 🌿",
+                                                        bg: "#fdf2e9",
+                                                        color: "#9c4a12",
+                                                        border: "#f7cda9"
                                                     },
                                                     {
                                                         msg: "Pode vir até aqui? 🚨",
-                                                        bg: "#fff1f2",
-                                                        color: "#e11d48",
+                                                        bg: "#fdecef",
+                                                        color: "#be123c",
                                                         border: "#fecdd3"
                                                     }
                                                 ].map(({ msg: msg_0, bg, color: color_0, border })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -4566,12 +4846,12 @@ function LandingPage() {
                                                         children: msg_0
                                                     }, msg_0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2875,
+                                                        lineNumber: 1242,
                                                         columnNumber: 23
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2844,
+                                                lineNumber: 1211,
                                                 columnNumber: 23
                                             }, this),
                                             mensagemEnviada && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4591,96 +4871,96 @@ function LandingPage() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2891,
+                                                lineNumber: 1258,
                                                 columnNumber: 43
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2758,
+                                        lineNumber: 1125,
                                         columnNumber: 21
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 2754,
+                                    lineNumber: 1121,
                                     columnNumber: 18
                                 }, this);
                             })(),
                             portadorTab === "localizacao" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].locationSection,
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].locationSection,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapVisualCard,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapVisualCard,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                 style: {
                                                     fontSize: "1.1rem",
                                                     fontWeight: 800,
-                                                    color: "#004c97",
+                                                    color: "#0f4c5c",
                                                     marginBottom: 14
                                                 },
                                                 children: "🗺️ Mapa de Posição & Zona de Segurança"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2911,
+                                                lineNumber: 1278,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapContainer,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapContainer,
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapGridPattern
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapGridPattern
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2922,
+                                                        lineNumber: 1289,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].geofenceCircle,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].geofenceCircle,
                                                         style: {
                                                             width: Math.min(340, distMax * 1.2),
                                                             height: Math.min(340, distMax * 1.2)
                                                         }
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2924,
+                                                        lineNumber: 1291,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pinAcompanhante,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pinAcompanhante,
                                                         title: "Acompanhante",
                                                         children: "🏠"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2929,
+                                                        lineNumber: 1296,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pinPortador,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pinPortador,
                                                         style: {
                                                             transform: `translate(${Math.min(130, (distanciaReal || 0) * 0.75)}px, -${Math.min(100, (distanciaReal || 0) * 0.55)}px)`
                                                         },
                                                         title: `Você (${distanciaReal !== null ? distanciaReal : "—"}m)`,
-                                                        children: "💙"
+                                                        children: "🌟"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2933,
+                                                        lineNumber: 1300,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pulseWave,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].pulseWave,
                                                         style: {
                                                             transform: `translate(${Math.min(130, (distanciaReal || 0) * 0.75)}px, -${Math.min(100, (distanciaReal || 0) * 0.55)}px)`
                                                         }
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2939,
+                                                        lineNumber: 1306,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2921,
+                                                lineNumber: 1288,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4696,56 +4976,56 @@ function LandingPage() {
                                                         children: "🏠 Acompanhante"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2951,
+                                                        lineNumber: 1318,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        children: "💙 Você"
+                                                        children: "🌟 Você"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2955,
+                                                        lineNumber: 1322,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "⭕ Limite Seguro"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2959,
+                                                        lineNumber: 1326,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2944,
+                                                lineNumber: 1311,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2910,
+                                        lineNumber: 1277,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapControlsPanel,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapControlsPanel,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].geofenceCard,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].geofenceCard,
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                         style: {
                                                             fontSize: "1.05rem",
                                                             fontWeight: 800,
-                                                            color: "#004c97",
+                                                            color: "#0f4c5c",
                                                             marginBottom: 12
                                                         },
                                                         children: "Status"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2967,
+                                                        lineNumber: 1334,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceStatusBox} ${distanciaReal !== null && distanciaReal > distMax ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusAlert : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusSafe}`,
+                                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceStatusBox} ${distanciaReal !== null && distanciaReal > distMax ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusAlert : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusSafe}`,
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 children: [
@@ -4759,21 +5039,21 @@ function LandingPage() {
                                                                         children: "Sua distância"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 2978,
+                                                                        lineNumber: 1345,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceNumber,
+                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceNumber,
                                                                         children: distanciaReal !== null ? `${distanciaReal}m` : "Aguardando GPS..."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 2987,
+                                                                        lineNumber: 1354,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2977,
+                                                                lineNumber: 1344,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4783,13 +5063,13 @@ function LandingPage() {
                                                                 children: distanciaReal !== null && distanciaReal > distMax ? "⚠️" : "🛡️"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 2992,
+                                                                lineNumber: 1359,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2976,
+                                                        lineNumber: 1343,
                                                         columnNumber: 21
                                                     }, this),
                                                     distanciaReal !== null && distanciaReal > distMax ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -4810,7 +5090,7 @@ function LandingPage() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 2999,
+                                                        lineNumber: 1366,
                                                         columnNumber: 74
                                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         style: {
@@ -4825,17 +5105,17 @@ function LandingPage() {
                                                         children: "✓ Você está dentro da zona segura!"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3012,
+                                                        lineNumber: 1379,
                                                         columnNumber: 30
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 2966,
+                                                lineNumber: 1333,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
                                                 style: {
                                                     textAlign: "center"
                                                 },
@@ -4843,13 +5123,13 @@ function LandingPage() {
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         style: {
                                                             fontWeight: 700,
-                                                            color: "#004c97",
+                                                            color: "#0f4c5c",
                                                             marginBottom: 10
                                                         },
                                                         children: "📍 Solicitar reencontro"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3029,
+                                                        lineNumber: 1396,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -4861,25 +5141,25 @@ function LandingPage() {
                                                         children: "Me Encontre Aqui"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3037,
+                                                        lineNumber: 1404,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3026,
+                                                lineNumber: 1393,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 2965,
+                                        lineNumber: 1332,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 2909,
+                                lineNumber: 1276,
                                 columnNumber: 47
                             }, this),
                             portadorTab === "emergencia" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4890,8 +5170,8 @@ function LandingPage() {
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                                         style: {
-                                            background: "linear-gradient(135deg,#fff1f2,#fee2e2)",
-                                            border: "2px solid #fecdd3",
+                                            background: "linear-gradient(135deg,#e6f6f8,#e8f8f1)",
+                                            border: "2px solid #b8e3ea",
                                             borderRadius: 20,
                                             padding: "32px 24px",
                                             textAlign: "center",
@@ -4905,65 +5185,66 @@ function LandingPage() {
                                                 children: "🌿"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3059,
+                                                lineNumber: 1426,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                                 style: {
                                                     fontSize: "1.6rem",
                                                     fontWeight: 900,
-                                                    color: "#991b1b",
+                                                    color: "#0f4c5c",
                                                     margin: "8px 0"
                                                 },
-                                                children: "Pausa Sensorial"
+                                                children: "Pausa & Bem-Estar"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3065,
+                                                lineNumber: 1432,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 style: {
-                                                    color: "#7f1d1d",
+                                                    color: "#2f3f48",
                                                     lineHeight: 1.6,
-                                                    maxWidth: 500,
+                                                    maxWidth: 520,
                                                     margin: "0 auto 20px"
                                                 },
-                                                children: "Se o ambiente estiver pesado ou você estiver se sentindo sobrecarregado, clique abaixo para respirar com calma."
+                                                children: "Se você estiver cansado, ansioso ou precisando desacelerar, clique abaixo para fazer uma pausa guiada de respiração."
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3074,
+                                                lineNumber: 1441,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "button",
                                                 onClick: ()=>setPauseModal(true),
                                                 style: {
-                                                    background: "#e11d48",
+                                                    background: "#0e7490",
                                                     color: "white",
                                                     padding: "16px 28px",
                                                     borderRadius: 9999,
                                                     border: "none",
                                                     fontWeight: 800,
-                                                    fontSize: "1.1rem",
+                                                    fontSize: "1.08rem",
                                                     cursor: "pointer",
                                                     display: "inline-flex",
                                                     alignItems: "center",
-                                                    gap: 10
+                                                    gap: 10,
+                                                    boxShadow: "0 4px 14px rgba(14, 116, 144, 0.28)"
                                                 },
-                                                children: "🎧 Iniciar Pausa Sensorial Agora"
+                                                children: "🌿 Iniciar Pausa Guiada Agora"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3086,
+                                                lineNumber: 1452,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3051,
+                                        lineNumber: 1418,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardPortador,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardPortador,
                                         style: {
                                             textAlign: "center"
                                         },
@@ -4975,20 +5256,20 @@ function LandingPage() {
                                                 children: "📢"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3106,
+                                                lineNumber: 1473,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                 style: {
                                                     fontSize: "1.2rem",
                                                     fontWeight: 800,
-                                                    color: "#004c97",
+                                                    color: "#0f4c5c",
                                                     margin: "8px 0"
                                                 },
                                                 children: "Chamar meu Acompanhante"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3112,
+                                                lineNumber: 1479,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5000,14 +5281,14 @@ function LandingPage() {
                                                 children: "Isso envia um alerta sonoro e sua localização para o celular do seu acompanhante."
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3121,
+                                                lineNumber: 1488,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "button",
                                                 onClick: ()=>setCallCareModal(true),
                                                 style: {
-                                                    background: "#0066c0",
+                                                    background: "#0e7490",
                                                     color: "white",
                                                     padding: "14px 24px",
                                                     borderRadius: 9999,
@@ -5020,56 +5301,56 @@ function LandingPage() {
                                                 children: "🚨 Chamar Acompanhante Imediatamente"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3131,
+                                                lineNumber: 1498,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3103,
+                                        lineNumber: 1470,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3047,
+                                lineNumber: 1414,
                                 columnNumber: 46
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/landing/page.js",
-                        lineNumber: 2602,
+                        lineNumber: 969,
                         columnNumber: 38
                     }, this),
                     user.role === "acompanhante" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeHeader,
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeHeader,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeTitle,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeTitle,
                                         children: "Central do Acompanhante"
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3155,
-                                        columnNumber: 15
+                                        lineNumber: 1522,
+                                        columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeSubtitle,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].welcomeSubtitle,
                                         children: "Monitore portadores, gerencie rotinas e metas, veja a localização em tempo real e acione suporte de emergência."
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3159,
-                                        columnNumber: 15
+                                        lineNumber: 1526,
+                                        columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3154,
-                                columnNumber: 13
+                                lineNumber: 1521,
+                                columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].acompTabsNav,
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].acompTabsNav,
                                 children: [
                                     {
                                         key: "portadores",
@@ -5093,18 +5374,18 @@ function LandingPage() {
                                     }
                                 ].map((t_2)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         type: "button",
-                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].acompTabBtn} ${acompTab === t_2.key ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].acompTabActive : ""}`,
+                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].acompTabBtn} ${acompTab === t_2.key ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].acompTabActive : ""}`,
                                         onClick: ()=>setAcompTab(t_2.key),
                                         children: t_2.label
                                     }, t_2.key, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3182,
+                                        lineNumber: 1549,
                                         columnNumber: 25
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3166,
-                                columnNumber: 13
+                                lineNumber: 1533,
+                                columnNumber: 15
                             }, this),
                             acompTab === "portadores" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 children: [
@@ -5122,13 +5403,13 @@ function LandingPage() {
                                                         style: {
                                                             fontSize: "1.15rem",
                                                             fontWeight: 800,
-                                                            color: "#004c97"
+                                                            color: "#0f4c5c"
                                                         },
                                                         children: "Portadores Sob Seu Cuidado"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3199,
-                                                        columnNumber: 21
+                                                        lineNumber: 1566,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         style: {
@@ -5138,14 +5419,14 @@ function LandingPage() {
                                                         children: "Clique em um card para selecioná-lo como ativo. Use os botões para vincular ou desvincular."
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3207,
-                                                        columnNumber: 21
+                                                        lineNumber: 1574,
+                                                        columnNumber: 25
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3198,
-                                                columnNumber: 19
+                                                lineNumber: 1565,
+                                                columnNumber: 23
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "button",
@@ -5158,162 +5439,162 @@ function LandingPage() {
                                                 children: "➕ Vincular Novo"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3218,
-                                                columnNumber: 19
+                                                lineNumber: 1585,
+                                                columnNumber: 23
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3192,
-                                        columnNumber: 17
+                                        lineNumber: 1559,
+                                        columnNumber: 21
                                     }, this),
                                     portadores.length > 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadoresGrid,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadoresGrid,
                                         children: [
-                                            portadores.map((p_15)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorCard} ${selectedPortadorId === p_15.id ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].selectedPortador : ""}`,
-                                                    onClick: ()=>setSelectedPortadorId(p_15.id),
+                                            portadores.map((p_16)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorCard} ${selectedPortadorId === p_16.id ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].selectedPortador : ""}`,
+                                                    onClick: ()=>setSelectedPortadorId(p_16.id),
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorCardTop,
+                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorCardTop,
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorInfo,
+                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorInfo,
                                                                             children: [
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorAvatar,
-                                                                                    children: p_15.nome.charAt(0)
+                                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorAvatar,
+                                                                                    children: p_16.nome.charAt(0)
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/landing/page.js",
-                                                                                    lineNumber: 3231,
-                                                                                    columnNumber: 33
+                                                                                    lineNumber: 1598,
+                                                                                    columnNumber: 37
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                                     children: [
                                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorName,
-                                                                                            children: p_15.nome
+                                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorName,
+                                                                                            children: p_16.nome
                                                                                         }, void 0, false, {
                                                                                             fileName: "[project]/app/landing/page.js",
-                                                                                            lineNumber: 3236,
-                                                                                            columnNumber: 35
+                                                                                            lineNumber: 1603,
+                                                                                            columnNumber: 39
                                                                                         }, this),
                                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorMeta,
+                                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorMeta,
                                                                                             children: [
-                                                                                                p_15.idade,
+                                                                                                p_16.idade,
                                                                                                 " ",
                                                                                                 "•",
                                                                                                 " ",
-                                                                                                p_15.condicao
+                                                                                                p_16.condicao
                                                                                             ]
                                                                                         }, void 0, true, {
                                                                                             fileName: "[project]/app/landing/page.js",
-                                                                                            lineNumber: 3240,
-                                                                                            columnNumber: 35
+                                                                                            lineNumber: 1607,
+                                                                                            columnNumber: 39
                                                                                         }, this)
                                                                                     ]
                                                                                 }, void 0, true, {
                                                                                     fileName: "[project]/app/landing/page.js",
-                                                                                    lineNumber: 3235,
-                                                                                    columnNumber: 33
+                                                                                    lineNumber: 1602,
+                                                                                    columnNumber: 37
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 3230,
-                                                                            columnNumber: 31
+                                                                            lineNumber: 1597,
+                                                                            columnNumber: 35
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                            className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorStatusPill} ${p_15.humor?.includes("Pausa") ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusYellow : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusGreen}`,
+                                                                            className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorStatusPill} ${p_16.humor?.includes("Pausa") ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusYellow : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusGreen}`,
                                                                             children: [
-                                                                                p_15.humorEmoji,
+                                                                                p_16.humorEmoji,
                                                                                 " ",
-                                                                                p_15.humor
+                                                                                p_16.humor
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 3248,
-                                                                            columnNumber: 31
+                                                                            lineNumber: 1615,
+                                                                            columnNumber: 35
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3229,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 1596,
+                                                                    columnNumber: 33
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorDetailsGrid,
+                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorDetailsGrid,
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorDetailItem,
+                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorDetailItem,
                                                                             children: [
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                                                     children: "Local"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/landing/page.js",
-                                                                                    lineNumber: 3256,
-                                                                                    columnNumber: 33
+                                                                                    lineNumber: 1623,
+                                                                                    columnNumber: 37
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                                    children: p_15.local
+                                                                                    children: p_16.local
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/landing/page.js",
-                                                                                    lineNumber: 3260,
-                                                                                    columnNumber: 33
+                                                                                    lineNumber: 1627,
+                                                                                    columnNumber: 37
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 3255,
-                                                                            columnNumber: 31
+                                                                            lineNumber: 1622,
+                                                                            columnNumber: 35
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorDetailItem,
+                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorDetailItem,
                                                                             children: [
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                                                     children: "Distância"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/app/landing/page.js",
-                                                                                    lineNumber: 3266,
-                                                                                    columnNumber: 33
+                                                                                    lineNumber: 1633,
+                                                                                    columnNumber: 37
                                                                                 }, this),
                                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                                     children: [
-                                                                                        p_15.distanciaMetros,
+                                                                                        p_16.distanciaMetros,
                                                                                         "m • 🔋",
                                                                                         " ",
-                                                                                        p_15.bateria,
+                                                                                        p_16.bateria,
                                                                                         "%"
                                                                                     ]
                                                                                 }, void 0, true, {
                                                                                     fileName: "[project]/app/landing/page.js",
-                                                                                    lineNumber: 3270,
-                                                                                    columnNumber: 33
+                                                                                    lineNumber: 1637,
+                                                                                    columnNumber: 37
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 3265,
-                                                                            columnNumber: 31
+                                                                            lineNumber: 1632,
+                                                                            columnNumber: 35
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3254,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 1621,
+                                                                    columnNumber: 33
                                                                 }, this),
-                                                                p_15.mensagens?.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                p_16.mensagens?.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                     style: {
                                                                         marginTop: 10,
                                                                         padding: "8px 12px",
-                                                                        background: "#f0f7ff",
+                                                                        background: "#f2fbfc",
                                                                         borderRadius: 8,
                                                                         fontSize: "0.8rem",
-                                                                        color: "#0066c0",
-                                                                        border: "1px solid #bfdbfe"
+                                                                        color: "#0e7490",
+                                                                        border: "1px solid #b8e3ea"
                                                                     },
                                                                     children: [
                                                                         "📢",
@@ -5322,66 +5603,66 @@ function LandingPage() {
                                                                             children: "Última mensagem:"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 3289,
-                                                                            columnNumber: 33
+                                                                            lineNumber: 1656,
+                                                                            columnNumber: 39
                                                                         }, this),
                                                                         " ",
-                                                                        p_15.mensagens[p_15.mensagens.length - 1].texto
+                                                                        p_16.mensagens[p_16.mensagens.length - 1].texto
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3279,
-                                                                    columnNumber: 60
+                                                                    lineNumber: 1646,
+                                                                    columnNumber: 64
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 3228,
-                                                            columnNumber: 27
+                                                            lineNumber: 1595,
+                                                            columnNumber: 31
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorCardFooter,
+                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].portadorCardFooter,
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                     style: {
                                                                         fontSize: "0.75rem",
                                                                         fontWeight: 700,
-                                                                        color: selectedPortadorId === p_15.id ? "#0066c0" : "#64748b"
+                                                                        color: selectedPortadorId === p_16.id ? "#0e7490" : "#64748b"
                                                                     },
-                                                                    children: selectedPortadorId === p_15.id ? "✓ Portador Ativo" : "Clique para gerenciar"
+                                                                    children: selectedPortadorId === p_16.id ? "✓ Portador Ativo" : "Clique para gerenciar"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3297,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 1664,
+                                                                    columnNumber: 33
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                                     type: "button",
-                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnUnbindPortador,
+                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnUnbindPortador,
                                                                     onClick: (e_0)=>{
                                                                         e_0.stopPropagation();
-                                                                        setPortadorParaDesvincular(p_15);
+                                                                        setPortadorParaDesvincular(p_16);
                                                                         setShowUnbindModal(true);
                                                                     },
                                                                     children: "🚫 Desvincular"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3305,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 1672,
+                                                                    columnNumber: 33
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 3296,
-                                                            columnNumber: 27
+                                                            lineNumber: 1663,
+                                                            columnNumber: 31
                                                         }, this)
                                                     ]
-                                                }, p_15.id, true, {
+                                                }, p_16.id, true, {
                                                     fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 3227,
-                                                    columnNumber: 45
+                                                    lineNumber: 1594,
+                                                    columnNumber: 49
                                                 }, this)),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnAttachNew,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnAttachNew,
                                                 onClick: ()=>setShowAttachModal(true),
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -5391,15 +5672,15 @@ function LandingPage() {
                                                         children: "➕"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3316,
-                                                        columnNumber: 23
+                                                        lineNumber: 1683,
+                                                        columnNumber: 27
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "Vincular Portador Disponível"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3322,
-                                                        columnNumber: 23
+                                                        lineNumber: 1689,
+                                                        columnNumber: 27
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         style: {
@@ -5410,20 +5691,20 @@ function LandingPage() {
                                                         children: "Encontre usuários aguardando acompanhamento"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3327,
-                                                        columnNumber: 23
+                                                        lineNumber: 1694,
+                                                        columnNumber: 27
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3315,
-                                                columnNumber: 21
+                                                lineNumber: 1682,
+                                                columnNumber: 25
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3226,
-                                        columnNumber: 42
+                                        lineNumber: 1593,
+                                        columnNumber: 46
                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         style: {
                                             background: "white",
@@ -5441,8 +5722,8 @@ function LandingPage() {
                                                 children: "👥"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3343,
-                                                columnNumber: 21
+                                                lineNumber: 1710,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                 style: {
@@ -5454,8 +5735,8 @@ function LandingPage() {
                                                 children: "Nenhum portador vinculado"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3350,
-                                                columnNumber: 21
+                                                lineNumber: 1717,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 style: {
@@ -5467,8 +5748,8 @@ function LandingPage() {
                                                 children: "Clique abaixo para vincular-se a um portador disponível na plataforma."
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3359,
-                                                columnNumber: 21
+                                                lineNumber: 1726,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "button",
@@ -5477,29 +5758,29 @@ function LandingPage() {
                                                 children: "➕ Vincular Portador Agora"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3370,
-                                                columnNumber: 21
+                                                lineNumber: 1737,
+                                                columnNumber: 25
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3336,
-                                        columnNumber: 28
+                                        lineNumber: 1703,
+                                        columnNumber: 32
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3191,
-                                columnNumber: 43
+                                lineNumber: 1558,
+                                columnNumber: 45
                             }, this),
                             acompTab === "rotinas" && (selectedPortador ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineGoalsContainer,
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineGoalsContainer,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
                                                 children: [
                                                     "📅 Rotina de",
                                                     " ",
@@ -5507,22 +5788,22 @@ function LandingPage() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3383,
-                                                columnNumber: 21
+                                                lineNumber: 1750,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
                                                 children: "Tarefas que aparecem na tela do portador."
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3388,
-                                                columnNumber: 21
+                                                lineNumber: 1755,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineListAcomp,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineListAcomp,
                                                 children: [
                                                     (selectedPortador.rotinas || []).map((r_3)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineItemAcomp,
+                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineItemAcomp,
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                     style: {
@@ -5532,12 +5813,12 @@ function LandingPage() {
                                                                     },
                                                                     children: [
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineTimeBadge,
+                                                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].routineTimeBadge,
                                                                             children: r_3.hora
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 3400,
-                                                                            columnNumber: 31
+                                                                            lineNumber: 1767,
+                                                                            columnNumber: 35
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                             style: {
@@ -5551,30 +5832,30 @@ function LandingPage() {
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/app/landing/page.js",
-                                                                            lineNumber: 3404,
-                                                                            columnNumber: 31
+                                                                            lineNumber: 1771,
+                                                                            columnNumber: 35
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3395,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 1762,
+                                                                    columnNumber: 33
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                                     type: "button",
-                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].removeTaskBtn,
+                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].removeTaskBtn,
                                                                     onClick: ()=>handleRemoveRotina(r_3.id),
                                                                     children: "✕"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3414,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 1781,
+                                                                    columnNumber: 33
                                                                 }, this)
                                                             ]
                                                         }, r_3.id, true, {
                                                             fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 3394,
-                                                            columnNumber: 68
+                                                            lineNumber: 1761,
+                                                            columnNumber: 72
                                                         }, this)),
                                                     !selectedPortador.rotinas?.length && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         style: {
@@ -5584,22 +5865,22 @@ function LandingPage() {
                                                         children: "Nenhuma tarefa ainda. Adicione abaixo."
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3419,
-                                                        columnNumber: 61
+                                                        lineNumber: 1786,
+                                                        columnNumber: 65
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3393,
-                                                columnNumber: 21
+                                                lineNumber: 1760,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
                                                 onSubmit: handleAddRotina,
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].addRoutineForm,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].addRoutineForm,
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
                                                         type: "time",
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputTask,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputTask,
                                                         style: {
                                                             maxWidth: 110
                                                         },
@@ -5608,20 +5889,20 @@ function LandingPage() {
                                                         required: true
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3429,
-                                                        columnNumber: 23
+                                                        lineNumber: 1796,
+                                                        columnNumber: 27
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
                                                         type: "text",
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputTask,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputTask,
                                                         placeholder: "Ex: Terapia Ocupacional",
                                                         value: novaTarefa,
                                                         onChange: (e_2)=>setNovaTarefa(e_2.target.value),
                                                         required: true
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3433,
-                                                        columnNumber: 23
+                                                        lineNumber: 1800,
+                                                        columnNumber: 27
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                         type: "submit",
@@ -5633,26 +5914,26 @@ function LandingPage() {
                                                         children: "+ Adicionar"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3435,
-                                                        columnNumber: 23
+                                                        lineNumber: 1802,
+                                                        columnNumber: 27
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3428,
-                                                columnNumber: 21
+                                                lineNumber: 1795,
+                                                columnNumber: 25
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3382,
-                                        columnNumber: 19
+                                        lineNumber: 1749,
+                                        columnNumber: 23
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxTitle,
                                                 children: [
                                                     "🎯 Metas de",
                                                     " ",
@@ -5660,21 +5941,21 @@ function LandingPage() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3445,
-                                                columnNumber: 21
+                                                lineNumber: 1812,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBoxSubtitle,
                                                 children: "Acompanhe e ajuste o progresso de cada meta."
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3450,
-                                                columnNumber: 21
+                                                lineNumber: 1817,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalsList,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalsList,
                                                 children: (selectedPortador.metas || []).map((m_2)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalCard,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalCard,
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 style: {
@@ -5684,87 +5965,87 @@ function LandingPage() {
                                                                 },
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalTitle,
+                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalTitle,
                                                                         children: m_2.titulo
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 3462,
-                                                                        columnNumber: 31
+                                                                        lineNumber: 1829,
+                                                                        columnNumber: 35
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressVal,
+                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressVal,
                                                                         children: [
                                                                             m_2.progresso,
                                                                             "%"
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 3466,
-                                                                        columnNumber: 31
+                                                                        lineNumber: 1833,
+                                                                        columnNumber: 35
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3457,
-                                                                columnNumber: 29
+                                                                lineNumber: 1824,
+                                                                columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressBar,
+                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressBar,
                                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressFill,
+                                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalProgressFill,
                                                                     style: {
                                                                         width: `${m_2.progresso}%`,
-                                                                        background: m_2.progresso === 100 ? "#16a34a" : "#0066c0"
+                                                                        background: m_2.progresso === 100 ? "#16a34a" : "#0e7490"
                                                                     }
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/app/landing/page.js",
-                                                                    lineNumber: 3473,
-                                                                    columnNumber: 31
+                                                                    lineNumber: 1840,
+                                                                    columnNumber: 35
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3472,
-                                                                columnNumber: 29
+                                                                lineNumber: 1839,
+                                                                columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalActionBtns,
+                                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].goalActionBtns,
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                                         type: "button",
-                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnGoalStep,
+                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnGoalStep,
                                                                         onClick: ()=>handleGoalChange(m_2.id, -15),
                                                                         children: "- 15%"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 3480,
-                                                                        columnNumber: 31
+                                                                        lineNumber: 1847,
+                                                                        columnNumber: 35
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                                         type: "button",
-                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnGoalStep,
+                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnGoalStep,
                                                                         onClick: ()=>handleGoalChange(m_2.id, 15),
                                                                         children: "+ 15%"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 3484,
-                                                                        columnNumber: 31
+                                                                        lineNumber: 1851,
+                                                                        columnNumber: 35
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3479,
-                                                                columnNumber: 29
+                                                                lineNumber: 1846,
+                                                                columnNumber: 33
                                                             }, this)
                                                         ]
                                                     }, m_2.id, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3456,
-                                                        columnNumber: 66
+                                                        lineNumber: 1823,
+                                                        columnNumber: 70
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3455,
-                                                columnNumber: 21
+                                                lineNumber: 1822,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "button",
@@ -5774,29 +6055,29 @@ function LandingPage() {
                                                     marginTop: 14,
                                                     padding: 10,
                                                     background: "white",
-                                                    border: "1.5px dashed #0066c0",
+                                                    border: "1.5px dashed #0e7490",
                                                     borderRadius: 8,
-                                                    color: "#0066c0",
+                                                    color: "#0e7490",
                                                     fontWeight: 700,
                                                     cursor: "pointer"
                                                 },
                                                 children: "➕ Criar Nova Meta"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3491,
-                                                columnNumber: 21
+                                                lineNumber: 1858,
+                                                columnNumber: 25
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3444,
-                                        columnNumber: 19
+                                        lineNumber: 1811,
+                                        columnNumber: 23
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3381,
-                                columnNumber: 60
+                                lineNumber: 1748,
+                                columnNumber: 62
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 style: {
                                     background: "white",
@@ -5813,8 +6094,8 @@ function LandingPage() {
                                         children: "Vincule um portador primeiro para gerenciar rotinas."
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3511,
-                                        columnNumber: 19
+                                        lineNumber: 1878,
+                                        columnNumber: 23
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>setAcompTab("portadores"),
@@ -5822,20 +6103,20 @@ function LandingPage() {
                                         children: "Ir para Portadores"
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3519,
-                                        columnNumber: 19
+                                        lineNumber: 1886,
+                                        columnNumber: 23
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3505,
-                                columnNumber: 26
+                                lineNumber: 1872,
+                                columnNumber: 30
                             }, this)),
                             acompTab === "localizacao" && (selectedPortador ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].locationSection,
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].locationSection,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapVisualCard,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapVisualCard,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 style: {
@@ -5853,14 +6134,14 @@ function LandingPage() {
                                                                 style: {
                                                                     fontSize: "1.1rem",
                                                                     fontWeight: 800,
-                                                                    color: "#004c97",
+                                                                    color: "#0f4c5c",
                                                                     marginBottom: 4
                                                                 },
                                                                 children: "Posição em Tempo Real"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3547,
-                                                                columnNumber: 13
+                                                                lineNumber: 1914,
+                                                                columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 style: {
@@ -5874,20 +6155,20 @@ function LandingPage() {
                                                                         children: selectedPortador.nome
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 3561,
-                                                                        columnNumber: 15
+                                                                        lineNumber: 1928,
+                                                                        columnNumber: 29
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3556,
-                                                                columnNumber: 13
+                                                                lineNumber: 1923,
+                                                                columnNumber: 27
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3545,
-                                                        columnNumber: 11
+                                                        lineNumber: 1912,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         style: {
@@ -5902,8 +6183,8 @@ function LandingPage() {
                                                                 children: "📡 GPS em tempo real"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3576,
-                                                                columnNumber: 13
+                                                                lineNumber: 1943,
+                                                                columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 style: {
@@ -5915,27 +6196,27 @@ function LandingPage() {
                                                                 }
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3580,
-                                                                columnNumber: 13
+                                                                lineNumber: 1947,
+                                                                columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                                 children: distanciaReal !== null ? "Conectado" : "Aguardando GPS"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3588,
-                                                                columnNumber: 13
+                                                                lineNumber: 1955,
+                                                                columnNumber: 27
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3568,
-                                                        columnNumber: 11
+                                                        lineNumber: 1935,
+                                                        columnNumber: 25
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3536,
-                                                columnNumber: 9
+                                                lineNumber: 1903,
+                                                columnNumber: 23
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(MapaLocalizacao, {
                                                 latitude: localizacaoPortador?.latitude,
@@ -5946,8 +6227,8 @@ function LandingPage() {
                                                 portadorNome: selectedPortador.nome
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3600,
-                                                columnNumber: 9
+                                                lineNumber: 1967,
+                                                columnNumber: 23
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 style: {
@@ -5964,59 +6245,59 @@ function LandingPage() {
                                                         children: "🏠 Você"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3616,
-                                                        columnNumber: 11
+                                                        lineNumber: 1983,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: [
-                                                            "💙 ",
+                                                            "🌟 ",
                                                             selectedPortador.nome
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3620,
-                                                        columnNumber: 11
+                                                        lineNumber: 1987,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "⭕ Cerca Virtual"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3624,
-                                                        columnNumber: 11
+                                                        lineNumber: 1991,
+                                                        columnNumber: 25
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3606,
-                                                columnNumber: 9
+                                                lineNumber: 1973,
+                                                columnNumber: 23
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3534,
-                                        columnNumber: 7
+                                        lineNumber: 1901,
+                                        columnNumber: 21
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapControlsPanel,
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].mapControlsPanel,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].geofenceCard,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].geofenceCard,
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                         style: {
                                                             fontSize: "1.05rem",
                                                             fontWeight: 800,
-                                                            color: "#004c97",
+                                                            color: "#0f4c5c",
                                                             marginBottom: 12
                                                         },
                                                         children: "Distância & Cerca"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3640,
-                                                        columnNumber: 11
+                                                        lineNumber: 2007,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceStatusBox} ${distanciaReal !== null && distanciaReal > distMax ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusAlert : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusSafe}`,
+                                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceStatusBox} ${distanciaReal !== null && distanciaReal > distMax ? __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusAlert : __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].statusSafe}`,
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 children: [
@@ -6030,22 +6311,22 @@ function LandingPage() {
                                                                         children: "Distância Atual"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 3655,
-                                                                        columnNumber: 15
+                                                                        lineNumber: 2022,
+                                                                        columnNumber: 29
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceNumber,
+                                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].distanceNumber,
                                                                         children: distanciaReal !== null ? `${distanciaReal}m` : "Aguardando GPS"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/landing/page.js",
-                                                                        lineNumber: 3664,
-                                                                        columnNumber: 15
+                                                                        lineNumber: 2031,
+                                                                        columnNumber: 29
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3653,
-                                                                columnNumber: 13
+                                                                lineNumber: 2020,
+                                                                columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 style: {
@@ -6054,14 +6335,14 @@ function LandingPage() {
                                                                 children: distanciaReal !== null && distanciaReal > distMax ? "⚠️" : "🛡️"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3670,
-                                                                columnNumber: 13
+                                                                lineNumber: 2037,
+                                                                columnNumber: 27
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3651,
-                                                        columnNumber: 11
+                                                        lineNumber: 2018,
+                                                        columnNumber: 25
                                                     }, this),
                                                     distanciaReal !== null && distanciaReal > distMax && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         style: {
@@ -6085,8 +6366,8 @@ function LandingPage() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3680,
-                                                        columnNumber: 65
+                                                        lineNumber: 2047,
+                                                        columnNumber: 79
                                                     }, this),
                                                     distanciaReal === null ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         style: {
@@ -6101,8 +6382,8 @@ function LandingPage() {
                                                         children: "📡 Aguardando localização dos dois dispositivos."
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3697,
-                                                        columnNumber: 37
+                                                        lineNumber: 2064,
+                                                        columnNumber: 51
                                                     }, this) : distanciaReal > distMax ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         style: {
                                                             padding: "10px 14px",
@@ -6120,8 +6401,8 @@ function LandingPage() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3708,
-                                                        columnNumber: 46
+                                                        lineNumber: 2075,
+                                                        columnNumber: 60
                                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         style: {
                                                             padding: "10px 14px",
@@ -6139,8 +6420,8 @@ function LandingPage() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3719,
-                                                        columnNumber: 20
+                                                        lineNumber: 2086,
+                                                        columnNumber: 34
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
                                                         style: {
@@ -6156,8 +6437,8 @@ function LandingPage() {
                                                                 children: "Distância Máxima Permitida:"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3742,
-                                                                columnNumber: 13
+                                                                lineNumber: 2109,
+                                                                columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                                 children: [
@@ -6166,14 +6447,14 @@ function LandingPage() {
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3746,
-                                                                columnNumber: 13
+                                                                lineNumber: 2113,
+                                                                columnNumber: 27
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3734,
-                                                        columnNumber: 11
+                                                        lineNumber: 2101,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
                                                         type: "range",
@@ -6182,11 +6463,11 @@ function LandingPage() {
                                                         step: "10",
                                                         value: distMax,
                                                         onChange: (e_3)=>handleGeofenceChange(e_3.target.value),
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].rangeSlider
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].rangeSlider
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3751,
-                                                        columnNumber: 11
+                                                        lineNumber: 2118,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         style: {
@@ -6200,48 +6481,48 @@ function LandingPage() {
                                                                 children: "30m"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3759,
-                                                                columnNumber: 13
+                                                                lineNumber: 2126,
+                                                                columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "250m"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3760,
-                                                                columnNumber: 13
+                                                                lineNumber: 2127,
+                                                                columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "500m"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3761,
-                                                                columnNumber: 13
+                                                                lineNumber: 2128,
+                                                                columnNumber: 27
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3753,
-                                                        columnNumber: 11
+                                                        lineNumber: 2120,
+                                                        columnNumber: 25
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3638,
-                                                columnNumber: 9
+                                                lineNumber: 2005,
+                                                columnNumber: 23
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyPanel,
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyPanel,
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyTitle,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyTitle,
                                                         children: "⚠️ Acionar Socorro"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3772,
-                                                        columnNumber: 11
+                                                        lineNumber: 2139,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyDesc,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyDesc,
                                                         children: [
                                                             "Envio imediato de GPS e prontuário de",
                                                             " ",
@@ -6250,36 +6531,36 @@ function LandingPage() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3776,
-                                                        columnNumber: 11
+                                                        lineNumber: 2143,
+                                                        columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                         type: "button",
-                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnCallAuthorities,
+                                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnCallAuthorities,
                                                         onClick: ()=>handleEmergency("Polícia Militar", "190"),
                                                         children: "🚨 Acionar Autoridades"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3782,
-                                                        columnNumber: 11
+                                                        lineNumber: 2149,
+                                                        columnNumber: 25
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3770,
-                                                columnNumber: 9
+                                                lineNumber: 2137,
+                                                columnNumber: 23
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3636,
-                                        columnNumber: 7
+                                        lineNumber: 2003,
+                                        columnNumber: 21
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3528,
-                                columnNumber: 60
+                                lineNumber: 1895,
+                                columnNumber: 66
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 style: {
                                     background: "white",
@@ -6296,8 +6577,8 @@ function LandingPage() {
                                         children: "Selecione um portador para monitorar."
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3796,
-                                        columnNumber: 7
+                                        lineNumber: 2163,
+                                        columnNumber: 21
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>setAcompTab("portadores"),
@@ -6305,14 +6586,14 @@ function LandingPage() {
                                         children: "Ir para Portadores"
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3803,
-                                        columnNumber: 7
+                                        lineNumber: 2170,
+                                        columnNumber: 21
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3790,
-                                columnNumber: 14
+                                lineNumber: 2157,
+                                columnNumber: 28
                             }, this)),
                             acompTab === "mensagens" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 children: [
@@ -6320,17 +6601,17 @@ function LandingPage() {
                                         style: {
                                             fontSize: "1.15rem",
                                             fontWeight: 800,
-                                            color: "#004c97",
+                                            color: "#0f4c5c",
                                             marginBottom: 16
                                         },
                                         children: "💬 Mensagens Recebidas dos Portadores"
                                     }, void 0, false, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3814,
-                                        columnNumber: 17
+                                        lineNumber: 2181,
+                                        columnNumber: 21
                                     }, this),
-                                    portadores.some((p_18)=>p_18.mensagens?.length > 0) ? portadores.filter((p_16)=>p_16.mensagens?.length > 0).map((p_17)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
+                                    portadores.some((p_19)=>p_19.mensagens?.length > 0) ? portadores.filter((p_17)=>p_17.mensagens?.length > 0).map((p_18)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cardBox,
                                             style: {
                                                 marginBottom: 16
                                             },
@@ -6338,25 +6619,25 @@ function LandingPage() {
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     style: {
                                                         fontWeight: 800,
-                                                        color: "#004c97",
+                                                        color: "#0f4c5c",
                                                         fontSize: "1rem",
                                                         marginBottom: 10
                                                     },
                                                     children: [
-                                                        p_17.humorEmoji,
+                                                        p_18.humorEmoji,
                                                         " ",
-                                                        p_17.nome
+                                                        p_18.nome
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 3826,
-                                                    columnNumber: 25
+                                                    lineNumber: 2193,
+                                                    columnNumber: 29
                                                 }, this),
-                                                p_17.mensagens.map((m_3)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                p_18.mensagens.map((m_3)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         style: {
                                                             padding: "8px 14px",
-                                                            background: "#f0f7ff",
-                                                            border: "1px solid #bfdbfe",
+                                                            background: "#f2fbfc",
+                                                            border: "1px solid #b8e3ea",
                                                             borderRadius: 8,
                                                             marginBottom: 8,
                                                             fontSize: "0.875rem",
@@ -6376,22 +6657,22 @@ function LandingPage() {
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/app/landing/page.js",
-                                                                lineNumber: 3845,
-                                                                columnNumber: 31
+                                                                lineNumber: 2212,
+                                                                columnNumber: 35
                                                             }, this),
                                                             " ",
                                                             m_3.texto
                                                         ]
                                                     }, m_3.id, true, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3836,
-                                                        columnNumber: 52
+                                                        lineNumber: 2203,
+                                                        columnNumber: 56
                                                     }, this))
                                             ]
-                                        }, p_17.id, true, {
+                                        }, p_18.id, true, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 3823,
-                                            columnNumber: 138
+                                            lineNumber: 2190,
+                                            columnNumber: 142
                                         }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         style: {
                                             background: "white",
@@ -6409,8 +6690,8 @@ function LandingPage() {
                                                 children: "💬"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3864,
-                                                columnNumber: 21
+                                                lineNumber: 2231,
+                                                columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 style: {
@@ -6423,27 +6704,27 @@ function LandingPage() {
                                                         children: "Meu Acompanhante"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/landing/page.js",
-                                                        lineNumber: 3877,
-                                                        columnNumber: 23
+                                                        lineNumber: 2244,
+                                                        columnNumber: 27
                                                     }, this),
                                                     "."
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/landing/page.js",
-                                                lineNumber: 3871,
-                                                columnNumber: 21
+                                                lineNumber: 2238,
+                                                columnNumber: 25
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/landing/page.js",
-                                        lineNumber: 3857,
-                                        columnNumber: 33
+                                        lineNumber: 2224,
+                                        columnNumber: 37
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3813,
-                                columnNumber: 42
+                                lineNumber: 2180,
+                                columnNumber: 44
                             }, this),
                             acompTab === "emergencia" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 style: {
@@ -6451,7 +6732,7 @@ function LandingPage() {
                                     margin: "0 auto"
                                 },
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyPanel,
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].emergencyPanel,
                                     style: {
                                         padding: "36px 28px"
                                     },
@@ -6465,8 +6746,8 @@ function LandingPage() {
                                             children: "🚨"
                                         }, void 0, false, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 3896,
-                                            columnNumber: 19
+                                            lineNumber: 2263,
+                                            columnNumber: 23
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                             style: {
@@ -6478,8 +6759,8 @@ function LandingPage() {
                                             children: "Central de Emergência"
                                         }, void 0, false, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 3904,
-                                            columnNumber: 19
+                                            lineNumber: 2271,
+                                            columnNumber: 23
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             style: {
@@ -6496,15 +6777,15 @@ function LandingPage() {
                                                     children: selectedPortador?.nome || "Assistido"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 3923,
-                                                    columnNumber: 21
+                                                    lineNumber: 2290,
+                                                    columnNumber: 25
                                                 }, this),
                                                 "."
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 3913,
-                                            columnNumber: 19
+                                            lineNumber: 2280,
+                                            columnNumber: 23
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             style: {
@@ -6535,7 +6816,7 @@ function LandingPage() {
                                             ].map((a)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                     type: "button",
                                                     onClick: ()=>handleEmergency(a.nome, a.fone),
-                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnCallAuthorities,
+                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnCallAuthorities,
                                                     style: {
                                                         flexDirection: "column",
                                                         padding: "18px 12px",
@@ -6549,8 +6830,8 @@ function LandingPage() {
                                                             children: a.emoji
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 3955,
-                                                            columnNumber: 27
+                                                            lineNumber: 2322,
+                                                            columnNumber: 31
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             children: [
@@ -6562,8 +6843,8 @@ function LandingPage() {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 3961,
-                                                            columnNumber: 27
+                                                            lineNumber: 2328,
+                                                            columnNumber: 31
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             style: {
@@ -6573,19 +6854,19 @@ function LandingPage() {
                                                             children: a.desc
                                                         }, void 0, false, {
                                                             fileName: "[project]/app/landing/page.js",
-                                                            lineNumber: 3968,
-                                                            columnNumber: 27
+                                                            lineNumber: 2335,
+                                                            columnNumber: 31
                                                         }, this)
                                                     ]
                                                 }, a.fone, true, {
                                                     fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 3950,
+                                                    lineNumber: 2317,
                                                     columnNumber: 27
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 3929,
-                                            columnNumber: 19
+                                            lineNumber: 2296,
+                                            columnNumber: 23
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             style: {
@@ -6604,84 +6885,84 @@ function LandingPage() {
                                                     children: "GPS Pronto para Envio:"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 3987,
-                                                    columnNumber: 21
+                                                    lineNumber: 2354,
+                                                    columnNumber: 25
                                                 }, this),
                                                 " ",
                                                 "Lat: -23.5505, Long: -46.6333 | Precisão: 3m"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 3977,
-                                            columnNumber: 19
+                                            lineNumber: 2344,
+                                            columnNumber: 23
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 3893,
-                                    columnNumber: 17
+                                    lineNumber: 2260,
+                                    columnNumber: 21
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/app/landing/page.js",
-                                lineNumber: 3889,
-                                columnNumber: 43
+                                lineNumber: 2256,
+                                columnNumber: 45
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/landing/page.js",
-                        lineNumber: 3153,
+                        lineNumber: 1520,
                         columnNumber: 42
                     }, this),
-                    user.role === "administrador" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(AdminPanel, {
+                    user.role === "administrador" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$landing$2f$AdminPanel$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         addToast: addToast,
                         portadoresGlobais: portadores,
                         refreshPortadores: carregarPortadoresDoServidor
                     }, void 0, false, {
                         fileName: "[project]/app/landing/page.js",
-                        lineNumber: 4001,
+                        lineNumber: 2368,
                         columnNumber: 43
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 2597,
+                lineNumber: 964,
                 columnNumber: 7
             }, this),
             showAttachModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
                 onClick: ()=>setShowAttachModal(false),
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
                     onClick: (e_4)=>e_4.stopPropagation(),
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalHeader,
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalHeader,
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                     style: {
                                         fontSize: "1.25rem",
                                         fontWeight: 800,
-                                        color: "#004c97"
+                                        color: "#0f4c5c"
                                     },
                                     children: "➕ Vincular Novo Portador"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4013,
+                                    lineNumber: 2380,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].closeModalBtn,
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].closeModalBtn,
                                     onClick: ()=>setShowAttachModal(false),
                                     children: "✕"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4021,
+                                    lineNumber: 2388,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4012,
+                            lineNumber: 2379,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6693,7 +6974,7 @@ function LandingPage() {
                             children: "Selecione um portador disponível para adicionar ao seu acompanhamento:"
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4026,
+                            lineNumber: 2393,
                             columnNumber: 13
                         }, this),
                         disponiveis.length > 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6718,7 +6999,7 @@ function LandingPage() {
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     style: {
                                                         fontWeight: 700,
-                                                        color: "#004c97"
+                                                        color: "#0f4c5c"
                                                     },
                                                     children: [
                                                         c.nome,
@@ -6729,7 +7010,7 @@ function LandingPage() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 4050,
+                                                    lineNumber: 2417,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6745,13 +7026,13 @@ function LandingPage() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/app/landing/page.js",
-                                                    lineNumber: 4060,
+                                                    lineNumber: 2427,
                                                     columnNumber: 25
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 4049,
+                                            lineNumber: 2416,
                                             columnNumber: 23
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -6765,18 +7046,18 @@ function LandingPage() {
                                             children: "Conectar"
                                         }, void 0, false, {
                                             fileName: "[project]/app/landing/page.js",
-                                            lineNumber: 4069,
+                                            lineNumber: 2436,
                                             columnNumber: 23
                                         }, this)
                                     ]
                                 }, c.id, true, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4040,
+                                    lineNumber: 2407,
                                     columnNumber: 39
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4035,
+                            lineNumber: 2402,
                             columnNumber: 39
                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             style: {
@@ -6787,25 +7068,25 @@ function LandingPage() {
                             children: "Nenhum portador disponível no momento."
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4076,
+                            lineNumber: 2443,
                             columnNumber: 24
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/landing/page.js",
-                    lineNumber: 4011,
+                    lineNumber: 2378,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 4010,
+                lineNumber: 2377,
                 columnNumber: 27
             }, this),
             showUnbindModal && portadorParaDesvincular && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
                 onClick: ()=>setShowUnbindModal(false),
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
                     style: {
                         textAlign: "center",
                         maxWidth: 440
@@ -6820,7 +7101,7 @@ function LandingPage() {
                             children: "⚠️"
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4094,
+                            lineNumber: 2461,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -6838,7 +7119,7 @@ function LandingPage() {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4101,
+                            lineNumber: 2468,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6855,14 +7136,14 @@ function LandingPage() {
                                     children: portadorParaDesvincular.nome
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4120,
+                                    lineNumber: 2487,
                                     columnNumber: 17
                                 }, this),
                                 ". O usuário ficará disponível para novos vínculos."
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4112,
+                            lineNumber: 2479,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6879,7 +7160,7 @@ function LandingPage() {
                                     children: "Cancelar"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4132,
+                                    lineNumber: 2499,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -6898,31 +7179,31 @@ function LandingPage() {
                                     children: "Sim, Desvincular"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4136,
+                                    lineNumber: 2503,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4127,
+                            lineNumber: 2494,
                             columnNumber: 15
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/landing/page.js",
-                    lineNumber: 4090,
+                    lineNumber: 2457,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 4089,
+                lineNumber: 2456,
                 columnNumber: 54
             }, this),
             emergencyModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
                 onClick: ()=>setEmergencyModal(false),
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
                     style: {
                         textAlign: "center",
                         maxWidth: 460
@@ -6937,7 +7218,7 @@ function LandingPage() {
                             children: "🚨"
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4159,
+                            lineNumber: 2526,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -6958,7 +7239,7 @@ function LandingPage() {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4166,
+                            lineNumber: 2533,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6975,7 +7256,7 @@ function LandingPage() {
                                     children: "localização GPS exata"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4186,
+                                    lineNumber: 2553,
                                     columnNumber: 15
                                 }, this),
                                 " ",
@@ -6985,14 +7266,14 @@ function LandingPage() {
                                     children: selectedPortador?.nome || "Assistido"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4190,
+                                    lineNumber: 2557,
                                     columnNumber: 15
                                 }, this),
                                 "."
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4179,
+                            lineNumber: 2546,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7013,7 +7294,7 @@ function LandingPage() {
                                     children: emergencyAuth?.fone
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4207,
+                                    lineNumber: 2574,
                                     columnNumber: 15
                                 }, this),
                                 " ",
@@ -7023,7 +7304,7 @@ function LandingPage() {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4196,
+                            lineNumber: 2563,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7040,13 +7321,13 @@ function LandingPage() {
                                     children: "Cancelar"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4219,
+                                    lineNumber: 2586,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     type: "button",
                                     onClick: handleConfirmEmergency,
-                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnCallAuthorities,
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].btnCallAuthorities,
                                     style: {
                                         padding: 12,
                                         width: "100%"
@@ -7054,38 +7335,38 @@ function LandingPage() {
                                     children: "Confirmar e Enviar"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4223,
+                                    lineNumber: 2590,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4214,
+                            lineNumber: 2581,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/landing/page.js",
-                    lineNumber: 4155,
+                    lineNumber: 2522,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 4154,
+                lineNumber: 2521,
                 columnNumber: 26
             }, this),
-            pauseModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(BreathingExercise, {
+            pauseModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$landing$2f$BreathingExercise$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                 onClose: ()=>setPauseModal(false)
             }, void 0, false, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 4235,
+                lineNumber: 2602,
                 columnNumber: 22
             }, this),
             callCareModal && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalOverlay,
                 onClick: ()=>setCallCareModal(false),
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$dashboard$2f$dashboard$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$landing$2f$landing$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modalCard,
                     style: {
                         textAlign: "center",
                         maxWidth: 440
@@ -7100,20 +7381,20 @@ function LandingPage() {
                             children: "📢"
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4244,
+                            lineNumber: 2611,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                             style: {
                                 fontSize: "1.35rem",
                                 fontWeight: 800,
-                                color: "#004c97",
+                                color: "#0f4c5c",
                                 marginBottom: 8
                             },
                             children: "Chamar Acompanhante"
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4251,
+                            lineNumber: 2618,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7126,7 +7407,7 @@ function LandingPage() {
                             children: "Isso envia um alerta sonoro e sua localização atual para o celular do seu acompanhante."
                         }, void 0, false, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4260,
+                            lineNumber: 2627,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7143,7 +7424,7 @@ function LandingPage() {
                                     children: "Cancelar"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4276,
+                                    lineNumber: 2643,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -7151,10 +7432,10 @@ function LandingPage() {
                                     onClick: ()=>{
                                         handleMensagemRapida("Pode vir até aqui? 🚨 Preciso de você agora!");
                                         setCallCareModal(false);
-                                        addToast("📢", "Acompanhante notificado!", "Um alerta foi enviado com sua localização.", "#f39200");
+                                        addToast("📢", "Acompanhante notificado!", "Um alerta foi enviado com sua localização.", "#d97724");
                                     },
                                     style: {
-                                        background: "#0066c0",
+                                        background: "#0e7490",
                                         color: "white",
                                         border: "none",
                                         padding: 12,
@@ -7166,49 +7447,74 @@ function LandingPage() {
                                     children: "Enviar Chamado"
                                 }, void 0, false, {
                                     fileName: "[project]/app/landing/page.js",
-                                    lineNumber: 4280,
+                                    lineNumber: 2647,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/landing/page.js",
-                            lineNumber: 4271,
+                            lineNumber: 2638,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/landing/page.js",
-                    lineNumber: 4240,
+                    lineNumber: 2607,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/landing/page.js",
-                lineNumber: 4239,
+                lineNumber: 2606,
                 columnNumber: 25
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/landing/page.js",
-        lineNumber: 2572,
+        lineNumber: 939,
         columnNumber: 10
     }, this);
 }
-_s2(LandingPage, "ppBx4aiUiqyyhKQrQN79q9yU1Lo=", false, function() {
+_s(LandingPage, "8g0AfpcPFebcoXIRGsRiv8UHkkU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"]
     ];
 });
-_c4 = LandingPage;
-var _c, _c1, _c2, _c3, _c4;
+_c1 = LandingPage;
+var _c, _c1;
 __turbopack_context__.k.register(_c, "MapaLocalizacao");
-__turbopack_context__.k.register(_c1, "Toast");
-__turbopack_context__.k.register(_c2, "BreathingExercise");
-__turbopack_context__.k.register(_c3, "AdminPanel");
-__turbopack_context__.k.register(_c4, "LandingPage");
+__turbopack_context__.k.register(_c1, "LandingPage");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/app/lib/geo.js [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * Calcula a distância aproximada em metros entre duas coordenadas (Haversine).
+ */ __turbopack_context__.s([
+    "calcularDistanciaMetros",
+    ()=>calcularDistanciaMetros
+]);
+function calcularDistanciaMetros(latitude1, longitude1, latitude2, longitude2) {
+    const R = 6371000;
+    const lat1 = Number(latitude1);
+    const lon1 = Number(longitude1);
+    const lat2 = Number(latitude2);
+    const lon2 = Number(longitude2);
+    if (!Number.isFinite(lat1) || !Number.isFinite(lon1) || !Number.isFinite(lat2) || !Number.isFinite(lon2)) {
+        return null;
+    }
+    const dLat = (lat2 - lat1) * Math.PI / 180;
+    const dLon = (lon2 - lon1) * Math.PI / 180;
+    const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    return Math.round(R * c);
+}
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
 }),
 ]);
 
-//# sourceMappingURL=app_0tv7w8r._.js.map
+//# sourceMappingURL=app_1rqf-qc._.js.map

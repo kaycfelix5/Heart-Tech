@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getSessionFromRequest } from "@/app/lib/auth";
+import { clearSessionCookie, getSessionFromRequest } from "@/app/lib/auth";
 import pool, { databaseConfigured, getDatabaseConfigurationError } from "@/app/lib/db";
 
 export async function GET(request) {
@@ -44,15 +44,7 @@ export async function GET(request) {
         { authenticated: false, user: null },
         { status: 401 }
       );
-      response.cookies.set({
-        name: "hearttech_session",
-        value: "",
-        httpOnly: true,
-        sameSite: "lax",
-        secure: process.env.NODE_ENV === "production",
-        path: "/",
-        maxAge: 0,
-      });
+      clearSessionCookie(response);
       return response;
     }
 

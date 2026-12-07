@@ -1,5 +1,4 @@
 import { NextResponse } from "next/server";
-import { getDb, saveDb } from "@/app/lib/server-db";
 import pool from "@/app/lib/db";
 import { requireSession } from "@/app/lib/auth";
 
@@ -8,85 +7,83 @@ export async function GET(request) {
   if (!auth.ok) return auth.response;
 
   const isAdmin = auth.session.role === "administrador";
-  let users = [];
-  let logs = [];
-  let portadores = [];
-  let disponiveis = [];
+  if (!isAdmin) {
+    return NextResponse.json({
+      users: [],
+      portadores: [],
+      disponiveis: [],
+      logs: [],
+    });
+  }
 
   try {
-    if (isAdmin) {
-      const [pgUsers, pgLogs, pgPortadores, pgDisponiveis] = await Promise.all([
-        pool.query(`
-          SELECT
-            id,
-            name,
-            email,
-            phone,
-            birth_date AS "birthDate",
-            role,
-            created_at AS "createdAt"
-          FROM users
-          ORDER BY id ASC
-        `),
-        pool.query(`
-          SELECT
-            id,
-            time,
-            type,
-            user_name AS "user",
-            action,
-            level,
-            criado_em AS "criadoEm"
-          FROM logs
-          ORDER BY id DESC
-          LIMIT 50
-        `),
-        pool.query(`
-          SELECT
-            p.id,
-            p.user_id AS "userId",
-            p.device_id AS "deviceId",
-            p.nome,
-            p.idade,
-            p.condicao,
-            p.humor,
-            p.humor_emoji AS "humorEmoji",
-            p.local,
-            p.distancia_metros AS "distanciaMetros",
-            p.geofence_max AS "geofenceMax",
-            p.bateria
-          FROM portadores p
-          ORDER BY p.nome ASC
-        `),
-        pool.query(`
-          SELECT
-            p.id,
-            p.user_id AS "userId",
-            p.device_id AS "deviceId",
-            p.nome,
-            p.idade,
-            p.condicao,
-            p.geofence_max AS "geofenceMax",
-            p.bateria
-          FROM portadores p
-          LEFT JOIN acompanhante_portador ap
-            ON ap.portador_id = p.id
-          WHERE ap.portador_id IS NULL
-          ORDER BY p.nome ASC
-        `),
-      ]);
-
-      users = pgUsers.rows || [];
-      logs = pgLogs.rows || [];
-      portadores = pgPortadores.rows || [];
-      disponiveis = pgDisponiveis.rows || [];
-    }
+    const [pgUsers, pgLogs, pgPortadores, pgDisponiveis] = await Promise.all([
+      pool.query(`
+        SELECT
+          id,
+          name,
+          email,
+          phone,
+          birth_date AS "birthDate",
+          role,
+          created_at AS "createdAt"
+        FROM users
+        ORDER BY id ASC
+      `),
+      pool.query(`
+        SELECT
+          id,
+          time,
+          type,
+          user_name AS "user",
+          action,
+          level,
+          criado_em AS "criadoEm"
+        FROM logs
+        ORDER BY id DESC
+        LIMIT 50
+      `),
+      pool.query(`
+        SELECT
+          p.id,
+          p.user_id AS "userId",
+          p.device_id AS "deviceId",
+          p.nome,
+          p.idade,
+          p.condicao,
+          p.humor,
+          p.humor_emoji AS "humorEmoji",
+          p.local,
+          p.distancia_metros AS "distanciaMetros",
+          p.geofence_max AS "geofenceMax",
+          p.bateria
+        FROM portadores p
+        ORDER BY p.nome ASC
+      `),
+      pool.query(`
+        SELECT
+          p.id,
+          p.user_id AS "userId",
+          p.device_id AS "deviceId",
+          p.nome,
+          p.idade,
+          p.condicao,
+          p.local,
+          p.geofence_max AS "geofenceMax",
+          p.bateria
+        FROM portadores p
+        LEFT JOIN acompanhante_portador ap
+          ON ap.portador_id = p.id
+        WHERE ap.portador_id IS NULL
+        ORDER BY p.nome ASC
+      `),
+    ]);
 
     return NextResponse.json({
-      users: isAdmin ? users : [],
-      portadores: isAdmin ? portadores : [],
-      disponiveis: isAdmin ? disponiveis : [],
-      logs: isAdmin ? logs : [],
+      users: pgUsers.rows || [],
+      portadores: pgPortadores.rows || [],
+      disponiveis: pgDisponiveis.rows || [],
+      logs: pgLogs.rows || [],
     });
   } catch (error) {
     console.error("Erro ao carregar dados administrativos:", error);
@@ -108,8 +105,6 @@ export async function POST(request) {
   try {
     const body = await request.json();
 
-    // Portadores e disponíveis não são mais persistidos pelo banco JSON.
-    // O vínculo oficial está em PostgreSQL (/api/portadores e /api/vinculos).
     if (Array.isArray(body.portadores) || Array.isArray(body.disponiveis)) {
       return NextResponse.json(
         {
@@ -121,38 +116,39 @@ export async function POST(request) {
       );
     }
 
-    const db = getDb();
-
     if (body.newLog) {
-      const logEntry = {
-        id: Date.now(),
-        time: new Date().toLocaleTimeString("pt-BR"),
-        ...body.newLog,
-      };
+      const time =
+        body.newLog.time ||
+        new Date().toLocaleTimeString("pt-BR", {
+          timeZone: "America/Sao_Paulo",
+        });
 
-      db.logs.unshift(logEntry);
-      if (db.logs.length > 50) db.logs = db.logs.slice(0, 50);
+      const result = await pool.query(
+        `
+        INSERT INTO logs (time, type, user_name, user_id, action, level)
+        VALUES ($1, $2, $3, $4, $5, $6)
+        RETURNING
+          id,
+          time,
+          type,
+          user_name AS "user",
+          action,
+          level,
+          criado_em AS "criadoEm"
+        `,
+        [
+          String(time).slice(0, 20),
+          String(body.newLog.type || "INFO").slice(0, 50),
+          String(body.newLog.user || auth.session.name || "Sistema").slice(0, 120),
+          auth.session.id,
+          String(body.newLog.action || ""),
+          String(body.newLog.level || "info").slice(0, 30),
+        ]
+      );
 
-      try {
-        await pool.query(
-          `
-          INSERT INTO logs (time, type, user_name, action, level)
-          VALUES ($1, $2, $3, $4, $5)
-          `,
-          [
-            logEntry.time,
-            logEntry.type || "INFO",
-            logEntry.user || "Sistema",
-            logEntry.action || "",
-            logEntry.level || "info",
-          ]
-        );
-      } catch (logErr) {
-        console.warn("Não foi possível persistir log no PostgreSQL:", logErr.message);
-      }
+      return NextResponse.json({ success: true, log: result.rows[0] });
     }
 
-    saveDb(db);
     return NextResponse.json({ success: true });
   } catch (error) {
     console.error("Erro no /api/db:", error);

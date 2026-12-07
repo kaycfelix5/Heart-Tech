@@ -2,9 +2,20 @@ import "./globals.css";
 import "leaflet/dist/leaflet.css";
 
 export const metadata = {
-  title: "Heart Tech | Monitoramento, Inclusão e Cuidado",
-  description: "Heart Tech - Plataforma acessível de apoio e acompanhamento de pessoas no espectro autista (TEA) e neurodivergências.",
-  keywords: ["Heart Tech", "autismo", "TEA", "monitoramento", "rotina visual", "inclusão", "acompanhante", "portador", "cerca virtual"],
+  title: "Heart Tech | Inclusão, Acessibilidade e Cuidado Integral",
+  description:
+    "Heart Tech - Plataforma de tecnologia assistiva, acessibilidade e acompanhamento para pessoas com necessidades especiais, familiares e cuidadores.",
+  keywords: [
+    "Heart Tech",
+    "necessidades especiais",
+    "tecnologia assistiva",
+    "acessibilidade",
+    "inclusão",
+    "rotina guiada",
+    "acompanhante",
+    "portador",
+    "cerca virtual",
+  ],
 };
 
 export default function RootLayout({ children }) {

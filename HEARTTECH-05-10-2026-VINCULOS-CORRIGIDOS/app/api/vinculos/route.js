@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import pool from "@/app/lib/db";
 import { requireSession } from "@/app/lib/auth";
+import { parsePositiveId } from "@/app/lib/portador-access";
 
 async function buscarPortador(id) {
   const result = await pool.query(
@@ -55,6 +56,7 @@ export async function GET(request) {
           p.nome,
           p.idade,
           p.condicao,
+          p.local,
           p.device_id AS "deviceId",
           p.bateria,
           p.geofence_max AS "geofenceMax"
@@ -100,6 +102,7 @@ export async function GET(request) {
           p.nome,
           p.idade,
           p.condicao,
+          p.local,
           p.device_id AS "deviceId",
           p.bateria,
           p.geofence_max AS "geofenceMax"
@@ -163,11 +166,12 @@ export async function POST(request) {
 
   try {
     const body = await request.json();
-    const portadorId = body.portadorId;
-    const acompanhanteId =
+    const portadorId = parsePositiveId(body.portadorId);
+    const acompanhanteId = parsePositiveId(
       auth.session.role === "administrador"
         ? body.acompanhanteId
-        : auth.session.id;
+        : auth.session.id
+    );
 
     if (!portadorId) {
       return NextResponse.json(
@@ -276,11 +280,12 @@ export async function DELETE(request) {
 
   try {
     const body = await request.json();
-    const portadorId = body.portadorId;
-    const acompanhanteId =
+    const portadorId = parsePositiveId(body.portadorId);
+    const acompanhanteId = parsePositiveId(
       auth.session.role === "administrador"
         ? body.acompanhanteId
-        : auth.session.id;
+        : auth.session.id
+    );
 
     if (!portadorId) {
       return NextResponse.json(

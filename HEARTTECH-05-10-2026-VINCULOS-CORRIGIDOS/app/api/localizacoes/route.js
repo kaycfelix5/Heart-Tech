@@ -4,6 +4,7 @@ import pool from "@/app/lib/db";
 import { requireSession } from "@/app/lib/auth";
 import {
   listarPortadoresAcessiveis,
+  parsePositiveId,
   podeAcessarPortador,
 } from "@/app/lib/portador-access";
 
@@ -18,7 +19,15 @@ export async function GET(request) {
 
   try {
     const { searchParams } = new URL(request.url);
-    const portadorId = searchParams.get("portadorId");
+    const rawPortadorId = searchParams.get("portadorId");
+    const portadorId = rawPortadorId ? parsePositiveId(rawPortadorId) : null;
+
+    if (rawPortadorId && !portadorId) {
+      return NextResponse.json(
+        { success: false, error: "ID de portador inválido." },
+        { status: 400 }
+      );
+    }
 
     if (
       portadorId &&
@@ -124,7 +133,7 @@ export async function POST(request) {
   try {
     const body = await request.json();
 
-    const portadorId = body.portadorId;
+    const portadorId = parsePositiveId(body.portadorId);
 
     const latitude = Number(body.latitude);
     const longitude = Number(body.longitude);

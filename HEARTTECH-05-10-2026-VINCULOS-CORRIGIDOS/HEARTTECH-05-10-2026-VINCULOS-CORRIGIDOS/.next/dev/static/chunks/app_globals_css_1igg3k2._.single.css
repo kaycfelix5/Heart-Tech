@@ -1,34 +1,46 @@
 /* [project]/app/globals.css [app-client] (css) */
 :root {
-  --ar-blue-dark: #004c97;
-  --ar-blue: #0066c0;
-  --ar-blue-light: #00a3e0;
-  --ar-blue-soft: #e8f4fc;
-  --ar-blue-50: #f0f7ff;
-  --ar-yellow: #f39200;
-  --ar-yellow-light: #ffb81c;
-  --ar-yellow-soft: #fef7e6;
-  --ar-green: #2bb673;
-  --ar-green-soft: #eafaf1;
-  --ar-red: #e53935;
-  --ar-red-soft: #fdeaea;
-  --neutral-50: #f8fafd;
-  --neutral-100: #f0f4f8;
-  --neutral-200: #e2e8f0;
-  --neutral-300: #cbd5e1;
-  --neutral-400: #94a3b8;
-  --neutral-500: #64748b;
-  --neutral-600: #475569;
-  --neutral-700: #334155;
-  --neutral-800: #1e293b;
-  --neutral-900: #0f172a;
-  --shadow-sm: 0 2px 4px #004c970a;
-  --shadow-md: 0 6px 16px #004c9714;
-  --shadow-lg: 0 12px 28px #004c971f;
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
-  --radius-xl: 22px;
+  --ht-primary-dark: #0f4c5c;
+  --ht-primary: #0e7490;
+  --ht-primary-light: #22b8cf;
+  --ht-primary-soft: #e6f6f8;
+  --ht-primary-50: #f2fbfc;
+  --ht-accent: #d97724;
+  --ht-accent-light: #f4a261;
+  --ht-accent-soft: #fdf2e9;
+  --ht-green: #169868;
+  --ht-green-soft: #e8f8f1;
+  --ht-red: #d93848;
+  --ht-red-soft: #fdecef;
+  --ar-blue-dark: var(--ht-primary-dark);
+  --ar-blue: var(--ht-primary);
+  --ar-blue-light: var(--ht-primary-light);
+  --ar-blue-soft: var(--ht-primary-soft);
+  --ar-blue-50: var(--ht-primary-50);
+  --ar-yellow: var(--ht-accent);
+  --ar-yellow-light: var(--ht-accent-light);
+  --ar-yellow-soft: var(--ht-accent-soft);
+  --ar-green: var(--ht-green);
+  --ar-green-soft: var(--ht-green-soft);
+  --ar-red: var(--ht-red);
+  --ar-red-soft: var(--ht-red-soft);
+  --neutral-50: #f7fafb;
+  --neutral-100: #eef4f6;
+  --neutral-200: #dce6ea;
+  --neutral-300: #c3d3da;
+  --neutral-400: #8fa3ad;
+  --neutral-500: #5c707a;
+  --neutral-600: #42545e;
+  --neutral-700: #2f3f48;
+  --neutral-800: #1b2830;
+  --neutral-900: #0f181e;
+  --shadow-sm: 0 2px 6px #0f4c5c0d;
+  --shadow-md: 0 8px 20px #0f4c5c17;
+  --shadow-lg: 0 14px 32px #0f4c5c21;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
   --radius-full: 9999px;
   --font-heading: "Montserrat", sans-serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -44,9 +56,9 @@ html, body {
   min-height: 100%;
   font-family: var(--font-sans);
   color: var(--neutral-800);
+  background: var(--neutral-50);
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
-  background: #f8fafd;
   line-height: 1.6;
 }
 
@@ -60,7 +72,7 @@ button, input, select, textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--ar-blue);
+  outline: 3px solid var(--ht-primary);
   outline-offset: 2px;
 }
 
@@ -89,7 +101,7 @@ button, input, select, textarea {
 }
 
 .btn-primary {
-  background: var(--ar-blue);
+  background: var(--ht-primary);
   color: #fff;
   border-radius: var(--radius-full);
   cursor: pointer;
@@ -104,19 +116,19 @@ button, input, select, textarea {
   text-decoration: none;
   transition: all .2s;
   display: inline-flex;
-  box-shadow: 0 4px 12px #0066c040;
+  box-shadow: 0 4px 12px #0e749042;
 }
 
 .btn-primary:hover {
-  background: var(--ar-blue-dark);
+  background: var(--ht-primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px #0066c059;
+  box-shadow: 0 6px 18px #0f4c5c57;
 }
 
 .btn-secondary {
-  color: var(--ar-blue-dark);
+  color: var(--ht-primary-dark);
   border-radius: var(--radius-full);
-  border: 2px solid var(--ar-blue);
+  border: 2px solid var(--ht-primary);
   cursor: pointer;
   font-size: .95rem;
   font-weight: 700;
@@ -131,13 +143,13 @@ button, input, select, textarea {
 }
 
 .btn-secondary:hover {
-  background: var(--ar-blue-soft);
-  color: var(--ar-blue);
+  background: var(--ht-primary-soft);
+  color: var(--ht-primary-dark);
   transform: translateY(-2px);
 }
 
 .btn-accent-yellow {
-  background: var(--ar-yellow);
+  background: var(--ht-accent);
   color: #fff;
   border-radius: var(--radius-full);
   cursor: pointer;
@@ -151,11 +163,11 @@ button, input, select, textarea {
   padding: 12px 24px;
   transition: all .2s;
   display: inline-flex;
-  box-shadow: 0 4px 12px #f392004d;
+  box-shadow: 0 4px 12px #d9772447;
 }
 
 .btn-accent-yellow:hover {
-  background: #d97706;
+  background: #b85d15;
   transform: translateY(-2px);
 }
 

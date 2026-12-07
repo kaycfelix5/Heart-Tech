@@ -1,7 +1,11 @@
 import { NextResponse } from "next/server";
 import pool from "@/app/lib/db";
 import { requireSession } from "@/app/lib/auth";
-import { listarPortadoresAcessiveis, podeAcessarPortador } from "@/app/lib/portador-access";
+import {
+  listarPortadoresAcessiveis,
+  parsePositiveId,
+  podeAcessarPortador,
+} from "@/app/lib/portador-access";
 
 /* ================================================================ */
 /* GET — LISTAR EMERGÊNCIAS                                        */
@@ -13,7 +17,15 @@ export async function GET(request) {
 
   try {
     const { searchParams } = new URL(request.url);
-    const portadorId = searchParams.get("portadorId");
+    const rawPortadorId = searchParams.get("portadorId");
+    const portadorId = rawPortadorId ? parsePositiveId(rawPortadorId) : null;
+
+    if (rawPortadorId && !portadorId) {
+      return NextResponse.json(
+        { success: false, error: "ID de portador inválido." },
+        { status: 400 }
+      );
+    }
 
     if (portadorId && !(await podeAcessarPortador(auth.session, portadorId))) {
       return NextResponse.json(
@@ -107,19 +119,19 @@ export async function POST(request) {
   try {
     const body = await request.json();
 
-    const portadorId = body.portadorId;
+    const portadorId = parsePositiveId(body.portadorId);
     const acionadaPor = auth.session.id || null;
     const latitude =
       body.latitude !== undefined &&
-      body.latitude !== null &&
-      body.latitude !== ""
+        body.latitude !== null &&
+        body.latitude !== ""
         ? Number(body.latitude)
         : null;
 
     const longitude =
       body.longitude !== undefined &&
-      body.longitude !== null &&
-      body.longitude !== ""
+        body.longitude !== null &&
+        body.longitude !== ""
         ? Number(body.longitude)
         : null;
 

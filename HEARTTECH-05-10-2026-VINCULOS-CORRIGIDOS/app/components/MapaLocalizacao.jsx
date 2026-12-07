@@ -79,9 +79,9 @@ const companionIcon = L.divIcon({
         width:42px;
         height:42px;
         border-radius:50%;
-        background:#0066c0;
+        background:#0e7490;
         border:4px solid white;
-        box-shadow:0 3px 12px rgba(0,0,0,.30);
+        box-shadow:0 3px 12px rgba(15,76,92,.32);
         display:flex;
         align-items:center;
         justify-content:center;
@@ -108,16 +108,16 @@ const portadorIcon = L.divIcon({
         width:42px;
         height:42px;
         border-radius:50%;
-        background:#16a34a;
+        background:#169868;
         border:4px solid white;
-        box-shadow:0 3px 12px rgba(0,0,0,.30);
+        box-shadow:0 3px 12px rgba(15,76,92,.32);
         display:flex;
         align-items:center;
         justify-content:center;
         font-size:21px;
       "
     >
-      💙
+      🌟
     </div>
   `,
   className: "",
@@ -217,11 +217,11 @@ export default function MapaLocalizacao({
 
   const linha =
     temAcompanhante &&
-    temPortador
+      temPortador
       ? [
-          [clat, clon],
-          [lat, lon],
-        ]
+        [clat, clon],
+        [lat, lon],
+      ]
       : [];
 
   return (
@@ -264,9 +264,9 @@ export default function MapaLocalizacao({
             center={[clat, clon]}
             radius={Number(geofence) || 150}
             pathOptions={{
-              color: "#0066c0",
-              fillColor: "#0066c0",
-              fillOpacity: 0.10,
+              color: "#0e7490",
+              fillColor: "#0e7490",
+              fillOpacity: 0.12,
               weight: 2,
             }}
           >
@@ -308,7 +308,7 @@ export default function MapaLocalizacao({
           >
             <Popup>
               <strong>
-                💙 {portadorNome}
+                🌟 {portadorNome}
               </strong>
               <br />
               Localização do portador
